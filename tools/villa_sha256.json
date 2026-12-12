@@ -1,0 +1,13 @@
+{
+  "LICENSE": "87070eec603117b5365e2172999e81b08890aef91c1673383cf9779ee9c89976",
+  "vesuvius/src/vc3d_fiber_format/__init__.py": "60488358e5bcb0ec2aedf9f180c0d098204632b6876dc2e5e1729e89a0949852",
+  "vesuvius/src/vesuvius/neural_tracing/fiber_trace/fiber_json.py": "c2ed856dd9f7a9921e16b59202450038fada28cb64216539b0c7d95ac7798281",
+  "vesuvius/src/vesuvius/neural_tracing/fiber_trace_3d/trace2cp_tool.py": "ecc8fec08c323ebc7a1d76c43e865954b08d3afbf20d1f839b38069c8d8f7858",
+  "vesuvius/src/vesuvius/neural_tracing/fiber_trace_3d/direction.py": "36a3ab0f541c9b40f9342cc4b94789ba7aeafc28ab0b5c1820bee35d6d12b518",
+  "vesuvius/src/vesuvius/neural_tracing/fiber_trace_3d/prediction.py": "2f973fd1525681d5cbffbe86f1f3886a1763a0e044aaca5ad3a9c84ea4b20ffa",
+  "vesuvius/src/vesuvius/models/utilities/utils.py": "63ba098067e263618b01f21d790f7817a8b7e23863d9ca463cd5a69070838571",
+  "vesuvius/src/vesuvius/neural_tracing/nets/output_lattice.py": "712996a83471ca015cba9c7e891e99eefe6879bf0625c98c351f7ff262697417",
+  "vesuvius/src/vesuvius/neural_tracing/nets/vesuvius_unet3d.py": "e3a3317b5f5283f787cca004cb9d796f8db6af8d03d9c66288897466a6561d85",
+  "vesuvius/src/vesuvius/neural_tracing/fiber_trace/model.py": "141d88b45a107eae7999abf2f5a43bd5d06b121c31ce051c8977c441ca856f76",
+  "vesuvius/src/vesuvius/neural_tracing/fiber_trace_3d/model.py": "996906e0e79c0d3a3b6ac1bcd614936d9c8af7b6bf21383a805d92a243e977e6"
+}

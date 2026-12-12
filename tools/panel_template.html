@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>CT Fiber Trace · Study results</title>
+<link rel="icon" href="data:,">
+<style>
+:root{color-scheme:light;--ink:#0d302d;--muted:#47625e;--green:#00695c;--line:#d2dfd8;--surface:#fff;--mist:#f4f7f3;--warn:#92471e;--blue:#4255aa}
+*{box-sizing:border-box}body{margin:0;background:var(--mist);color:var(--ink);font:15px/1.5 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+header{background:#0f332f;color:white}.wrap{max-width:1140px;padding:0 28px;margin:auto}.bar,.brand,nav,.fields,.legend,.flex,.top{display:flex;align-items:center;gap:12px}
+.bar,.flex{justify-content:space-between}.bar{height:60px}.brand{font-weight:730;font-size:18px;letter-spacing:-.5px}.stamp{font-size:12px;color:#a9d7cd;letter-spacing:.06em;text-transform:uppercase}
+button,input,select{font:inherit;cursor:pointer;color:inherit}
+button,select{border:1px solid #a7bdb5;background:white;border-radius:8px;padding:7px 12px;min-height:39px;font-size:14px}
+button:hover,select:hover{background:#e6f4ee;border-color:#196550}
+button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #ed9b36;outline-offset:3px}
+header button{border-color:#799e97;background:transparent;min-height:34px;padding:4px 12px}header button:hover{color:#123731}
+main.wrap{padding-top:25px}h1,h2,h3,p,figure{margin:0}h1{font-size:clamp(25px,3vw,37px);line-height:1.23;letter-spacing:-.04em}
+h2{font-size:21px;letter-spacing:-.025em}h3{font-size:17px}p{color:var(--muted);max-width:82ch}
+.top{justify-content:space-between;align-items:flex-end;flex-wrap:wrap;margin-bottom:19px}.kicker{font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:#337066;font-weight:700;margin-bottom:6px}
+nav{gap:5px;flex-wrap:wrap;border-bottom:1px solid #b6cbc3;padding-bottom:10px}
+nav button{background:none;border:0;font-weight:620;padding:9px 15px;color:#3c5650}
+nav button[aria-pressed=true]{background:var(--ink);color:white}
+.fields{gap:18px;align-items:flex-end;flex-wrap:wrap;padding:13px 0}
+.fields label{display:grid;gap:4px;max-width:100%;font-size:13px;font-weight:650;color:#47615b}
+.fields select{font-size:14px;max-width:100%;color:var(--ink);font-weight:500}
+[hidden]{display:none!important}.tag{font-size:12px;color:#006859;font-weight:680;background:#dbefe7;border-radius:30px;padding:4px 10px;white-space:nowrap}
+.scores{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-bottom:15px}
+.score,.sheet{border:1px solid var(--line);background:white;border-radius:13px}.score{padding:15px 18px}
+.score span,.score small{font-size:13px;color:var(--muted);display:block}.score strong{display:block;font-size:clamp(23px,2.55vw,32px);line-height:1.34;letter-spacing:-.04em;font-weight:700;margin:3px 0}
+.score:first-child{background:#113f39;border-color:#113f39;color:#fff}.score:first-child span,.score:first-child small{color:#c4e9dc}
+.sheet{padding:20px;min-width:0}.sheet .flex{flex-wrap:wrap;margin-bottom:8px}
+.board{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(245px,1fr);gap:15px;align-items:stretch}
+.blurb{font-size:14px;margin-bottom:10px}.note{margin-top:14px;padding:12px 15px;border-left:3px solid #ba622e;background:#fff3e9;color:#753d1c;font-size:14px;border-radius:0 7px 7px 0}
+#curve{display:block;width:100%;height:245px;overflow:visible}
+.legend{gap:13px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-bottom:8px}.legend span{display:flex;align-items:center;gap:6px}
+.legend i{width:20px;height:0;border-top:3px solid}.legend .dash{border-top-style:dashed}
+.range{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);font-weight:550}
+#budget{width:100%;display:block;margin:9px 0;accent-color:var(--green);height:28px}
+.label{font-weight:650;color:var(--ink)}.count{color:var(--green);font-weight:730}
+#changes{display:grid;grid-template-columns:1fr auto;gap:9px 12px;align-items:center;font-size:14px;margin-top:13px}
+#changes b{text-align:right}#changes span{color:var(--muted)}
+#charts{margin-top:14px}.barrow{display:grid;grid-template-columns:minmax(145px,185px) minmax(20px,1fr) 83px;gap:16px;align-items:center;margin:13px 0;font-size:14px}
+.barname{font-weight:550}.barvalue{text-align:right;font-weight:680}.track{height:14px;background:#f1f4f2;border-radius:4px}.fill{height:100%;border-radius:4px}
+table{border-collapse:collapse;width:100%;font-size:14px;white-space:nowrap}th,td{text-align:right;border-bottom:1px solid #e0e8e4;padding:10px 11px}
+th{font-size:13px;color:var(--muted);font-weight:620}td:first-child,th:first-child{text-align:left}tr:last-child td{border-bottom:none}
+tr.highlight{background:#e7f5ec;color:#09594e;font-weight:640}
+.tablebox{max-width:100%;overflow:auto;overscroll-behavior-inline:contain}#lower{margin-top:15px}#lower h2{margin-bottom:7px}#tablecaption{font-size:13px;margin-bottom:7px}
+details{margin-top:18px;min-width:0}summary{font-weight:650;cursor:pointer}#guide{font-size:14px;margin:9px 0}
+code{font:13px/1.55 "Cascadia Code",Consolas,monospace;overflow-wrap:anywhere;background:#edf2ef;padding:2px 5px;border-radius:4px}footer{padding:25px 0 38px;color:#49645f;font-size:12px}footer p{max-width:108ch;overflow-wrap:anywhere}
+@media(max-width:760px){.wrap{padding:0 15px}.board{grid-template-columns:1fr}.score{padding:12px 14px}.sheet{padding:16px}.scores{gap:8px}.fields{gap:9px}nav button{padding:8px 11px}.stamp{display:none}.barrow{grid-template-columns:130px 1fr 55px;gap:7px}.barname{font-size:13px}.tag{white-space:normal}.barvalue{font-size:13px}}
+@media(max-width:535px){.scores{grid-template-columns:1fr 1fr}.score:first-child{grid-column:1/-1}.score:first-child strong{font-size:28px}.fields label{flex:1 0 auto;min-width:130px}nav{display:grid;grid-template-columns:1fr 1fr}nav button{border:1px solid var(--line);font-size:13px}.score span,.score small{font-size:12px}.barrow{grid-template-columns:100px 1fr 54px}#curve{height:205px}#metricBox{width:100%}#metric{width:100%}.top{gap:8px}}
+@media print{body{background:white}.wrap{max-width:none}button{display:none}nav button[aria-pressed=true]{display:block;color:black}.board,.scores{break-inside:avoid}.sheet{padding:9px}.score:first-child{background:white;color:var(--ink)}.score:first-child small,.score:first-child span{color:var(--muted)}}
+</style>
+</head>
+<body>
+<header><div class="bar wrap"><div class="brand">
+<svg width="31" height="31" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="#80e7c6" stroke-width="2.1" stroke-linecap="round"><path d="M2 24 Q16 24 22 4M6 28C20 27 24 13 28 7M2 18 Q11 18 17 3"/></g><g fill="#fff"><circle cx="5" cy="23.6" r="2.8"/><circle cx="22" cy="4" r="2.8"/></g></svg>
+CT Fiber Trace</div><div class="brand"><span id="stamp" class="stamp"></span><button id="language" type="button">中文</button></div></div></header>
+<main class="wrap">
+<div class="top"><div><div class="kicker" id="kicker"></div><h1 id="question"></h1></div><span class="tag" id="stage"></span></div>
+<nav aria-label="Study view" id="nav"><button id="goReview"></button><button id="goPaths"></button><button id="goLinks"></button><button id="goTransfer"></button></nav>
+<section class="fields">
+<label id="blockBox"><span id="blockLabel"></span><select id="block"></select></label>
+<label id="spanBox"><span id="spanLabel"></span><select id="span"><option>64</option><option selected>128</option></select></label>
+<label id="solverBox"><span id="solverLabel"></span><select id="solver"></select></label>
+<label id="clickBox"><span id="clickLabel"></span><select id="click"></select></label>
+<label id="scanBox"><span id="scanLabel"></span><select id="scan"></select></label>
+<label id="metricBox"><span id="metricLabel"></span><select id="metric"></select></label>
+</section>
+<section class="scores" id="scores" aria-live="polite" aria-atomic="true"></section>
+<div class="board" id="board">
+<section class="sheet">
+<div class="flex"><h2 id="plotTitle"></h2><span class="tag" id="nArc"></span></div>
+<div id="legend" class="legend"></div>
+<svg id="curve" role="img" aria-labelledby="plotTitle"></svg>
+<div class="flex" style="margin:4px 0"><label for="budget" class="label" id="budgetLabel"></label><output class="count" id="budgetOut" for="budget"></output></div>
+<input type="range" id="budget" min="0" max="12" step="1" value="3">
+<div class="range"><span>0%</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span></div>
+</section>
+<section class="sheet"><h2 id="changeTitle"></h2><p class="blurb" id="changeSub"></p><div id="changes"></div><p class="note" id="warning"></p></section></div>
+<section class="sheet" id="bars" hidden><div class="flex"><h2 id="barTitle"></h2><span class="tag" id="barBadge"></span></div><p id="barHelp" class="blurb"></p><div id="charts"></div><div class="note" id="footnote"></div></section>
+<section class="sheet" id="lower">
+<h2 id="detail"></h2><p id="tablecaption"></p>
+<div class="tablebox" tabindex="0" role="region" aria-labelledby="detail"><table id="details"></table></div>
+</section>
+<details><summary id="definition"></summary><div id="guide"></div></details>
+<footer><p id="cite"></p></footer>
+</main>
+<script>
+"use strict";
+const DATA=/*AGGREGATES*/;
+const $=id=>document.getElementById(id);
+const set=(id,v)=>{$(id).textContent=v};
+let zh=false,mode='Review';
+const t=(en,cn)=>zh?cn:en;
+const num=(x,k=0)=>Number(x).toLocaleString(zh?'zh-CN':'en-US',{maximumFractionDigits:k,minimumFractionDigits:k});
+const perc=(x,k=1)=>num(100*x,k)+'%';
+const val=x=>x===null?'—':num(x,2);
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const tables=['Review','Paths','Links','Transfer'];
+const pcts=[0,10,20,25,30,40,50,60,70,75,80,90,100];
+const palette={priority:'#006e5e',weakest:'#4459aa',uniform:'#ac5624'};
+const strategies=['priority','weakest','uniform'];
+function label(x){
+ const names={
+  combined:t('Combined','组合算法'),registration:t('Registration','配准'),brightness:t('Brightness','亮度'),plain_ssd:t('Raw patch SSD','原始图块差'),extra_tangents:t('Extra tangents *','额外切线 *'),chord:t('Straight chord','直线'),sd2_beam8:t('SD2 transfer †','SD2 迁移 †'),length:t('Chord length','弦长'),chord_brightness:t('Chord brightness','弦上亮度'),local_direction:t('Local direction','局部方向'),model:t('Learned score','模型分数'),
+  priority:t('High priority','优先级从高到低'),weakest:t('Weak links','支持分从低到高'),uniform:t('Random','随机抽样'),
+  mean:t('Mean error','平均误差'),median:t('Median error','中位误差'),p90:t('90th percentile','第 90 百分位'),over4:t('Mean over 4','均值超过 4'),peak_over4:t('Peak over 4','峰值超过 4'),max_over4:t('Peak over 4','峰值超过 4'),accuracy:t('Pair preference','配对胜率'),auc:'AUC',worst:t('Worst miss','最差偏差'),
+  center:t('Center','中点'),review:t('Suggested section','建议截面')};
+ return names[x]||x;
+}
+function options(id,list,chosen){
+ const el=$(id),previous=el.value;
+ el.replaceChildren(...list.map(([key,txt])=>new Option(txt,key)));
+ el.value=list.some(([k])=>String(k)===previous)?previous:chosen;
+}
+function choices(id,keys,choice){options(id,keys.map(x=>[x,label(x)]),choice)}
+function headline(){
+ document.documentElement.lang=zh?'zh-CN':'en';
+ set('language',zh?'English':'中文');set('stamp',t('Study results','实验结果'));
+ set('kicker',t('Vesuvius Challenge  /  Fiber tracing','维苏威挑战  /  纤维追踪'));
+ const names={Review:t('Review budget','复核预算'),Paths:t('Tracing error','追踪误差'),Links:t('Endpoint choice','端点选择'),Transfer:t('Omitted controls','遗漏控制点')};
+ const questions={Review:t('Which paths should I check first?','先复核哪些路径？'),Paths:t('How close is the fit to a traced fiber?','拟合路径离标注纤维有多远？'),Links:t('Which end belongs to the same trace?','哪个端点在同一条标注上？'),Transfer:t('Does the fit reach a missing control?','拟合路径经过隐藏的控制点吗？')};
+ set('question',questions[mode]);
+ for(const k of tables){set('go'+k,names[k]);$('go'+k).setAttribute('aria-pressed',mode===k)}
+ const review=mode==='Review',xfer=mode==='Transfer';
+ set('stage',review?t('Exploratory · ideal extra clicks','探索性分析 · 理想补点'):xfer?t('2026 scans · single-point test','2026 年扫描 · 单点测试'):t('Held-out CT regions','留出 CT 区域'));
+ const blocks=Array.from(new Set(DATA.paths.map(r=>r.cube))).filter(c=>c!=='pooled').sort();
+ options('block',[['pooled',t('All five blocks','全部五个块')],...blocks.map(x=>[x,x])],'pooled');
+ choices('solver',['combined','registration'],'combined');
+ choices('click',['center','review'],'center');
+ options('scan',[['0332','PHerc. 0332'],['paris','PHerc. Paris 4']],'0332');
+ for(const [key,caption] of Object.entries({block:t('Region','区域'),span:t('Arc length (voxels)','弧长（体素）'),solver:t('Solver','算法'),click:t('Extra click','补点位置'),scan:t('Scan','扫描'),metric:t('Compare','比较指标')}))set(key+'Label',caption);
+ $('blockBox').hidden=xfer;$('spanBox').hidden=review||xfer;$('solverBox').hidden=!review;$('clickBox').hidden=!review;
+ $('scanBox').hidden=!xfer;
+ const metrics=review?['over4','peak_over4','mean']:xfer?['mean','median','worst']:mode==='Links'?['accuracy','auc']:['mean','median','p90','over4','max_over4'];
+ choices('metric',metrics,metrics[0]);
+ $('board').hidden=!review;$('bars').hidden=review;
+ set('definition',t('Reading the experiment','实验说明'));
+ set('cite',t('Independent analysis of Vesuvius Challenge and EduceLab-Scrolls data. Parsons et al. (2023), doi.org/10.48550/arXiv.2304.02084. For the newer scans see Angelotti et al., scrollprize.org/data. Only aggregated results are embedded.','独立分析使用 Vesuvius Challenge 及 EduceLab-Scrolls 数据。Parsons 等，2023，doi.org/10.48550/arXiv.2304.02084。较新扫描见 Angelotti 等，scrollprize.org/data。本页仅含汇总结果。'));
+}
+function tiles(groups){$('scores').innerHTML=groups.map(([name,x,txt])=>'<article class="score"><span>'+esc(name)+'</span><strong>'+esc(x)+'</strong><small>'+esc(txt)+'</small></article>').join('')}
+function table(title,desc,head,body){
+ set('detail',title);set('tablecaption',desc);
+ $('details').innerHTML='<thead><tr>'+head.map(x=>'<th scope="col">'+esc(x)+'</th>').join('')+'</tr></thead><tbody>'+body.map(([hi,...r])=>'<tr'+(hi?' class="highlight"':'')+'>'+r.map(x=>'<td>'+esc(x)+'</td>').join('')+'</tr>').join('')+'</tbody>';
+ const wrap=$('details').parentElement;
+ if(wrap.scrollWidth>wrap.clientWidth+1)set('tablecaption',desc+t(' Scroll sideways for all columns.',' 横向滑动可查看其余列。'));
+}
+function barChart(rows,get,format,limit){
+ const max=limit||Math.max(0.001,...rows.map(get));
+ $('charts').innerHTML=rows.map(r=>'<div class="barrow"><span class="barname">'+esc(label(r.method))+'</span><div class="track"><div class="fill" style="background:'+(r.method==='combined'?'#006e5e':r.method==='registration'?'#5166af':'#97aaa8')+';width:'+Math.max(0,Math.min(100,get(r)*100/max))+'%"></div></div><span class="barvalue">'+esc(format(get(r)))+'</span></div>').join('');
+}
+function plot(series,metric,pct){
+ const svg=$('curve'),W=Math.max(220,Math.round(svg.clientWidth)),H=Math.max(185,Math.round(svg.clientHeight)),L=41,T=13,R=16,B=29;
+ const values=series.map(r=>r[metric]);
+ let ceiling=Math.max(...values),floor=0;
+ if(metric==='mean'){floor=Math.max(0,Math.floor((Math.min(...values)-.01)*10)/10);ceiling=Math.ceil(ceiling*10)/10}
+ else ceiling=Math.max(4,4*Math.ceil(ceiling/4));
+ const x=p=>L+p/100*(W-L-R),y=v=>T+(H-T-B)*(ceiling-v)/(ceiling-floor);
+ let s='';
+ for(let j=0;j<=4;j++){
+    const v=floor+(ceiling-floor)*j/4;
+    s+='<line stroke="#dce8e3" x1="'+L+'" y1="'+y(v)+'" x2="'+(W-R)+'" y2="'+y(v)+'"/><text x="'+(L-9)+'" y="'+(y(v)+4)+'" text-anchor="end">'+num(v,metric==='mean'?2:0)+'</text>';
+ }
+ for(let j=0;j<=100;j+=25)s+='<text x="'+x(j)+'" y="'+(H-6)+'" text-anchor="middle">'+j+'%</text>';
+ s+='<path d="M'+x(pct)+' '+T+' V'+(H-B)+'" stroke="#1f3e3c" stroke-dasharray="2 3" opacity=".75"/>';
+ for(const key of strategies.slice().reverse()){
+    const a=series.filter(r=>r.policy===key).sort((a,b)=>a.percent-b.percent),r=a.find(r=>r.percent===pct);
+    const points=a.map(v=>x(v.percent)+','+y(v[metric])).join(' ');
+    const dashes={uniform:'6 5',weakest:'2 4',priority:'none'};
+    s+='<polyline points="'+points+'" fill="none" stroke="'+palette[key]+'" stroke-width="'+(key==='priority'?3.1:2.6)+'" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="'+dashes[key]+'"/>';
+    s+='<circle cx="'+x(pct)+'" cy="'+y(r[metric])+'" fill="'+palette[key]+'" stroke="white" stroke-width="1.8" r="5"/>';
+ }
+ svg.setAttribute('viewBox','0 0 '+W+' '+H);
+ svg.innerHTML='<g fill="#4f6a63" font-family="system-ui,sans-serif" font-size="11">'+s+'</g>';
+}
+function reviewPage(){
+ const pct=pcts[+$('budget').value],metric=$('metric').value;
+ const series=DATA.budget.filter(r=>r.cube===$('block').value&&r.method===$('solver').value&&r.location===$('click').value);
+ const at=key=>series.find(r=>r.policy===key&&r.percent===pct),a=at('priority'),u=at('uniform');
+ const start=series.find(r=>r.percent===0);
+ const value=(x,k)=>num(x,metric==='mean'?3:k),unit=metric==='mean'?t('voxels','体素'):t('paths','段');
+ const amount=t('exact extra clicks','次准确补点');
+ tiles([[t('High priority first','按优先级排队'),value(a[metric],0)+' '+unit,t('Before review','复核前')+' · '+value(start[metric],0)],
+    [t('Random selection','随机抽样'),value(u[metric],1),t('Expected at the same budget','相同预算下的期望值')],
+    [t('Review cost','复核投入'),num(a.clicks)+' / '+num(a.n),amount]]);
+ set('plotTitle',metric==='mean'?t('Mean error in voxels','平均误差（体素）'):metric==='over4'?t('Paths with mean error above 4','平均误差超过 4 的路径数'):t('Paths with a peak error above 4','峰值误差超过 4 的路径数'));
+ set('nArc',t('128-voxel arcs','128 体素弧长'));
+ set('budgetLabel',t('Share to review','复核比例'));set('budgetOut',pct+'% · '+num(a.clicks)+' '+t('clicks','次'));
+ $('budget').setAttribute('aria-valuetext',$('budgetOut').textContent);
+ $('legend').innerHTML=strategies.map(k=>'<span><i class="'+(k==='priority'?'':'dash')+'" style="border-color:'+palette[k]+'"></i>'+esc(label(k))+'</span>').join('');
+ plot(series,metric,pct);
+ set('changeTitle',t('What changed?','哪些路径发生了变化？'));
+ set('changeSub',t('High priority first, using the mean-error threshold of 4 voxels.','按优先级排序，以平均误差 4 体素为界。'));
+ const entries=[[t('Originally above 4','原先超标'),a.prior_over4],[t('Of those, reviewed','其中得到复核'),a.touched],[t('Dropped to 4 or less','降至 4 或以下'),a.fixed],[t('Newly above 4','新增超标'),a.added],[t('Still or newly above 4','复核后超标'),a.over4],[t('Any improvement','所有改善'),a.improved],[t('Any increase in error','所有变差'),a.worsened]];
+ $('changes').innerHTML=entries.map(([s,v])=>'<span>'+s+'</span><b>'+num(v)+'</b>').join('');
+ set('warning',t('Every added click is placed on the reference. Real clicks can miss. Some ideal clicks also make a path worse.','模拟补点都准确落在标注上。真实操作可能点偏，即使准确补点也有路径变差。'));
+ const f=(r,k)=>num(r[k],r.policy==='uniform'?1:0);
+ table(t('One budget, three orders','同一预算，三种顺序'),t('All unrevised paths retain their original errors. Fractional counts are expectations.','未复核部分保留原有误差。小数表示期望数量。'),
+    [t('Order','顺序'),t('Mean','均值'),t('Mean >4','均值 >4'),t('Peak >4','峰值 >4'),t('Fixed','降至达标'),t('Worse','误差增加')],
+    strategies.map(k=>{const r=at(k);return [k==='priority',label(k),num(r.mean,3),f(r,'over4'),f(r,'peak_over4'),f(r,'fixed'),f(r,'worsened')]}));
+ set('guide',t('After the main experiment we sorted the original estimates by highest average review priority or lowest link support. Compare these with the exact expectation for a uniformly selected subset. Click counts use the nearest integer, ties to even. Sections are at the center or the suggested priority peak. Each chosen section uses an ideal control at the first forward crossing. Each policy is evaluated on the same set of arcs. The horizontal axis is requested review share.','主实验后，我们分别按路径平均优先级从高到低和连接支持分从低到高排序，再与均匀随机抽样的精确期望比较。补点数四舍到最近整数，恰在中间时选偶数。取中点附近或系统推荐的截面，理想补点选标注首次向前穿过截面的位置。各策略的评测范围相同，横轴为目标复核比例。'));
+}
+function otherPage(){
+ const links=mode==='Links',transfer=mode==='Transfer',metric=$('metric').value;
+ const records=transfer?DATA.controls.filter(r=>r.source===$('scan').value&&r.subset==='all'):
+  (links?DATA.links:DATA.paths).filter(r=>r.cube===$('block').value&&r.span===+$('span').value);
+ const isRate=metric==='over4'||metric==='max_over4';
+ const value=r=>isRate?r[metric]/r.n:r[metric];
+ records.sort((x,y)=>(value(x)-value(y))*(links?-1:1));
+ const a=records.find(r=>r.method==='combined'),line=records.find(r=>r.method==='chord');
+ const vx=t(' vx',' 体素');
+ const lo=t('Lower is better','越低越好'),hi=t('Higher is better','越高越好');
+ set('barTitle',label(metric)+(isRate||links?'':t(' in voxels','（体素）')));
+ set('barBadge',num(a.n)+' '+(links?t('matched pairs','个配对'):transfer?t('omitted controls','个隐藏点'):t('paths','条路径')));
+ set('barHelp',links?hi+t('. Both endpoints are equally far from the start.','. 两个候选端点与起点等距。'):lo+t('. Scores come from the same cases for each method.','. 在同样的样本上比较。'));
+ barChart(records,value,x=>isRate?perc(x):num(x,3),isRate||links?1:0);
+ if(links){
+   tiles([[t('Combined preference','组合算法的胜率'),perc(a.accuracy),num(a.wins)+' / '+num(a.n)+' '+t('wins','胜')],[t('True pairs retained','真配对通过比例'),perc(a.retain),t('Score threshold','分数门槛')+' '+val(a.threshold)],[t('Alternatives retained','干扰配对通过比例'),perc(a.distractor_pass),t('Different annotated tree','来自其他标注树')]]);
+   set('footnote',t('A different labeled tree is a challenging alternative. The annotations do not prove the physical strands are distinct. Both candidates may pass the same cutoff.','另一条标注树提供有难度的备选，但两棵标注树是否来自不同物理纤维仍有不确定性。两个候选都可能超过同一门槛。'));
+   table(t('Two kinds of ranking','两种排序指标'),t('Preference counts a tied pair as half a win. AUC compares all positive scores with all alternatives.','配对胜率将平局计半分。AUC 比较所有正样本与所有备选分数。'),
+    [t('Score','分数'),t('Wins','胜'),t('Ties','平'),t('Preference','配对胜率'),'AUC',t('Cutoff','门槛'),t('False pass','备选通过率')],
+    records.map(r=>[r.method==='combined',label(r.method),num(r.wins),num(r.ties),perc(r.accuracy),num(r.auc,3),val(r.threshold),r.distractor_pass==null?'—':perc(r.distractor_pass)]));
+   set('guide',t('For each eligible link we select the nearest eligible end on another labeled path at the same chord length. Both candidate endpoints are supplied. The count of retained positives depends on the fixed score cutoff. Use this experiment for relative ranking in an interactive tool.','对每条合格链接，选取另一路径上弦长相同、距离原终点最近的合格候选点。两个候选事先给定。正样本通过率依赖固定的分数门槛。此测试评估交互式工具中的相对排序能力。'));
+ }else if(transfer){
+   tiles([[t('Combined miss distance','组合算法平均偏差'),num(a.mean,2)+vx,t('One hidden point per file','每个文件隐藏一个点')],[t('Closer than a chord','比直线更近'),num(a.wins_vs_chord)+' / '+num(a.n),t('Same omitted control','同一隐藏点')],[t('Largest miss','最大偏差'),num(a.worst,2)+vx,t('Inspect long gaps','长跨度需复核')]]);
+   set('footnote',$('scan').value==='0332'?t('PHerc. 0332 was absent from training. Manual or assisted controls are imperfect references.','训练未使用 PHerc. 0332。手工或软件辅助的控制点本身也有误差。'):t('Paris 4 is another scan of Scroll 1. Regions may overlap physically with training.','Paris 4 是卷轴 1 的另一版扫描。实体区域与训练数据可能有重合。'));
+   table(t('Distance to the hidden point','到隐藏控制点的距离'),t('Distances use voxels on the working grid at level 2.','距离单位为第 2 层工作网格的体素。'),
+    [t('Method','方法'),t('Mean','平均'),t('Median','中位'),t('Worst','最差'),t('Miss >4','偏差 >4'),t('Beats chord','优于直线')],
+    records.map(r=>[r.method==='combined',label(r.method),num(r.mean,3),num(r.median,3),num(r.worst,3),num(r.over4),r.method==='chord'?'—':num(r.wins_vs_chord)]));
+   set('guide',t('Select one eligible interior control per file by the rule in TRANSFER.md. Fit the neighboring controls and measure the shortest distance to the hidden point. This tests single-point recovery. A curve can cross the right point and follow the wrong strand elsewhere.','按 TRANSFER.md 的规则从每个文件选一个合格的内部控制点，用相邻两点拟合，取曲线到隐藏点的最近距离。这是单点复原测试。曲线可能在这里经过正确位置，却在别处沿着错误纤维前进。'));
+ }else{
+   tiles([[t('Combined mean','组合算法平均误差'),num(a.mean,3)+vx,t('Straight chord','直线')+' · '+num(line.mean,3)],[t('Mean error above 4','均值超过 4'),num(a.over4)+' / '+num(a.n),perc(a.over4/a.n)],[t('Peak error above 4','峰值超过 4'),num(a.max_over4)+' / '+num(a.n),perc(a.max_over4/a.n)]]);
+   set('footnote',t('A low average can hide a local jump. Check the entire span before exporting a trace. The two lengths share many of the same trees.','较低的平均误差仍可能掩盖局部跳层。导出前请检查整段。两种长度用了许多相同的树。'));
+   table(t('Error and runtime','误差和耗时'),t('Each path contributes one mean over sampled positions. The peak is the largest sampled deviation.','每条路径对采样位置的偏差取平均，峰值是采样位置中的最大偏差。'),
+    [t('Method','方法'),t('Mean','平均'),t('Median','中位'),'P90',t('Mean >4','均值 >4'),t('Peak >4','峰值 >4'),t('Median ms','毫秒中位数')],
+    records.map(r=>[r.method==='combined',label(r.method),num(r.mean,3),num(r.median,3),num(r.p90,3),num(r.over4),num(r.max_over4),num(r.median_ms,2)]));
+   set('guide',t('* Cubic interpolation uses extra tangent information. † The SD2 transfer uses original-resolution CT, a narrower tile margin and no sheet normals. Training labels might overlap on Scroll 1. Its timings exclude volume inference. See REFERENCE.md. Annotation agreement cannot establish sheet identity or reading progress.','* 三次插值额外使用标注切线。† SD2 迁移使用原档网格、较窄的块边距，未提供纸面法线。卷轴 1 可能存在训练标注重合。耗时不含整块推理。详见 REFERENCE.md。与标注吻合不足以确认纸层身份或文字识读成果。'));
+ }
+}
+function refresh(){if(mode==='Review')reviewPage();else otherPage()}
+for(const k of tables)$('go'+k).addEventListener('click',()=>{if(k!==mode){mode=k;$('metric').replaceChildren();headline();refresh()}});
+$('language').addEventListener('click',()=>{zh=!zh;headline();refresh()});
+for(const id of ['block','solver','click','span','metric','scan'])$(id).addEventListener('change',refresh);
+$('budget').addEventListener('input',reviewPage);
+let queued;
+window.addEventListener('resize',()=>{cancelAnimationFrame(queued);queued=requestAnimationFrame(refresh)});
+headline();refresh();
+</script></body></html>

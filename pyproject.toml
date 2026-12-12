@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ct-fiber-trace"
+version = "0.1.0"
+description = "CPU tracing and review of papyrus fiber links between two clicks in CT"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {file = "LICENSE"}
+dependencies = ["numpy>=1.24", "scipy>=1.10", "tifffile>=2023.1"]
+
+[project.urls]
+Repository = "https://github.com/SYHDSGwater/ct-fiber-trace"
+Documentation = "https://github.com/SYHDSGwater/ct-fiber-trace/blob/main/docs/WORKFLOW.md"
+
+[project.scripts]
+ctfiber = "ctfiber.__main__:main"
+ctfiber-view = "ctfiber.viewer:main"
+ctfiber-audit = "ctfiber.audit:main"
+ctfiber-rank = "ctfiber.choose:main"
+
+[project.optional-dependencies]
+zarr = ["zarr>=2.16"]
+training = ["torch>=2.6"]
+
+[tool.setuptools]
+packages = ["ctfiber"]
+
+[tool.setuptools.package-data]
+ctfiber = ["web/*.html", "web/*.css", "web/*.js", "bridge.npz"]
+
+[tool.black]
+line-length = 100
+target-version = ["py311"]

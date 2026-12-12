@@ -1,0 +1,16 @@
+{
+  "cube": "s1_00997_02497_02997_256",
+  "shape": [
+    256,
+    256,
+    256
+  ],
+  "inference_seconds": 550.8414576000068,
+  "inference_threads": 4,
+  "tracing_threads": 1,
+  "beam": 8,
+  "core": 64,
+  "margin": 32,
+  "checkpoint_sha256": "2528a46e38844c06e591084f1dc1af9442ccb45a17aae9b2a68441e6028bbdd6",
+  "torch": "2.15.0+cpu"
+}

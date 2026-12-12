@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CT Fiber Trace</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header><div class="bar">
+  <div class="brand"><svg viewBox="0 0 44 28" width="44" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><path d="M3 12C22 12 20 2 41 2M3 18C22 18 20 9 41 9M3 24C22 24 20 16 41 16"/></g></svg>CT Fiber Trace</div>
+  <div class="pill"><span></span>Local · <strong id="mode">loading</strong></div>
+</div></header>
+<main>
+  <div class="row title">
+    <div><p class="kicker">VOLUME</p><h1 id="volume">Loading scan…</h1><small id="shape"></small></div>
+    <div class="actions" id="choose" hidden>
+      <button id="prev" title="Previous fiber" aria-label="Previous fiber">←</button>
+      <label><span class="screen" id="case-label">Annotated fiber</span><select id="case"></select></label>
+      <button id="next" title="Next fiber" aria-label="Next fiber">→</button>
+    </div>
+  </div>
+  <p id="queue" hidden>Review queue · Weakest links first. Each view shows a new trace between two existing controls. Export creates a separate segment.</p>
+  <div id="error" role="alert" hidden></div>
+  <div class="board" id="board">
+    <section class="card stack">
+      <div class="row"><h2>Along the fiber</h2><label class="check"><input type="checkbox" id="overlay" checked> Overlays</label></div>
+      <div class="legend"><span class="trace">Proposed path</span><span class="chord">Straight line</span>
+        <label id="ann" hidden><input id="manual" type="checkbox"><span class="truth" id="truth">Manual reference</span></label>
+      </div>
+      <div class="strip"><canvas id="profile0" width="900" height="330" aria-label="First longitudinal profile"></canvas><b>U</b></div>
+      <div class="strip"><canvas id="profile1" width="900" height="330" aria-label="Second longitudinal profile"></canvas><b>V</b></div>
+      <div class="slider"><label for="depth">Section</label><input type="range" id="depth" min="1" value="2" max="128"><output id="idx" for="depth"></output></div>
+      <p class="tip">Click either profile or use the arrow keys to move along the span. Each view follows the path on the other axis.</p>
+      <p class="tip" id="reveal" role="status" hidden></p>
+    </section>
+    <section class="card review">
+      <div class="row"><h2>Cross-section</h2><button class="text" id="worst" title="Inspect the largest model spread">Review point</button></div>
+      <div class="plane"><canvas id="slice" width="460" height="460" aria-label="Cross-section. Click the fiber center to add a correction."></canvas></div>
+      <div class="coords" id="coords">Z — &nbsp; Y — &nbsp; X —</div>
+      <p class="tip">Click the fiber center above to pin a correction. The path updates between neighboring clicks.</p>
+      <div class="actions"><button id="undo" disabled>Undo</button><button id="reset" disabled>Reset</button><strong id="count">0 edits</strong></div>
+      <div class="stats">
+        <div><p>Length</p><b id="length">—</b></div>
+        <div><p>Trace time</p><b id="time">—</b></div>
+        <div title="Lowest link score across fitted spans. Lower values warrant closer inspection."><p>Link score</p><b id="support">—</b></div>
+      </div>
+      <p id="warning" role="status" hidden></p>
+      <button class="primary" id="export" disabled>Export VC3D fiber <span>↓</span></button>
+    </section>
+  </div>
+  <details id="edit">
+    <summary>Set endpoints in local voxel coordinates</summary>
+    <form id="form"><div id="fields"></div><button type="submit">Trace endpoints</button></form>
+    <p class="tip">Changing the endpoints starts a new trace. The manual overlay is available only for the original demo endpoints.</p>
+  </details>
+  <footer>Lower scores suggest a closer look. Compare spans of similar length scored with the same method. <span>Processed on this computer.</span></footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "created_utc": "2026-12-12T19:18:30+00:00",
+  "description": "Local record before scoring omitted controls, after scoring on archived skeletons. Text normalized to LF. No third-party timestamp.",
+  "sha256": {
+    "study/lock.json": "8985aa83e73d63b1609cb5f685ca7b7c644b8cec83260526546f5bb410be9a87",
+    "TRANSFER.md": "1f1f1889e9ca7d844effc60708685a98eee3ec229b82b88bdf0e458978a0a602",
+    "study/transfer-index.json": "f562fe94517e858678f0474a388ba99bfbf45beb063cbb13b58d2841daae1f87",
+    "tools/transfer_data.py": "f24aeceeceaeb134f335693d6991ce635cef7eb80e22b1e15a93d189c243c1a4",
+    "tools/transfer.py": "e479e98322c22b7c3d997d0958279e152f3dcc2497196e1a32033bb2d1723f55",
+    "ctfiber/frames.py": "f09c3b9eacdbe69953fc71d7cd3d08d54c655d8e8302b794f58748d51e86fdf3"
+  }
+}

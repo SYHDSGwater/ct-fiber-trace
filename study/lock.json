@@ -1,0 +1,35 @@
+{
+  "created_utc": "2026-12-12T18:24:15+00:00",
+  "description": "Local record before scoring the five test blocks. Text files normalized to LF. This is not a third-party timestamp.",
+  "data_sha256": "28aaad88aa31c37c9bf5412cd9c451db6035af34103ca7435fb7662bb9cf1fd1",
+  "sd2_sha256": "2528a46e38844c06e591084f1dc1af9442ccb45a17aae9b2a68441e6028bbdd6",
+  "threads": {
+    "registration_and_numpy": 1,
+    "sd2_inference": 4,
+    "sd2_tracing": 1
+  },
+  "sha256": {
+    "PROTOCOL.md": "c62f273b3ba0f467ba749db01a4e50f183681a7138ebca64c1d35588f80dcaad",
+    "STRESS_TESTS.md": "106ca9c94849d426e015ddc7475a3c39b42eb831de3cfcb81191093645b8c52a",
+    "REFERENCE.md": "bdceca0f50fb55d259bb3693199da6fafd524a67dee2ae8ecdc668711865ebd4",
+    "ctfiber/bridge.npz": "1329408e0dc30614602cd78ce4bd6c32b1c3ebffd7879eecb79abc3fa76f21d4",
+    "ctfiber/api.py": "27ca723777032e15b6a434a32e0e0247543b5534433334713bb42d6d31710927",
+    "ctfiber/registration.py": "edd7df431486d9d2bd0697eb63480216c41c7768d5f58a69f678a8e31186a7ca",
+    "ctfiber/dataset.py": "d2acd5bb221162ab62fb1c1511289b76c9d6ffaf4761f34bba237f10fd7e9b80",
+    "ctfiber/geometry.py": "50514d6510bf02aef12266f62dfba6f56a62b453d4b71935e0a787d3d29d5028",
+    "ctfiber/metrics.py": "36d5bf37800e9c9cddabd8763cca2a93ec130f2cbf61603e333d321ad5e787d7",
+    "ctfiber/portable.py": "8c9d46fdbd12a7082f9eeebf5d2d83e833fb7fff7078b290fd5e7a1f99177a03",
+    "ctfiber/learned.py": "3dba1eeec285755efbd5b4a973ec2ae978006237d3f924300c889ad81d93bbca",
+    "ctfiber/io.py": "f1afdcae21adb91cc397791dbff3f0264cdd1d25ce65d0c92e6b031a5d7e7ce9",
+    "tools/alternatives.py": "de019afb2a447575b73e59e49a33fee4c2cac8aabf4d6e2222c9a4c26f4a1978",
+    "tools/architecture.py": "6d802ced0a0ba662494fe1d5d8e7936365a8679f264695d0ccb9f2963322ce94",
+    "tools/benchmark_sd2.py": "b72b02000561322857e092b08aa20156f709d3e4b5c0f99a2a491a68890ed7a7",
+    "tools/evaluate.py": "94f5696bb81f1f712da20cd517c519bb698d1cbc4d9b88a14045a653d0426b18",
+    "tools/get_data.py": "ab98c57c70ea32c716ad94c98484911a123ff19ce87671e451c3daafdc5b1054",
+    "tools/prepare_villa.py": "ea4e7dd3b4795bd931db58f6b4ead73caaa8508e9dbeda9e5a93b502a314e9aa",
+    "tools/sd2_reference.py": "0962776ea9a269c81272bc145e73f2e3b00c26bbf3646884c5616497760349f5",
+    "tools/train_bridge.py": "a5ed91187927c6de3ecc3e4cc5ca58791030c515478445bd2ca7c7d4b48966e8",
+    "tools/villa_sha256.json": "427c7e82a8fb9b76bd9065782cfede38cbc5dff229d11b855254d4105d603432",
+    "tools/summarize.py": "9566f0654ea98d78780bc073aec8c95da7f05ebee7f83fca71cfff3a6c8eb6e9"
+  }
+}

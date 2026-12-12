@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>CT Fiber Trace · Study explorer</title><link rel="icon" href="data:,">
+<style>
+:root{color-scheme:light;--ink:#112d2d;--muted:#465f62;--page:#f5f6f2;--card:#fff;--teal:#006d62;--bright:#3cd6b4;--red:#af4b22;--border:#d1dcd7;--soft:#e3f4ec}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:15px/1.5 "Segoe UI","Microsoft YaHei",Arial,sans-serif;font-variant-numeric:tabular-nums}
+header{background:#102e2b;color:white}.bar,main{max-width:1200px;margin:auto;padding:0 24px}
+.bar,.flex,.legend,.brand,nav,.modes,.control{display:flex;align-items:center}
+.bar,.flex{justify-content:space-between;gap:12px}.bar{height:62px}.brand{gap:12px;font-weight:720;font-size:18px;letter-spacing:-.5px}
+nav{gap:22px;font-size:13px;color:#d2ece6}nav button{background:transparent;color:white;border-color:#7aa69f}
+button,select,input{font:inherit;color:inherit}button,select{cursor:pointer;background:#fff;border:1px solid #b9cac4;padding:7px 13px;border-radius:7px;font-size:14px;min-height:38px}
+select{max-width:100%;padding-right:8px}button:hover{border-color:var(--teal);background:var(--soft);color:#103e3b}
+button:disabled{cursor:default;opacity:.45}
+button:focus-visible,select:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #ed9335;outline-offset:2px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(30px,3.4vw,43px);line-height:1.22;letter-spacing:-1.5px;margin:6px 0 9px}h2{font-size:20px;line-height:1.25;letter-spacing:-.5px}h3{font-size:15px}
+.desc{color:var(--muted);max-width:900px;line-height:1.52}.eyebrow{font:600 12px/1.45 Consolas,monospace;text-transform:uppercase;letter-spacing:1.8px;color:var(--teal)}
+.intro{margin:29px 0 21px}.controls{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:end;margin-bottom:17px}
+.control{flex-direction:column;align-items:stretch;gap:5px;font-size:12px;font-weight:650;color:#3c5050}
+.modes{padding:3px;border-radius:9px;border:1px solid #baccc6;background:#fff;gap:3px}
+.modes button{border:0;font-weight:550;font-size:14px;min-height:33px;padding:6px 16px;color:#456160}
+.modes button.active{background:var(--teal);color:white}
+.control select{color:var(--ink);font-weight:500;height:41px}
+#cube{min-width:164px}#baseline{min-width:160px}
+.grid{display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,1fr);gap:18px}
+.panel,.stats{border:1px solid var(--border);background:var(--card);border-radius:14px}
+.panel{padding:20px 22px;min-width:0}.stats{display:grid;grid-template-columns:repeat(4,1fr);margin-bottom:16px;padding:16px 0}
+.stats section{padding:0 22px;border-left:1px solid #dce8e2}.stats section:first-child{border:0}
+.label,.hint,footer,.small{font-size:13px;color:var(--muted)}.label{font-weight:500}
+.big{font-size:31px;line-height:1.13;letter-spacing:-.8px;font-weight:680;margin-top:5px}
+.good{color:var(--teal)}.bad{color:var(--red)}
+.legend{gap:16px;font-size:13px;margin-top:12px;color:var(--muted);flex-wrap:wrap}
+.key{display:inline-flex;align-items:center;gap:6px}
+.key:before{content:"";width:10px;height:10px;background:var(--teal);border-radius:50%}
+.key.worse:before{background:var(--red);border-radius:2px}
+.key.equal:before{height:1px;width:18px;background:0;border-top:2px dashed #61716c;border-radius:0}
+.canvas{width:min(100%,495px);margin:0 auto;position:relative}
+canvas{width:100%;display:block;cursor:crosshair;touch-action:pan-y}
+#hover{position:absolute;font-size:12px;color:#fff;background:#142d2eeb;border-radius:6px;padding:6px 10px;pointer-events:none;white-space:pre;line-height:1.6;box-shadow:0 3px 12px #142d2e22}
+.hint{margin-top:8px}.details .flex{flex-wrap:wrap}.compact button{min-width:38px;padding:3px 10px;font-size:18px}.compact{display:flex;gap:6px;align-items:center}
+#selectCase{display:block;width:100%;font-size:14px;padding:8px;margin:9px 0 14px;height:42px;background:#f7f9f7}
+#filter,#sort{min-height:34px;font-size:13px;padding:6px 9px}
+.rack{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap;margin-top:15px}
+.note{margin:12px 0 7px;border-radius:9px;background:#e9f5ef;padding:11px 13px;font-size:14px;color:#165746}
+.note.warn{background:#fff1e8;color:#8a3d19}
+table{border-collapse:collapse;font-size:14px;width:100%}td{padding:7px 1px;border-bottom:1px solid #e3e9e6;color:var(--muted)}td:last-child{text-align:right;font-weight:630;color:var(--ink);padding-left:15px;overflow-wrap:anywhere}
+.actions{display:flex;align-items:center;justify-content:space-between;margin:16px 0 8px;gap:12px}.actions button{background:var(--teal);color:#fff;border:0;padding:6px 11px;font-size:13px;min-height:32px}
+textarea{resize:vertical;background:#102e2b;color:#e9f8f1;width:100%;padding:11px 14px;border-radius:8px;font:12.5px/1.55 Consolas,monospace;border:0;min-height:88px;display:block;overflow:auto}
+textarea::selection{background:#327973;color:white}
+.tail{padding:17px 0 5px;font-size:14px;color:var(--muted);line-height:1.65}.tail b{color:var(--ink)}
+footer{margin:17px 0 32px;border-top:1px solid var(--border);padding-top:14px;line-height:1.6}
+[hidden]{display:none!important}
+@media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}.panel{padding:16px 19px}.big{font-size:28px}.stats section{padding:0 15px}.control{flex:1 1 auto}.modes button{flex:1}}
+@media(max-width:630px){nav>span{display:none}.bar,main{padding:0 14px}.bar{height:54px}.brand{font-size:17px}nav button{min-height:32px;font-size:13px}.stats{grid-template-columns:1fr 1fr;padding:0}.stats section{padding:12px 14px}.stats section:nth-child(odd){border-left:0}.stats section:nth-child(n+3){border-top:1px solid var(--border)}.intro{margin:20px 0 15px}.controls{gap:10px}.control{min-width:0;max-width:100%}.control:first-child{width:100%}.control select{height:39px;font-size:13px}#cube,#baseline{min-width:120px}.modes button{font-size:13px;padding:6px 7px}.legend{gap:8px 11px}.big{font-size:26px}h1{letter-spacing:-.9px}.panel{padding:15px 14px}.eyebrow{font-size:11px}#sort,#filter{flex:auto}.hint,.label,.small,footer{font-size:12.5px}h2{font-size:18px}.grid{gap:12px}}
+</style>
+</head><body>
+<header><div class="bar">
+ <div class="brand"><svg width="39" height="27" viewBox="0 0 44 28" aria-hidden="true"><path d="M2 13C17 13 21 2 42 2M2 20C17 20 21 9 42 9M2 27C17 27 21 16 42 16" fill="none" stroke="#71e6c9" stroke-width="2.4" stroke-linecap="round"/></svg>CT Fiber Trace</div>
+ <nav><span id="tag"></span><button id="lang"></button></nav>
+</div></header>
+<main>
+<section class="intro"><p class="eyebrow" id="kicker"></p><h1 id="title"></h1><p class="desc" id="desc"></p></section>
+<div class="controls">
+ <div class="control"><span id="experiment"></span><div class="modes"><button id="arc"></button><button id="match"></button><button id="point"></button></div></div>
+ <label class="control" id="spanBox"><span id="spanLabel"></span><select id="span"><option>64</option><option>128</option></select></label>
+ <label class="control"><span id="cubeLabel"></span><select id="cube"></select></label>
+ <label class="control" id="baseBox"><span id="baseLabel"></span><select id="baseline"></select></label>
+</div>
+<div class="stats" id="summary" aria-live="polite"></div>
+<div class="grid">
+ <section class="panel plot"><div class="flex"><h2 id="chartTitle"></h2><span class="small" id="count"></span></div>
+ <div class="legend"><span id="better" class="key"></span><span id="worse" class="key worse"></span><span id="equal" class="key equal"></span><label><input id="scale" type="checkbox"> <span id="scaleName"></span></label></div>
+ <div class="canvas"><canvas width="1100" height="1040" id="chart"></canvas><div id="hover" hidden></div></div>
+ <p class="hint" id="guide"></p>
+ </section>
+ <section class="panel details">
+  <div class="flex"><h2 id="selectorTitle"></h2><div class="compact"><button id="back">←</button><span id="at" class="small"></span><button id="next">→</button></div></div>
+  <div class="rack"><select id="filter"></select><select id="sort"></select></div>
+  <select id="selectCase"></select>
+  <div id="message" class="note" role="status"></div>
+  <table aria-live="polite"><tbody id="rows"></tbody></table>
+  <div class="actions"><h3 id="play"></h3><button id="copy"></button></div>
+  <textarea id="cmd" readonly spellcheck="false"></textarea>
+  <p id="how" class="hint"></p>
+ </section>
+</div>
+<div class="tail"><b id="limit"></b> <span id="caution"></span></div>
+<footer id="credit"></footer>
+</main>
+<script>
+"use strict";
+const raw=/*CASES*/;
+const $=id=>document.getElementById(id), set=(id,value)=>{$(id).textContent=value};
+let zh=location.hash==='#zh',mode='arc',list=[],sample=[],item=null,coords=[],hovered=null;
+const t=(a,b)=>zh?b:a, num=n=>n.toLocaleString('en-US'), fx=(v,d=2)=>Number(v).toFixed(d), pct=v=>fx(100*v,1)+'%';
+const name=c=>({'0332':'PHerc. 0332','paris':'PHerc. Paris 4'}[c]||c);
+const label=k=>({
+ chord:t('Straight line','直线'),registration:t('Registration','图像配准'),brightness:t('Brightness','亮度基线'),plain_ssd:t('Plain patch matching','普通块匹配'),
+ extra_tangents:t('Extra tangents','附加切向信息'),sd2:t('SD2 transfer *','SD2 迁移对照 *'),combined:t('Combined','组合算法')
+})[k];
+const byId=r=>[r.cube,r.span,r.id].join('/'), better=r=>mode==='match'?r.pos>r.neg:r.combined<r[$('baseline').value];
+const base=()=>$('baseline').value;
+const nums=r=>mode==='match'?[r.neg,r.pos]:[r[base()],r.combined];
+const delta=r=>mode==='match'?r.pos-r.neg:r[base()]-r.combined;
+const mean=(arr,f)=>arr.reduce((sum,x)=>sum+f(x),0)/arr.length;
+const ordered=(arr,f)=>[...arr].sort((a,b)=>f(a)-f(b)||byId(a).localeCompare(byId(b),'en'));
+const med=(arr,f)=>{const a=ordered(arr,f),i=a.length>>1;return a.length%2?f(a[i]):(f(a[i-1])+f(a[i]))/2};
+const buttons=['arc','match','point'];
+function opts(id,choices,def,previous) {
+ const el=$(id);el.replaceChildren();
+ choices.forEach(([v,k])=>el.add(new Option(k,v)));
+ el.value=choices.some(a=>a[0]===previous)?previous:def;
+}
+function configure(keep=false) {
+ document.documentElement.lang=zh?'zh-CN':'en';
+ const transfer=mode==='point',pair=mode==='match';
+ set('lang',t('简体中文','English'));set('tag',t('Offline study explorer','离线实验浏览器'));
+ set('kicker',t('Vesuvius Challenge  /  Fiber tracing','维苏威挑战赛  /  纸莎草纤维追踪'));
+ set('title',pair?t('Which endpoint belongs to the fiber?','哪个端点属于同一根纤维？'):transfer?t('Can we recover a missing click?','能找回隐藏的中间标注点吗？'):t('How closely does a trace follow a fiber?','两点之间，算法能多准确地沿着纤维走？'));
+ set('desc',pair?t('Two links share a start and have the same length. The second endpoint lies either on the original annotation or on a nearby annotated path. Higher scores rank first.','两个候选共用起点，直线距离相等。一个终点来自原标注，另一个来自附近的另一条标注。分数更高的候选排在前面。'):
+ transfer?t('Hide one control in each eligible VC3D file. Measure the shortest distance from the hidden point to the proposed curve, in level-2 voxels.','每个符合条件的 VC3D 文件隐藏一个中间点，测量它到预测曲线的最短距离。单位为第 2 层体素。'):
+ t('Give the algorithm two clicks and the CT scan. Compare the proposed path with a manual centerline at equal fractions of arc length. Lower errors are better.','只给出两次点击的位置和 CT 数据。沿预测曲线和人工标注各自的弧长等比例采样，比较对应点的平均距离。误差越低越好。'));
+ set('experiment',t('Experiment','实验'));set('arc',t('Path error','路径误差'));set('match',t('Endpoint choice','端点选择'));set('point',t('2026 scans','2026 扫描'));
+ buttons.forEach(k=>{$(k).classList.toggle('active',mode===k);$(k).setAttribute('aria-pressed',mode===k)});
+ $('spanBox').hidden=transfer;$('baseBox').hidden=pair;
+ set('spanLabel',t('Arc length (vx)','弧长（体素）'));set('cubeLabel',transfer?t('Scan','扫描'):t('Test block','测试区域'));set('baseLabel',t('Compare with','对照方法'));
+ const volumes=[...new Set(raw.filter(r=>!!r.span!==transfer).map(r=>r.cube))].sort();
+ const source=volumes.map(c=>[c,name(c)]);
+ if(!transfer)source.unshift(['all',t('All five blocks','全部五个区域')]);
+ opts('cube',source,source[0][0],$('cube').value);
+ let baselines=['chord','registration','brightness','plain_ssd'];
+ if(!transfer)baselines.push('extra_tangents');
+ if(!transfer&&raw[0].sd2!==undefined)baselines.push('sd2');
+ opts('baseline',baselines.map(m=>[m,label(m)]),'chord',$('baseline').value);
+ const filters=[['all',t('All cases','所有样本')],['loss',pair?t('Ranked incorrectly','排序错误'):t('Higher error','误差变大')]];
+ if(!pair)filters.push(['tail',t('Error above 4 vx','误差大于 4 体素')]);
+ opts('filter',filters,'all',keep?$('filter').value:'');
+ opts('sort',[['worst',pair?t('Smallest margin','分差从小到大'):t('Largest error','误差从大到小')],['middle',t('Near median','接近中位数')],['gain',t('Largest gain','提升最大')]],'worst',keep?$('sort').value:'');
+ set('chartTitle',pair?t('Link scores','连接分数'):t('Error per case','每例误差'));set('selectorTitle',t('Inspect a case','查看样本'));
+ set('better',pair?t('Original first','原标注优先'):t('Lower error','误差下降'));set('worse',pair?t('Other first','另一标注优先'):t('Higher error','误差上升'));set('equal',t('Tie line','相等线'));
+ set('play',t('Replay locally','本地复现'));set('limit',t('Interpretation','结果解读'));set('copy',t('Copy commands','复制命令'));
+ set('scaleName',t('Asinh axes','非线性轴（asinh）'));
+ if (!keep) $('scale').checked=pair||transfer;
+ $('chart').setAttribute('aria-label',$('chartTitle').textContent);
+ ['filter','sort','selectCase','back','next','cmd'].forEach((id,i)=>$(id).setAttribute('aria-label',t(['Case filter','Sort by','Choose case','Previous','Next','Replay commands'][i],['筛选','排序','选择样本','上一个','下一个','复现命令'][i])));
+ set('credit',t('CT Fiber Trace  ·  Scores from EduceLab-Scrolls and Vesuvius Challenge data. This page contains no scans, control positions or manuscript text. All figures are local.','CT Fiber Trace  ·  评分数据来自 EduceLab-Scrolls 和维苏威挑战赛。页面不含扫描图像、坐标或文稿文字，所有计算均在本地进行。'));
+ refresh(keep);
+}
+
+function metric(title,value,style='') {
+ const box=document.createElement('section');
+ const p=document.createElement('div');p.className='label';p.textContent=title;
+ const v=document.createElement('div');v.className='big '+style;v.textContent=value;
+ box.append(p,v);$('summary').append(box);
+}
+function refresh(keep=false){
+ const cube=$('cube').value,span=mode==='point'?0:+$('span').value,key=base();
+ const current=keep?item:null;
+ sample=raw.filter(r=>r.span===span&&(cube==='all'||cube===r.cube)&&(mode!=='match'||r.alt!==undefined));
+ $('summary').replaceChildren();
+ const n=sample.length,wins=sample.filter(better).length;
+ set('count',t('n = ','样本数 ')+num(n));
+ const p=sample.filter(r=>r.combined>4).length;
+ if(mode==='match'){
+  const c=span===64?-3.5:-6;
+  metric(t('Original ranked first','原标注排在首位'),wins+' / '+num(n),'good');
+  metric(t('Pair accuracy','两选一正确率'),pct(wins/n),'good');
+  metric(t('Original passes','原标注通过率'),pct(mean(sample,r=>+(r.pos>=c))));
+  metric(t('Other passes','另一标注通过率'),pct(mean(sample,r=>+(r.neg>=c))),'bad');
+  set('caution',t('Pairs are a matched subset. An alternative annotation can occasionally be part of the same physical fiber. The last two rates use a fixed threshold of ','仅比较符合匹配条件的样本。不同编号有时也可能是同一根纤维。最后两列使用预先设定的通过阈值 ')+c+t('. Scores are uncalibrated.','。分数不能当作概率。'));
+ }else{
+  const alt=mean(sample,r=>r[key]),score=mean(sample,r=>r.combined),drop=1-score/alt;
+  metric(label(key)+t(' · mean',' · 平均'),fx(alt)+' vx');
+  metric(label('combined')+t(' · mean',' · 平均'),fx(score)+' vx','good');
+  metric(t('Relative reduction','平均误差降幅'),pct(drop),drop<0?'bad':'good');
+  metric(t('Combined above 4 vx','组合算法超过 4 体素'),p+' / '+num(n));
+  let caution=mode==='point'?t('One omitted control per file, potentially software-assisted. PHerc. 0332 is a different scroll. Paris 4 is a new scan of Scroll 1. This test measures a single point and cannot validate a whole path.','每个文件隐藏一个控制点，原标注可能有软件辅助。PHerc. 0332 是训练中未见过的卷轴，Paris 4 是卷轴 1 的另一次扫描。单点误差无法验证整条路径。'):
+    t('The same trees can occur at both lengths. Blocks have different numbers of examples. Even low average error can hide a local jump. Four voxels is a study threshold.','两个长度档可能用到同一条纤维，各区域样本数不均。局部偏离可能被较低的平均误差掩盖。4 体素是本研究选用的阈值。');
+  if(key==='sd2')caution+=' '+t('* SD2 is a transfer reference. Scan resolution, tiling and normals differ from the native workflow. Scroll 1 training labels may overlap. See REFERENCE.md.','* SD2 为迁移对照。扫描分辨率、分块方式和法向量与原生流程不同，且卷轴 1 的训练标注可能有重合。详见 REFERENCE.md。');
+  if(key==='extra_tangents')caution+=' '+t('This cubic interpolation uses two additional outer controls.','这个三次曲线对照额外使用了两个外部控制点。');
+  set('caution',caution);
+ }
+ set('guide',t('Select a dot to see its details. The plot and totals use the full selection above. Filters on the right affect the case list only.','点选散点查看样本。图表和总数由顶部条件决定，样本筛选只改变列表。'));
+ const filtered=$('filter');
+ for(let o of filtered.options){
+  o.disabled=!sample.some(r=>allows(r,o.value));
+ }
+ if(filtered.selectedOptions[0].disabled)filtered.value='all';
+ rebuild(current);
+}
+function allows(r,v){return v==='tail'?r.combined>4:v==='loss'?delta(r)<0:true}
+function rebuild(prefer=null){
+ const val=$('sort').value,filter=$('filter').value;
+ const subset=sample.filter(r=>allows(r,filter));
+ const estimate=r=>mode==='match'?delta(r):r.combined,mid=med(subset,estimate);
+ const metric=val==='gain'?r=>-delta(r):val==='middle'?r=>Math.abs(estimate(r)-mid):mode==='match'?delta:r=>-estimate(r);
+ list=ordered(subset,metric);
+ const options=list.map(r=>[byId(r),name(r.cube)+'  /  '+(mode==='point'?r.id.slice(0,10):t('Tree ','编号 ')+r.id)+'  ·  '+fx(estimate(r))+(mode==='match'?'':' vx')]);
+ opts('selectCase',options,options[0][0],prefer?byId(prefer):'');
+ choose(list.find(r=>byId(r)===$('selectCase').value));
+}
+function detail(key,value){
+ const tr=document.createElement('tr');
+ for(const cell of [key,value]){const td=document.createElement('td');td.textContent=cell;tr.append(td)}
+ $('rows').append(tr);
+}
+function choose(r) {
+ const i=list.indexOf(r);
+ if(i<0)return;
+ item=r;$('selectCase').value=byId(r);
+ set('at',num(i+1)+' / '+num(list.length));
+ $('back').disabled=i===0;$('next').disabled=i===list.length-1;
+ $('rows').replaceChildren();
+ const d=delta(r);
+ $('message').classList.toggle('warn',d<0);
+ let msg;
+ if(mode==='match'){
+  msg=d<0?t('The other annotation ranks higher. Inspect both paths.','另一条标注得分更高，请检查这两条路径。'):t('The original annotation ranks higher. Both choices still need inspection.','原标注得分较高，两个候选仍需人工核对。');
+  detail(t('Original score','原标注分数'),fx(r.pos));
+  detail(t('Alternative score','另一标注分数'),fx(r.neg));
+  detail(t('Margin','分差'),fx(d));
+  detail(t('Other tree','另一条标注编号'),r.alt);
+  detail(t('Endpoint separation','两终点间距'),fx(r.sep,1)+' vx');
+ }else{
+  msg=t('Mean error','平均误差');
+  if(mode==='point')msg=t('Point distance','单点距离');
+  msg+=d<0?t(' increases by ','较对照增加 '):t(' decreases by ','较对照减少 ');
+  msg+=fx(Math.abs(d))+' vx'+t(' relative to the selected baseline.','。');
+  if(r.combined>4) {
+    $('message').classList.add('warn');
+    msg+=t(' The trace exceeds the four-voxel threshold.','仍超过 4 体素阈值。');
+  }
+  detail(label(base()),fx(r[base()],3)+' vx');
+  detail(label('combined'),fx(r.combined,3)+' vx');
+  if(mode==='point'){
+    detail(t('Click separation','两端点间距'),fx(r.distance,1)+' vx');
+    detail(t('Record','记录编号'),r.id);
+  }else{
+    detail(t('Largest local error','最大局部误差'),fx(r.maxerr)+' vx');
+    if(r.span===128) detail(t('With ideal center click','加入理想中点后'),fx(r.center)+' vx');
+  }
+  detail(t('Link score','连接分数'),fx(r.score));
+ }
+ set('message',msg);
+ let command;
+ if(mode==='point'){
+  const args=' --source '+r.cube+' --record '+r.id;
+  command='python tools/transfer_data.py work/transfer'+args+'\npython tools/replay.py --transfer work/transfer'+args;
+  set('how',t('Run from the source folder. The first command caches the public files for this case. Turn on Omitted control to inspect the point. Check the data terms in the README.','在源码目录执行。第一条命令下载本例所需的公开小块。勾选 Omitted control 查看隐藏点。数据使用条款见 README。'));
+ }else{
+  command='python tools/replay.py --archive work/fiber-skeletons.zip --cube '+r.cube+' --span '+r.span+' --record '+r.id+(mode==='match'?' --compare':'');
+  set('how',t('Run from the source folder with the data in work/. The viewer opens the combined trace. ','在源码目录执行，先将数据放入 work/。查看器默认使用组合算法。')+(mode==='match'?t('End 1 is on the original annotation.','End 1 来自原标注。'):t('See the README for setup.','安装步骤见 README。')));
+ }
+ $('cmd').value=command;$('cmd').rows=mode==='point'?5:3;
+ set('copy',t('Copy commands','复制命令'));
+ hideTip();draw();
+}
+function draw(){
+ const cv=$('chart'),ctx=cv.getContext('2d');
+ ctx.setTransform(2,0,0,2,0,0);
+ ctx.clearRect(0,0,550,520);
+ const pair=mode==='match';
+ const all=sample.flatMap(nums);
+ const low=Math.min(0,...all),high=Math.max(0,...all);
+ const rawStep=(high-low)/5,exp=Math.pow(10,Math.floor(Math.log10(rawStep||1)));
+ const step=([1,1.5,2,2.5,3,4,5,6,8,10].find(k=>k*exp>=rawStep)||10)*exp;
+ let a=Math.floor(low/step)*step,b=Math.max(a+step,Math.ceil(high/step)*step);
+ let ticks=Array.from({length:Math.round((b-a)/step)+1},(_,i)=>+(a+i*step).toFixed(2));
+ const warp=$('scale').checked;
+ if(warp) {
+   const unit=[0,1,2,3,5,10,20,50,100,200,500,1000];
+   const values=unit.slice(1).reverse().map(x=>-x).concat(unit);
+   a=values.filter(x=>x<=low).at(-1);b=values.find(x=>x>=high);
+   if(a===b)b=a+1;
+   const wide=high-low>25;
+   ticks=values.filter(x=>x>=a&&x<=b&&(!wide||![1,3].includes(Math.abs(x))||x===a||x===b));
+ }
+ const left=67,top=21,size=431;
+ const tr=warp?x=>Math.asinh(x/1.5):x=>x;
+ const unit=x=>(tr(x)-tr(a))/(tr(b)-tr(a));
+ const X=x=>left+unit(x)*size,Y=y=>top+size-unit(y)*size;
+ const line=(x,y,u,v,color='#dde4df',width=1)=>{
+   ctx.strokeStyle=color;ctx.lineWidth=width;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(u,v);ctx.stroke();
+ };
+ ctx.fillStyle='#f0f8f4';ctx.beginPath();ctx.moveTo(X(a),Y(a));ctx.lineTo(X(b),Y(b));
+ ctx.lineTo(X(pair?a:b),Y(pair?b:a));ctx.closePath();ctx.fill();
+ ctx.font='17px "Segoe UI", "Microsoft YaHei", sans-serif';
+ ctx.fillStyle='#4c6061';ctx.textBaseline='middle';
+ for(const n of ticks){
+   line(X(n),Y(a),X(n),Y(b));line(X(a),Y(n),X(b),Y(n));
+   ctx.textAlign='center';ctx.fillText(String(n),X(n),Y(a)+19);
+   ctx.textAlign='right';ctx.fillText(String(n),left-11,Y(n));
+ }
+ ctx.textAlign='center';ctx.font='600 18px "Segoe UI","Microsoft YaHei",sans-serif';ctx.fillStyle='#183635';
+ ctx.fillText(pair?t('Other annotation score','另一标注分数'):label(base())+t(' error (vx)','误差（体素）'),left+size/2,506);
+ ctx.save();ctx.translate(13,top+size/2);ctx.rotate(-Math.PI/2);
+ ctx.fillText(pair?t('Original score','原标注分数'):t('Combined error (vx)','组合算法误差（体素）'),0,0);
+ ctx.restore();ctx.setLineDash([5,5]);line(X(a),Y(a),X(b),Y(b),'#6a7e76',1.4);ctx.setLineDash([]);
+ coords=sample.map(r=>{const [x,y]=nums(r);return {x:X(x),y:Y(y),r}});
+ coords.sort((u,v)=>+better(v.r)-+better(u.r));
+ const rad=sample.length>350?3.15:4.7;
+ for(const dot of coords) {
+   const good=better(dot.r),{x,y}=dot;
+   ctx.fillStyle=good?'#007568':'#b04b1e';
+   ctx.globalAlpha=sample.length>350?.5:.73;
+   if(good){ctx.beginPath();ctx.arc(x,y,rad,0,2*Math.PI);ctx.fill()}
+   else ctx.fillRect(x-rad,y-rad,2*rad,2*rad);
+ }
+ ctx.globalAlpha=1;
+ const picked=coords.find(d=>d.r===item);
+ if(picked) {
+   const {x,y}=picked;
+   ctx.lineWidth=2.6;ctx.beginPath();ctx.arc(x,y,9,0,2*Math.PI);
+   ctx.strokeStyle='#fff';ctx.stroke();ctx.strokeStyle='#132c31';
+   ctx.beginPath();ctx.arc(x,y,11,0,2*Math.PI);ctx.stroke();
+ }
+}
+function closest(event) {
+ const box=$('chart').getBoundingClientRect(),x=(event.clientX-box.left)*550/box.width,y=(event.clientY-box.top)*520/box.height;
+ let nearest=null,best=15*15;
+ for(const d of coords){
+   const v=(x-d.x)**2+(y-d.y)**2;
+   if(v<best){best=v;nearest=d}
+ }
+ return nearest;
+}
+function hideTip(){hovered=null;$('hover').hidden=true;}
+$('chart').addEventListener('pointermove',e=>{
+ const d=closest(e);
+ if(!d)return hideTip();
+ if(d===hovered)return;
+ hovered=d;
+ const [x,y]=nums(d.r);
+ set('hover',(mode==='point'?d.r.id.slice(0,12):t('Tree ','编号 ')+d.r.id)+'\n'+fx(x)+'  →  '+fx(y));
+ $('hover').hidden=false;
+ const w=$('chart').clientWidth,h=$('chart').clientHeight;
+ $('hover').style.left=Math.max(0,Math.min(w-$('hover').offsetWidth,w*d.x/550+11))+'px';
+ $('hover').style.top=Math.max(0,Math.min(h-$('hover').offsetHeight,h*d.y/520-$('hover').offsetHeight-10))+'px';
+});
+$('chart').addEventListener('pointerleave',hideTip);
+$('chart').onclick=e=>{
+ const dot=closest(e);if(!dot)return;
+ if(!list.includes(dot.r)){$('filter').value='all';rebuild(dot.r)}else choose(dot.r);
+};
+$('lang').onclick=()=>{zh=!zh;configure(true)};
+$('scale').onchange=()=>{hideTip();draw()};
+buttons.forEach(k=>$(k).onclick=()=>{mode=k;configure()});
+['cube','span','baseline'].forEach(k=>$(k).onchange=()=>refresh());
+['sort','filter'].forEach(k=>$(k).onchange=()=>rebuild());
+$('selectCase').onchange=e=>choose(list.find(r=>byId(r)===e.target.value));
+$('back').onclick=()=>choose(list[list.indexOf(item)-1]);
+$('next').onclick=()=>choose(list[list.indexOf(item)+1]);
+$('copy').onclick=async()=>{
+ let ok=false;
+ try {await navigator.clipboard.writeText($('cmd').value);ok=true}
+ catch(e){$('cmd').focus();$('cmd').select();ok=document.execCommand('copy')}
+ set('copy',ok?t('Copied','已复制'):t('Select and copy','请手动复制'));
+};
+configure();
+</script>
+</body></html>

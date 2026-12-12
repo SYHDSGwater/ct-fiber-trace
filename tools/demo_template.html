@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'">
+  <title>Two endpoints · CT Fiber Trace</title>
+  <style>
+    :root{font:15px/1.55 Inter,"Segoe UI",Arial,sans-serif;--bg:#f4f5f1;--ink:#142f2b;--dim:#536a65;--teal:#006d60;--edge:#d5dfd9;--gold:#ffbf69;--mint:#4af0d4}
+    *{box-sizing:border-box}
+    body,h1,h2,p,figure{margin:0}
+    body{color:var(--ink);background:var(--bg)}
+    main,.bar{width:min(1152px,94%);margin:auto}
+    header{background:#102d29;color:white}
+    .row,.bar,.brand,.tag,.legend,.tools,.actions,.nav,.key{display:flex;align-items:center;gap:10px}
+    .bar,.row,.actions{justify-content:space-between}
+    .brand{font-size:19px;letter-spacing:-.4px;font-weight:650}.bar{padding:14px 0}
+    .tag{color:#a7e8d9;font-size:13px}.tag:before{content:"";display:block;background:#77e1c6;width:7px;height:7px;border-radius:50%}
+    .hero{margin:29px 1px 21px}
+    .eyebrow{font:bold 11px/1.4 "Segoe UI",sans-serif;letter-spacing:1.8px;color:#007461;text-transform:uppercase}
+    h1{font-size:clamp(26px,3.15vw,42px);letter-spacing:-1.65px;line-height:1.23;font-weight:650;margin:6px 0 8px}
+    .hero p:last-child{color:var(--dim);max-width:78ch}
+    h2{font-size:18px;font-weight:650;letter-spacing:-.4px}
+    .board{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,32%);gap:18px}
+    figure,.results{border:1px solid var(--edge);background:white;border-radius:15px;padding:19px}
+    .legend{gap:16px;font-size:13px;color:var(--dim);flex-wrap:wrap}
+    .key{gap:6px}
+    .key:before{content:"";display:block;width:18px;height:3px;background:#d98222}
+    .key.b:before{background:#00a58c}
+    .key.ref:before{background:none;border-top:2px dashed #546763;height:0}
+    .view{background:#121c1b;position:relative;border-radius:9px;overflow:hidden;margin-top:16px;line-height:0}
+    canvas{display:block;width:100%}
+    #long{cursor:ew-resize;touch-action:pan-y}
+    .nav{margin-top:15px;font-size:13px;font-weight:600}
+    .nav input{accent-color:var(--teal);flex:1;width:20%;cursor:pointer}
+    output{font-variant-numeric:tabular-nums;text-align:right;min-width:65px}
+    .note,footer{font-size:13px;color:var(--dim);line-height:1.55}
+    .note{margin-top:8px}
+    button{cursor:pointer;border:1px solid #bbcfc6;border-radius:8px;padding:8px 13px;color:var(--ink);background:white;font:600 14px/1.4 "Segoe UI",sans-serif}
+    button:hover{background:#edf6f2;border-color:#79bbaa}
+    button[aria-pressed=true]{background:#075d52;border-color:#075d52;color:white}
+    button:focus-visible,input:focus-visible{outline:3px solid #bf6b14;outline-offset:3px}
+    button.flat{padding:0;color:var(--teal);border:none;background:none;font-size:13px}
+    .results{margin-top:18px;display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:24px;align-items:center}
+    .actions{gap:12px}
+    .choice{flex:1;display:flex;align-items:center;gap:9px;padding:14px}
+    .choice span{height:12px;width:12px;border-radius:50%;background:#eb9b36}
+    .choice.b span{background:#19bca5}
+    small{font:600 12px/1.5 Consolas,monospace;margin-left:auto}
+    #outcome{font-size:14px;color:var(--dim);margin-top:5px}
+    .toggle{font-size:13px;color:#49645e;display:flex;align-items:center;gap:5px}
+    input{margin:0;accent-color:var(--teal)}
+    [hidden]{display:none!important}
+    footer{display:flex;gap:20px;justify-content:space-between;margin:19px 1px 35px}
+    footer p{max-width:82ch}
+    @media(max-width:875px){.board{grid-template-columns:minmax(0,1fr) minmax(225px,32%)}figure{padding:14px}.legend{gap:10px}.results{grid-template-columns:1fr;gap:15px}.actions{max-width:398px}.board{gap:10px}.legend{font-size:12px}.row{flex-wrap:wrap}}
+    @media(max-width:670px){.board{grid-template-columns:1fr}.results{padding:15px}.hero{margin:20px 0 17px}.brand{font-size:17px}.tag{font-size:12px}.bar{gap:5px}.chooser{grid-row:1}.results{margin-top:11px}.view{margin-top:11px}.cross .view{max-width:340px;margin-left:auto;margin-right:auto}footer{flex-direction:column}.choice{padding:11px 8px;font-size:13px;gap:5px}h1{letter-spacing:-.9px}}
+  </style>
+</head>
+<body>
+  <header><div class="bar">
+    <div class="brand">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 28" width="40" height="27" aria-hidden="true"><g fill="none" stroke="#74e0c0" stroke-width="2.4" stroke-linecap="round"><path d="M3 12C22 12 20 2 41 2M3 18C22 18 20 9 41 9M3 24C22 24 20 16 41 16"/></g></svg>
+      CT Fiber Trace
+    </div>
+    <span class="tag">Offline example</span>
+  </div></header>
+  <main>
+    <div class="hero">
+      <p class="eyebrow">Synthetic CT &nbsp; / &nbsp; Connection check</p>
+      <h1>Which endpoint follows the same fiber?</h1>
+      <p>Both paths start at the same point. Drag across the scan to see where they diverge, then choose an endpoint to reveal the scores.</p>
+    </div>
+    <section class="board">
+      <figure>
+        <div class="row"><h2>Along the sheet</h2><div class="legend"><span class="key">Path A</span><span class="key b">Path B</span><span class="key ref" id="manual" hidden>Known path</span></div></div>
+        <div class="view"><canvas id="long" width="1032" height="520" aria-label="Two proposed paths across a synthetic sheet"></canvas></div>
+        <div class="nav"><label for="slider">Section</label><input type="range" min="0" max="128" value="93" id="slider"><output for="slider" id="position"></output></div>
+        <p class="note">Each column samples the scan halfway between the two predicted Y positions. The arrow keys move one section at a time.</p>
+      </figure>
+      <figure class="cross">
+        <div class="row"><h2>Cross-section</h2><label class="toggle"><input id="overlays" type="checkbox" checked> Overlays</label></div>
+        <div class="view"><canvas id="slice" width="520" height="520" aria-label="Cross-section of the synthetic volume at the selected plane"></canvas></div>
+        <p class="note">The rings show the two proposed centers in this slice. Turn off overlays to inspect the texture.</p>
+      </figure>
+    </section>
+    <section class="results">
+      <div aria-live="polite">
+        <h2 id="title">Pick the stronger connection</h2>
+        <p id="outcome">One of the proposed endpoints lies on a neighboring fiber. The scores use only CT texture and the two clicks.</p>
+      </div>
+      <div class="actions">
+        <button class="choice" id="a" aria-pressed="false"><span></span>Path A<small id="sa"></small></button>
+        <button class="choice b" id="b" aria-pressed="false"><span></span>Path B<small id="sb"></small></button>
+        <button class="flat" id="reset" hidden>Reset</button>
+      </div>
+    </section>
+    <footer><p>This exercise uses an artificial volume with a known path. The curves are precomputed with the training-free registration algorithm. Real scan results and limitations are in the accompanying study.</p><div>1 vx = 1 voxel</div></footer>
+  </main>
+  <script>
+    'use strict';
+    const data=/*DATA*/;
+    const $=s=>document.getElementById(s), size=65, count=129;
+    const decode=x=>Uint8Array.from(atob(x),c=>c.charCodeAt(0));
+    const profile=decode(data.profile), frames=decode(data.frames);
+    const gold='#ffbd5a', mint='#49f6d3';
+    let picked='',drag=false;
+    function raster(id,w,h,pixel) {
+      const c=$(id),ctx=c.getContext('2d');
+      const tile=document.createElement('canvas');
+      tile.width=w;tile.height=h;
+      const off=tile.getContext('2d'),pa=off.createImageData(w,h);
+      for(let y=0;y<h;y++)for(let x=0;x<w;x++){
+        const i=4*(y*w+x),g=pixel(x,y);
+        pa.data[i]=g;pa.data[i+1]=g;pa.data[i+2]=g;pa.data[i+3]=255;
+      }
+      off.putImageData(pa,0,0);ctx.drawImage(tile,0,0,c.width,c.height);
+      return ctx;
+    }
+    function line(ctx,pts,color,w,dash=[]){
+      ctx.save();ctx.lineWidth=w;ctx.strokeStyle=color;ctx.setLineDash(dash);ctx.beginPath();
+      pts.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));ctx.stroke();ctx.restore();
+    }
+    function ring(ctx,x,y,r,color){
+      ctx.save();ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);
+      ctx.lineWidth=6;ctx.strokeStyle='#0a201d';ctx.stroke();ctx.lineWidth=3;ctx.strokeStyle=color;ctx.stroke();ctx.restore();
+    }
+    function scale(ctx){
+      const narrow=ctx.canvas.width>800&&ctx.canvas.clientWidth<470;
+      const y=ctx.canvas.height-23;
+      ctx.fillStyle='#0b1b19bf';ctx.fillRect(10,y-(narrow?47:33),narrow?123:104,narrow?58:44);
+      ctx.font='bold '+(narrow?29:17)+'px monospace';ctx.fillStyle='white';ctx.fillText('10 vx',21,y-8);
+      line(ctx,[[21,y],[101,y]],'white',3);
+    }
+    function draw(){
+      const i=+$('slider').value;
+      $('position').textContent=(i+1)+' / '+count;
+      const a=raster('long',count,size,(x,y)=>profile[x*size+y]);
+      const b=raster('slice',size,size,(x,y)=>frames[(i*size+y)*size+x]);
+      const px=x=>8*x+4;
+      line(a,[[px(i),0],[px(i),520]],'#101c1b9b',4);
+      line(a,[[px(i),0],[px(i),520]],'#ffffffeb',2);
+      if(!$('overlays').checked)return;
+      for(const [path,color,label] of [[data.a,gold,'A'],[data.b,mint,'B']]){
+        const pts=path.map((p,j)=>[px(j),px(p[1])]);
+        line(a,pts,'#0a211edf',7);line(a,pts,color,3.2);
+        ring(a,px(i),px(path[i][1]),7,color);
+        ring(b,px(path[i][1]),px(path[i][0]),12,color);
+      }
+      if(picked){
+        const pts=data.reference.map((p,j)=>[px(j),px(p[1])]);
+        line(a,pts,'#162822ee',5,[10,7]);line(a,pts,'white',2.8,[10,7]);
+        ring(b,px(data.reference[i][1]),px(data.reference[i][0]),19,'white');
+      }
+      const narrow=$('long').clientWidth<470;
+      for(const [path,color,label] of [[data.a,gold,'A'],[data.b,mint,'B']]){
+        const y=px(path.at(-1)[1]),w=narrow?53:41,h=narrow?46:36;
+        a.fillStyle='#0a211eee';a.fillRect(1032-w,y-h/2,w,h);
+        a.font='bold '+(narrow?34:23)+'px monospace';a.fillStyle=color;a.textAlign='center';
+        a.fillText(label,1032-w/2,y+(narrow?11:8));a.textAlign='start';
+      }
+      scale(a);scale(b);
+    }
+    function slide(e) {
+      const rect=$('long').getBoundingClientRect();
+      $('slider').value=Math.round((e.clientX-rect.left)/rect.width*count-.5);draw();
+    }
+    function choice(key) {
+      picked=key;
+      $('overlays').checked=true;
+      $('reset').hidden=$('manual').hidden=!key;
+      $('a').setAttribute('aria-pressed',key==='a');$('b').setAttribute('aria-pressed',key==='b');
+      $('sa').textContent=key?data.scores[0].toFixed(2):'';
+      $('sb').textContent=key?data.scores[1].toFixed(2):'';
+      $('title').textContent=key?(key==='b'?'Correct. Path B follows the fiber.':'Path A ends on a neighboring fiber.'):'Pick the stronger connection';
+      $('outcome').textContent=key?'B has higher log support and stays within '+data.errors[1].toFixed(2)+' voxels of the known path on average. The dashed line shows that path. Scores rank the choices, without certifying connectivity.':'One of the proposed endpoints lies on a neighboring fiber. The scores use only CT texture and the two clicks.';
+      if(!key)$('slider').value=93;
+      draw();
+    }
+    $('a').onclick=()=>choice('a');$('b').onclick=()=>choice('b');$('reset').onclick=()=>choice('');
+    $('long').onpointerdown=e=>{drag=true;$('long').setPointerCapture(e.pointerId);slide(e)};
+    $('long').onpointermove=e=>{if(drag)slide(e)};
+    $('long').onlostpointercapture=$('long').onpointercancel=()=>{drag=false};
+    $('overlays').onchange=$('slider').oninput=draw;
+    window.addEventListener('resize',draw);
+    window.addEventListener('keydown',e=>{
+      if(e.target===$('slider'))return;
+      if(e.key==='ArrowRight'||e.key==='ArrowLeft'){
+        e.preventDefault();$('slider').value=+$('slider').value+(e.key==='ArrowRight'?1:-1);draw();
+      }
+    });
+    draw();
+  </script>
+</body>
+</html>

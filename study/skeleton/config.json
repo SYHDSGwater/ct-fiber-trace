@@ -1,0 +1,44 @@
+{
+  "split": "test",
+  "cubes": [
+    "s1_00997_02497_02997_256",
+    "s1_00497_01497_03997_256",
+    "s5_03997_01497_03997_256",
+    "s5_07994_01994_05494_512",
+    "s5_06494_01994_03994_512"
+  ],
+  "suites": [
+    "core",
+    "alternatives",
+    "jitter",
+    "review"
+  ],
+  "limit": null,
+  "python": "3.12.4",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "processor": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD",
+  "numpy": "1.26.4",
+  "scipy": "1.13.1",
+  "data": "28aaad88aa31c37c9bf5412cd9c451db6035af34103ca7435fb7662bb9cf1fd1",
+  "weights": "1329408e0dc30614602cd78ce4bd6c32b1c3ebffd7879eecb79abc3fa76f21d4",
+  "settings": {
+    "pitch": 4.0,
+    "pixel": 1.0,
+    "radius": 3,
+    "patch": 4.0,
+    "blur": 0.4,
+    "flow": 150.0,
+    "regularization": 0.4,
+    "compensation": 1.0,
+    "subtract_dc": 0.2,
+    "ridge": 1.2,
+    "surround": 0.75,
+    "tether": 0.0
+  },
+  "thread_env": {
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  }
+}
