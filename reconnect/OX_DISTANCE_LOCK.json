@@ -1,0 +1,13 @@
+{
+  "label": "Different physical endpoint after reviewing official outcomes, fixed sheet locations",
+  "utc": "2026-12-26T12:10:42.595950+00:00",
+  "text_newlines": "LF",
+  "sha256": {
+    "OX_DISTANCE_PLAN.md": "eff67994f8cdfe4320ac339230ca3575ff8fe635e99d59d0b7459a62ca6d5e22",
+    "OX_STRAIN_LOCK.json": "71b757e97e5ec22be255aaa36682db37325843717225fc7e87259d387542dadf",
+    "delivery/ox_distance.py": "40c369679bf39e2e4b9d5f5c207c2f45c49d0c7ca202434d2ef6b770f85b0b06",
+    "delivery/ox_metric.py": "57356347e909d3b1bc6faffc25ab595f8763816414bb14f002f119bb1b35d677",
+    "gaps/sheet_distance.py": "741da859b68e77c193b69b4c0d5396e7d34c9be4fd56c8fbb0d9f0e1f9eeaf32",
+    "tests/test_sheet_distance.py": "4119af11ff81bdea4cbcc72c322baf84f3eb32cd9504514cbb516f1cb13d0592"
+  }
+}

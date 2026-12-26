@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'">
+<title>Raw CT checks · CT Fiber Trace</title>
+<style>
+:root{font:15px/1.5 system-ui,sans-serif;color:#e9eeee;background:#0f1519;color-scheme:dark;--a:#67e2d1;--b:#ffb26d;--hair:#344146;--sub:#aebcc3}
+*{box-sizing:border-box}html{scroll-padding:65px}body{margin:0}main{width:min(1480px,93%);margin:38px auto 65px}
+small,figcaption,h3,nav,.metrics span{font-weight:550;font-size:.81rem;letter-spacing:.045em;color:var(--sub)}
+h1,h2{font:normal clamp(2rem,3.4vw,3.6rem)/1.16 Georgia,serif;letter-spacing:-.025em;margin:.2em 0 .25em}
+h2{font-size:clamp(1.55rem,2.3vw,2.4rem)}
+p{color:var(--sub);max-width:92ch;margin:.55rem 0}a{color:var(--a);text-decoration:none}a:hover{text-decoration:underline}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(142px,1fr));margin:24px 0 14px;border-block:1px solid var(--hair);gap:16px;padding:18px 0}
+.metrics div{display:grid}.metrics strong{font-size:clamp(1.4rem,2.4vw,2.2rem);font-weight:540;font-variant-numeric:tabular-nums}
+nav,header,.ends,.tools{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 16px}
+nav{justify-content:flex-start;gap:12px 28px;padding:14px 0;letter-spacing:0}
+.tools{position:sticky;top:0;z-index:5;padding:11px 0;border-bottom:1px solid var(--hair);background:#0f1519ed;backdrop-filter:blur(12px)}
+label{cursor:pointer;font-size:14px}input{accent-color:var(--a);vertical-align:-1px}
+.tools span{display:flex;gap:12px 20px;flex-wrap:wrap}
+.a{color:var(--a)}.b{color:var(--b)}
+article{padding:32px 0;border-bottom:1px solid var(--hair)}
+.row-three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:.9rem auto}
+figure{margin:0}figcaption{font-variant-numeric:tabular-nums;margin:0 0 7px}.panel{position:relative;background:#090d10}
+img,svg{display:block;max-width:100%;width:100%}svg{position:absolute;inset:0;overflow:hidden;fill:none;stroke-linecap:round;stroke-width:.75}
+svg .a,svg .b{stroke:currentColor}circle{stroke-dasharray:3 2;stroke-width:1.2}
+body:has(#first:not(:checked)) svg .a,body:has(#second:not(:checked)) svg .b,body:has(#centers:not(:checked)) svg circle{display:none}
+aside{align-self:center;background:#182126;border:1px solid var(--hair);padding:clamp(.7rem,2vw,2rem);border-radius:8px}
+aside p{font-size:13px}h3{margin:0 0 12px;color:#e6ebed}ol{padding:0;margin:5px 0;display:flex;gap:7px;height:clamp(110px,10vw,155px);align-items:end;border-bottom:1px solid var(--hair)}
+li{list-style:none;flex:1;min-width:0;height:100%;display:flex;flex-direction:column-reverse;justify-content:flex-start;text-align:center}
+li span{background:#71b8b1;border-radius:2px 2px 0 0}li.weak span{background:#f68c78}li b{font-size:.77rem;font-weight:550;color:var(--sub);font-variant-numeric:tabular-nums;padding-bottom:4px}
+.ends{color:var(--sub);font-size:12px}
+@media(max-width:830px){.row-three{grid-template-columns:1fr 1fr;gap:12px}aside,.axial figure:nth-child(2){grid-column:1 / -1}.axial figure:nth-child(2){grid-row:1}.tools small{display:none}}
+@media(max-width:460px){main{margin-top:24px}.tools span{gap:5px}label{font-size:12px}.metrics{grid-template-columns:repeat(2,1fr)}}
+</style>
+<main id="top">
+<small>CT FIBER TRACE &nbsp; / &nbsp; %%HEAD%%</small>
+<h1>Where the scan needs a closer look</h1>
+<p>These %%COUNT%% matched vertices include possible voids and torn layers. A local 3 × 3 × 3 CT mean below 48 marks a weak sample. An interior dip has two endpoint means of at least 64 and a mean below 48 between them.</p>
+<section class="metrics">%%METRICS%%</section>
+<p>The examples deliberately show extremes. For each transition, the marked vertex has the largest change in the largest connected region. A change in brightness alone cannot establish sheet identity or ink recovery.</p>
+<nav>%%MENU%%</nav>
+<div class="tools"><span><label class="a"><input id="first" type="checkbox" checked> A · Initial</label><label class="b"><input id="second" type="checkbox" checked> B · Adjusted</label><label><input id="centers" type="checkbox" checked> Markers</label></span><small>Solid lines intersect the CT slice. Rings show projected centers.</small></div>
+%%CARDS%%
+<p>CT window 16–196 throughout. Horizontal slices are four working voxels apart. The rings project both 3D centers onto each slice and can lie outside its plane. The bar profile follows a straight segment, sampled at eight equal intervals.</p>
+</main>
+</html>

@@ -1,0 +1,31 @@
+{
+  "repo": "ScrollPrize/villa",
+  "revision": "728f25be9a086c530cfaed82836b3da0036dc1db",
+  "sha256": {
+    "config.py": "75149d1978fc263563c5fdcbffa44bf4f57f2284e22e0dfb693e244b3932a99c",
+    "devices.py": "593520ee8723dbbef7467861eb479f39b3d90c2c1366e973765e2d5c8227c790",
+    "dt_targets.py": "f2fc614ad45727e8446f72ad6b963edc5a204b4c536a321ef4bb95ab2c7cfdfa",
+    "fiber_trace_geometry.py": "b2fd86df9318fbf6bc8ba1adb05fa676965cc92e74428881a7bbe65278c1cfb0",
+    "fit_session.py": "2dd3174ebecd48b970b356be391303379aa5543489dc2e81d01de28ac1394486",
+    "flow_fields.py": "c0bf0ae02781c324f6a29ec5029dc9d6f551c6e2420f216c50016047b5de3afd",
+    "flow_grad_smoothing.py": "6361d60d7bd6115d2c2a60d7a88a4d73734a6bd73d48144b755894d7aef8c51e",
+    "flow_triton.py": "a9a547f7798970f5f8f9209346b9b1ed03a3dbfb0bc1351b687aafd611cdcf1c",
+    "gap_parameterization.py": "81bd250cfc34947c0efa2076860bc89e322ea95456dc37ba3eade0a3d7071d50",
+    "gap_triton.py": "59e9c7cb79979785172c67f25fe5bbbd5a5681393730fd5c6b79627d52f290fa",
+    "geom_utils.py": "d2a969c65ddad6d5822907dac8a83d2c5ced8d496f3c392ba74c4adc325c4af6",
+    "lasagna_source.py": "5cf24d8cf8c89aa3a7019531f318154c31b46db32b22264e45356a0b8f56e13a",
+    "loss_maps.py": "b070f0d5423cd53582b7d7e2efff48873a1a171d307a85bd49dcd22b937fcea4",
+    "losses.py": "6cecef9b107012dd3b46385c7d9a5e92bc2c9c1e4cd5786619c558c4e475c5d6",
+    "object_store_inputs.py": "c69127a22e50c7c081441d541650cba099a9eac8e9d1199605a70594ee14db1c",
+    "pcl_views.py": "14168c79df8b4e4aad047d4e8815e7ceb2532189048bfa73e34446be63f66df8",
+    "prefetch.py": "de8136b5a25bc7b00d8d391501690fdaf39b7508eb6b3ff75d7d16796bbee0e9",
+    "sample_spiral.py": "121c42b750b0ff006cb4fe3e02c6b8b499e73fceda37c56fae6216a8e6ec3c77",
+    "spiral_helpers.py": "01b97f54b3101b81d7063d2eb48d86af8b5d9be4b83752eb3ce0a5f4be4220d4",
+    "spiral_sampling.py": "341acdbfacebf68658ac1af39df8130db948a8919551dfb677b15323fe9f6c43",
+    "surface_orientation.py": "fafb3e93869168892fc12a0287c949639e4260cf5e85f90e326fd767f454894f",
+    "theta_crossing_map.py": "e7c3fc29a18b2abfab10cf5371cd740528d39d64731443114479c0034fb47008",
+    "tifxyz.py": "7b43b348baab6f710143a2efefa2ed3b1e26760054859a286cf4cbc4d742ca03",
+    "transforms.py": "1d0c750740e49c2eda9401084e203834da70a84f6d29112c570f2b9e45a778de",
+    "umbilicus.py": "07a8bd8d7b7fc0dc1947d7817e8cc7ad25a965915f6780147ce018d7c919c0ea"
+  }
+}

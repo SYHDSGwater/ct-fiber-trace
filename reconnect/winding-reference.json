@@ -1,0 +1,22 @@
+{
+  "files": {
+    "dinovol/dinovol_2/__init__.py": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "dinovol/dinovol_2/model/__init__.py": "9cb4af2f66825b192f1d609ee7efe664115b8525",
+    "dinovol/dinovol_2/model/backbone.py": "a45139ec13a5f42169ba72504e22c50f3c01acee",
+    "dinovol/dinovol_2/model/dinov2_eva.py": "ed6fa59a3932fac3fd54821cb9029d461bcc9ac9",
+    "dinovol/dinovol_2/model/patch_encode_decode.py": "9c5452686e7cffd965e791019619ad648f0feb84",
+    "dinovol/dinovol_2/model/rope.py": "8dd66d38e61f456c6cec6a27440b4abe61f3b4ca",
+    "dinovol/dinovol_2/ops/__init__.py": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "dinovol/dinovol_2/ops/channel_norm.py": "a9eeb381907ebd3af01eff4ee04dfec1c367a79a",
+    "dinovol/dinovol_2/ops/point_embeddings.py": "93daf3e2f02ea34a31b19cc58cee0dc72b46cea8",
+    "dinovol/dinovol_2/training/__init__.py": "884da39ec153e70d06035e272eaa8d49e17dff45",
+    "dinovol/dinovol_2/training/checkpoint.py": "e108dd2e0b9fe7b61ec4cae6e76822c1db42529c",
+    "vesuvius/src/vesuvius/neural_tracing/winding_models/__init__.py": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "vesuvius/src/vesuvius/neural_tracing/winding_models/atlas_winding/__init__.py": "c8682c88a352b5b1ac27bf0eb1bf7fa80846bd2d",
+    "vesuvius/src/vesuvius/neural_tracing/winding_models/atlas_winding/atlas_mini_h.py": "ba42fcc6b22eee9d110300aec07e7234c77cac95",
+    "vesuvius/src/vesuvius/neural_tracing/winding_models/legacy/__init__.py": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "vesuvius/src/vesuvius/neural_tracing/winding_models/legacy/winding_surface_v4/winding_model.py": "6813e13b2b9a0c964025c3dc37e7bb0fe8e9acd4",
+    "vesuvius/src/vesuvius/neural_tracing/winding_models/triton_kernels.py": "c3afef9762cad367953ca123eeb9e6c8a6602921"
+  },
+  "source": "728f25be9a086c530cfaed82836b3da0036dc1db"
+}

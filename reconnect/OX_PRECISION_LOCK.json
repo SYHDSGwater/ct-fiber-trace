@@ -1,0 +1,12 @@
+{
+  "label": "Late rounding on the frozen physical test. The original tolerance and unmodified score code still apply.",
+  "utc": "2026-12-26T16:28:09.255438+00:00",
+  "text_newlines": "LF",
+  "sha256": {
+    "OX_PRECISION_PLAN.md": "8b627c0e5ab3579d867243ad7578b991b49a40ab03484f74c94ac2fa231b1e89",
+    "OX_DISTANCE_LOCK.json": "889c407738214505f7ce54e157923175b2146f52d8517f065a4f65984e3fa332",
+    "gaps/sheet_precision.py": "5ad98ee38baa553d3f6447677ab650131364055658a20dbd67dbbe9d253084af",
+    "delivery/ox_precise.py": "c7d13f967e2ef63987203be9ebfefd526b26a2af67cd47817232952869b54838",
+    "tests/test_sheet_precision.py": "793aa85a6241317f1de18260148248736afd6bca8be802f98bc544ec1f65d4ef"
+  }
+}

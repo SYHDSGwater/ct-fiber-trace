@@ -1,0 +1,3 @@
+method,cache,regions,vertices,triangles,motion_median,motion_p99,half_turn,intersections,elapsed_inputs,elapsed_measurements,elapsed_positions,elapsed_fit,elapsed_complete
+band,cold,773,124865,245760,1.980836033821106,7.087210540771484,0,0,90.11,562.69,786.47,794.93,851.97
+intensity,warm,773,124865,245760,1.163041591644287,5.924701290130615,0,0,11.83,15.26,15.42,46.33,93.27

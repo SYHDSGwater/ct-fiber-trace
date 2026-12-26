@@ -1,0 +1,13 @@
+{
+  "label": "Mesh screen and descriptive physical measurements on the same released fibers.",
+  "utc": "2026-12-26T16:43:38.238983+00:00",
+  "text_newlines": "LF",
+  "sha256": {
+    "OX_PRECISION_LOCK.json": "e995840204d84b774daa3bbab0e8db7202d505ab8872d8d98ffe4041550ab717",
+    "OX_CHECK_PLAN.md": "87c39c420c1510d9559a2dab7105560a6d13b78e69c1691a18dc9658d411dd67",
+    "gaps/crossing.py": "9932bc44a0cf1824131889fa11d0fa9cbb7ae2bd0c945b088118cbd2fd85c2d1",
+    "gaps/leaf_contacts.py": "aa21d301215d616bf7621c3d008605f9ece1b8b44d4d6144d2b412036f11eec8",
+    "tests/test_leaf_contacts.py": "c5353d7cbb88c20a17ff2b2bce20750aa835fa5b6e23e53de405f4cea1fbe7fd",
+    "delivery/ox_sheet.py": "70c521d2d48444ee0a6401d23cbf1af31581411accc29ac407df748a24495e43"
+  }
+}

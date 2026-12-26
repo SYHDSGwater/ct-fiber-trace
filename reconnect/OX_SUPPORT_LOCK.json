@@ -1,0 +1,11 @@
+{
+  "label": "Descriptive CT support warnings following the full preview.",
+  "utc": "2026-12-26T17:16:13.172542+00:00",
+  "text_newlines": "LF",
+  "sha256": {
+    "OX_SUPPORT_PLAN.md": "5993d9231cb605f9031e9dc9ed17b1a82aa504d1758e4a90358faef9e2105a3c",
+    "OX_CHECK_LOCK.json": "94852b64c92857d215118c6bdfb3983f12c86db5d78f5aa435901d789f929711",
+    "gaps/leaf_support.py": "e1f22711c5ed9a81a9d2f17691e3a646ee27395598d36f6665021e3729fc955f",
+    "tests/test_leaf_support.py": "3fc6b9d011c3b41e1f1b5014498a6d0061cae1931404fa7091956ba694dea7ba"
+  }
+}

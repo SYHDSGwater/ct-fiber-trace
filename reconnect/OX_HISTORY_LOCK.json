@@ -1,0 +1,12 @@
+{
+  "label": "Historical sensitivity with fixed CT coverage, parameters, archive, and spatial readout.",
+  "utc": "2026-12-26T17:00:01.044423+00:00",
+  "text_newlines": "LF",
+  "sha256": {
+    "OX_PRECISION_LOCK.json": "e995840204d84b774daa3bbab0e8db7202d505ab8872d8d98ffe4041550ab717",
+    "OX_HISTORY_PLAN.md": "745be5c5a4a3ac03ac238705fd49a8de553f157dc05c50b5b20bc66bd65ed620",
+    "gaps/leaf_band.py": "ea909d7de8201d53a8ecbb13a88d17ec312550398c20472927f4d029b4851868",
+    "delivery/ox_band.py": "7b993af0448787e2473e408a37a723d31b909c7078adce328b5b23c017d3855b",
+    "delivery/ox_wc.py": "7ec5a510b788629ce6871c4f8d664a1119e0cb4e74546b9fbe1483f7c6fd6a2a"
+  }
+}

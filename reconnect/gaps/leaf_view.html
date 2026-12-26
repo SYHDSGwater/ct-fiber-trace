@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>Surface inspection • CT Fiber Trace</title>
+<style>
+:root{color-scheme:dark;--bg:#101417;--text:#f1eee5;--sub:#a6b2bb;--hair:#374149;--edge:#282f35;--panel:#181e22;--a:#6be2c7;--b:#ffb478;--ink:#151c20}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1660px;margin:auto;padding:25px clamp(16px,3vw,50px) 40px}
+header{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-bottom:16px;border-bottom:1px solid var(--hair)}
+.brand,.actions,.row,.nav,.key,summary{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.brand{font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--sub);font-size:11px}.brand svg{width:31px;stroke:var(--a);fill:none;stroke-width:1.8}
+h1{font:normal clamp(24px,2vw,32px)/1.18 Georgia,serif;letter-spacing:-.02em;margin:8px 0 0}h2{font-size:16px;margin:0 0 3px}
+p{margin:0}.mute,.key,.note,.track label,footer{color:var(--sub);font-size:13px}
+.summary{display:flex;gap:clamp(16px,3.4vw,70px);flex-wrap:wrap}
+.summary div{display:grid;gap:4px}
+.summary b{font-weight:500;font-size:21px}.summary span,.label,dt{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--sub)}
+.triptych{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:16px 0}.caption{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;line-height:1.2}.caption strong{font-weight:600}.tag{font-size:11px;border:1px solid;border-radius:4px;display:inline-grid;place-items:center;width:22px;height:21px;margin-right:8px}.a{color:var(--a)}.b{color:var(--b)}
+.track,.fig{background:#050709;position:relative;overflow:hidden;border-radius:5px;outline:1px solid var(--edge)}.track{cursor:crosshair;aspect-ratio:var(--map);border:0;padding:0;width:100%;display:block}
+img,canvas{display:block;width:100%;height:100%;object-fit:fill}canvas{position:absolute;inset:0;pointer-events:none}.track img{pointer-events:none}
+button,select{background:var(--panel);color:var(--text);font:inherit;min-height:34px;cursor:pointer;border:1px solid var(--hair);border-radius:6px;padding:4px 12px}button:hover,select:hover{border-color:var(--sub)}:focus-visible{outline:2px solid var(--a);outline-offset:2px}
+button:disabled{opacity:.5;cursor:default}.nav button{font-size:18px;line-height:1}.row,.nav{justify-content:space-between}.num{min-width:74px;text-align:center}.scale{background:linear-gradient(90deg,#55b9ff,#3971b2,#17222f,#b15430,#ffbc59);border-radius:2px;width:74px;height:9px;display:inline-block}.key{gap:7px;font-size:12px}
+.navi{padding:16px 0 0;border-top:1px solid var(--hair);margin-top:14px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}.pill{display:inline-block;border-radius:4px;padding:3px 7px;font-size:12px;color:#d5e1e4;background:#253037;letter-spacing:.02em}
+.fig{aspect-ratio:var(--detail)}#axial{aspect-ratio:1}.slider{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;margin:12px 0 4px}
+input[type=range]{accent-color:var(--a);width:100%;min-width:70px;margin:0;cursor:pointer}
+input[type=checkbox]{accent-color:var(--a);cursor:pointer;margin:0 5px 0 0}.b input{accent-color:var(--b)}
+.readout{min-width:3.4em;text-align:right}.bar{grid-column:1/3;grid-row:2;align-self:start;margin-top:-1px}
+#slicepanel{grid-column:3;grid-row:1/3}.note{margin-top:6px}
+#pair{margin-bottom:12px}.callout{margin-top:15px;display:grid;grid-template-columns:repeat(4,1fr);gap:15px;background:var(--panel);border-radius:6px;padding:14px 17px;font-size:17px;line-height:1.8}
+.callout div{display:grid}.attention{color:var(--b)}details{border-top:1px solid var(--hair);margin:19px 0 12px;padding-top:14px}
+summary{font-weight:600;cursor:pointer;gap:8px}summary:before{content:"+";color:var(--a)}details[open] summary:before{content:"−"}dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:13px;margin:15px 0}dd{margin:2px 0 0}footer{border-top:1px solid var(--hair);padding-top:15px}footer p{margin-top:6px;max-width:112ch}
+kbd{padding:0 4px;border:1px solid var(--hair);border-radius:3px;font:12px monospace}label{cursor:pointer}
+dialog{padding:15px;background:var(--bg);border:1px solid var(--hair);border-radius:8px;color:var(--text);width:94vw;max-width:2200px;max-height:94vh}
+dialog::backdrop{background:#000c}.large{margin-top:15px;max-height:75vh;overflow:auto;cursor:crosshair}.large img{width:100%;height:auto;max-width:none}
+@media(max-width:1030px){.triptych{gap:9px}.caption{font-size:13px}.key{font-size:11px}.summary{gap:16px}.summary b{font-size:18px}.tag{margin-right:4px}
+#pair{grid-template-columns:repeat(2,minmax(0,1fr))}#slicepanel{grid-row:3;grid-column:1/3;width:min(100%,460px);justify-self:center}header{flex-wrap:wrap}.bar{grid-column:1/3}.callout{grid-template-columns:1fr 1fr}}
+@media(max-width:730px){.triptych{grid-template-columns:1fr;gap:12px}.summary{gap:12px}.summary div{gap:0}.summary span{font-size:10px}header{gap:12px}.caption{flex-wrap:wrap}.actions{gap:6px}.nav{gap:8px}.navi{align-items:start}.callout{font-size:15px}.tag{font-size:10px;width:18px;height:17px}main{padding-top:17px}.key{font-size:12px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div><div class="brand"><svg viewBox="0 0 34 26" aria-hidden="true"><path d="M3 22C0 12 2 3 14 3s18 6 18 12-6 9-14 9S6 19 6 14s4-7 9-7 12 3 12 8-5 5-9 5-7-3-7-6 7-5 11 1"/></svg> CT Fiber Trace &nbsp; / &nbsp; Spiral review</div>
+<h1 id="title">Continuous surface</h1></div>
+<div class="summary">
+<div><span>Mesh vertices</span><b id="nodes"></b></div>
+<div><span>Median move</span><b id="median"></b></div>
+<div><span>99th percentile</span><b id="p99"></b></div>
+<div><span>≥ ½ turn</span><b id="alert" class="attention"></b></div>
+</div></header>
+<div class="triptych" id="maps">
+<section><div class="caption"><strong><span class="tag a">A</span>Initial fit</strong><span class="key" id="extent"></span></div>
+<button class="track" aria-label="Choose a site on the initial surface"><img alt="Texture on the original winding"><canvas></canvas></button></section>
+<section><div class="caption"><strong><span class="tag b">B</span>Adjusted fit</strong><span class="key">Same parameter grid</span></div>
+<button class="track" aria-label="Choose a site on the adjusted surface"><img alt="Texture on the adjusted winding"><canvas></canvas></button></section>
+<section><div class="caption"><strong>Shift in turns</strong><span class="key">−0.5<span class="scale"></span>+0.5</span></div>
+<button class="track" aria-label="Choose a site by radial shift"><img alt="Map of radial displacement in spiral coordinates"><canvas></canvas></button></section>
+</div>
+<div class="row">
+<p class="mute" id="intro"></p>
+<div class="actions"><label class="mute"><input type="checkbox" id="marks" checked>Site grid</label><button id="inspect">Enlarge maps</button></div>
+</div>
+<div class="navi">
+<div><h2 id="place"></h2><p id="coord" class="mute"></p></div>
+<div class="nav">
+<select id="order" aria-label="Order of sample sites"><option value="fixed">Across the sheet</option><option value="peak">Largest local shift</option><option value="moved">Largest center move</option></select>
+<button id="prev" aria-label="Previous site">←</button><span id="index" class="num"></span><button id="next" aria-label="Next site">→</button>
+</div>
+</div>
+<div id="pair" class="triptych">
+<section><div class="caption"><strong><span class="tag a">A</span>Before</strong><span class="key depth"></span></div>
+<div class="fig" id="before"><img alt="Initial texture at selected depth"><canvas></canvas></div></section>
+<section><div class="caption"><strong><span class="tag b">B</span>After</strong><span class="key depth"></span></div>
+<div class="fig" id="after"><img alt="Adjusted texture at selected depth"><canvas></canvas></div></section>
+<div class="bar">
+<div class="slider"><label for="depth">Texture depth</label><input id="depth" type="range" min="0"><span class="readout" id="depthval"></span></div>
+<p class="note">Offsets follow the initial surface normal in CT voxels. Move over a texture to inspect matching positions.</p>
+<div class="callout">
+<div><span class="label">Center shift</span><b id="shift"></b></div>
+<div><span class="label">Max |shift|</span><b id="peak"></b></div>
+<div><span class="label">Center move</span><b id="move"></b></div>
+<div><span class="label">Window</span><b id="window"></b></div>
+</div></div>
+<section id="slicepanel"><div class="caption"><strong>Axial CT</strong>
+<div class="actions"><label class="a"><input type="checkbox" id="a" checked>A</label><label class="b"><input type="checkbox" id="b" checked>B</label><label class="mute"><input type="checkbox" id="dots" checked>Centers</label></div></div>
+<div class="fig" id="axial"><img alt="CT in the horizontal plane, with mesh contours"><canvas></canvas></div>
+<div class="slider"><label for="plane">Slice Z</label><input type="range" min="0" id="plane"><span class="readout" id="z"></span></div>
+<p class="note">Solid lines intersect this plane. Dashed rings project the two centers, including any center outside the plane.</p>
+</section></div>
+<details><summary>Geometry and sampling details</summary><dl id="diagnostics"></dl>
+<p class="note" id="coordinates"></p>
+<p class="note">Orientation changes count corresponding triangles with nonpositive normal dot product. Each area ratio compares one matched triangle. Radial shifts are inverse changes in spiral space. They may differ from the physical travel seen in CT.</p></details>
+<footer><span class="pill">Unreviewed</span>
+<p>Check nearby slices before tracing. Sharper fibers can belong to an adjacent sheet. A large shift or a sudden change deserves attention. These comparisons cannot establish ink recovery.</p>
+<p><kbd>←</kbd> <kbd>→</kbd> site &nbsp; <kbd>↑</kbd> <kbd>↓</kbd> slice &nbsp; <kbd>A</kbd> <kbd>B</kbd> overlay &nbsp; <kbd>0</kbd> center both sliders</p></footer>
+</main>
+<dialog id="zoom">
+<div class="row"><div class="actions"><select id="which" aria-label="Enlarged map"><option>Initial fit</option><option>Adjusted fit</option><option>Shift in turns</option></select><select id="mag" aria-label="Magnification"><option value="100">Fit width</option><option value="200">2×</option><option value="400">4×</option></select><span class="mute">Click to review the nearest site.</span></div><button id="close">Close</button></div>
+<div class="large"><img id="full" alt="Enlarged winding"></div></dialog>
+<script type="application/json" id="study">__DATA__</script>
+<script>
+"use strict";
+const by=id=>document.getElementById(id), all=q=>Array.from(document.querySelectorAll(q));
+const data=JSON.parse(by("study").textContent), S=data.summary, N=data.sites.length;
+const show=(id,s)=>{by(id).textContent=s};
+const nfmt=n=>n.toLocaleString("en-US"), signed=(n,p=2)=>((n>0?"+":"")+n.toFixed(p)).replace("-","−");
+const dims=[data.shape[1]-1,data.shape[0]-1],center=[.5,.5];
+let seq=[],current=0,hover=center;
+const obj=()=>data.sites[seq[current]];
+const loc=site=>[site.index[1]/dims[0],site.index[0]/dims[1]];
+function cursor(el,event){
+ const box=el.getBoundingClientRect();
+ return [(event.clientX-box.left)/box.width,(event.clientY-box.top)/box.height];
+}
+show("title",data.title);
+show("nodes",nfmt(S.vertices));
+show("median",S.motion[0].toFixed(1)+" vx");
+show("p99",S.motion[2].toFixed(1)+" vx");
+show("alert",nfmt(S.half_turn)+" sites");
+show("extent",data.range.map(t=>t.toFixed(3)).join(" – "));
+show("intro","Click any map to visit the closest of "+N+" sample sites. The white box marks the selected crop.");
+show("window",data.limits.map(t=>Math.round(t)).join(" – "));
+document.documentElement.style.setProperty("--map",dims.join("/"));
+document.documentElement.style.setProperty("--detail",(2*data.half[1]*data.scale+1)+"/"+(2*data.half[0]*data.scale+1));
+for(const [key,val] of [
+ ["Regular grid",data.shape.join(" × ")+" vertices"],["Matched triangles",nfmt(S.triangles)],
+ ["Mesh area A and B",S.area.map(x=>nfmt(Math.round(x))).join(" → ")+" vx²"],
+ ["Area ratio B/A · p1, p50, p99",S.area_ratio.map(x=>x.toFixed(3)).join(" · ")],
+ ["Degenerate triangles A and B",S.degenerate.map(nfmt).join(" → ")],
+ ["Orientation changes",nfmt(S.opposed)],
+ ["Shift ≥ ½ turn",nfmt(S.half_turn)+" of "+nfmt(S.vertices)],
+ ["Grid steps ≥ ¼ turn",nfmt(S.quarter_turn_steps)],
+ ["Largest radial step",S.largest_step.toFixed(4)+" turns"],
+ ["Largest center travel",S.motion[3].toFixed(2)+" vx"],
+ ["|Shift| · p50, p95, p99, max",S.excursion.map(x=>x.toFixed(3)).join(" · ")],
+ ["Sample lattice",data.layout.join(" × ")+" sites"]]){
+ const box=document.createElement("div"),term=document.createElement("dt"),value=document.createElement("dd");
+ term.textContent=key;value.textContent=val;box.append(term,value);by("diagnostics").append(box);
+}
+function draw(id,fn){
+ const el=typeof id==="string"?by(id):id, c=el.querySelector("canvas"), dpr=Math.min(3,window.devicePixelRatio||1);
+ const r=el.getBoundingClientRect(),w=r.width,h=r.height;
+ if(w<=0||h<=0)return;
+ c.width=Math.round(w*dpr);c.height=Math.round(h*dpr);const g=c.getContext("2d");
+ g.scale(c.width/w,c.height/h);fn(g,w,h);
+}
+function ink(g,weight=1.4,color="#fff"){
+ g.shadowColor="#000";g.shadowBlur=3;g.strokeStyle=color;g.lineWidth=weight;
+}
+const tracks=all(".track");
+function marks(){
+ const [x,y]=loc(obj());
+ tracks.forEach((el,k)=>draw(el,(g,w,h)=>{
+  if(by("marks").checked){
+   for(const s of data.sites){
+    const [u,v]=loc(s);g.beginPath();g.arc(u*w,v*h,1.55,0,Math.PI*2);
+    g.fillStyle="#ffffffa5";g.fill();ink(g,.75,"#0009");g.stroke();
+   }
+  }
+  const dx=data.half[1]*w/dims[0],dy=data.half[0]*h/dims[1];
+  ink(g);g.strokeRect(Math.max(1,w*x-dx),Math.max(1,h*y-dy),Math.min(w-2,dx*2),Math.min(h-2,dy*2));
+  g.fillStyle="#fff";g.fillRect(w*x-1.5,h*y-1.5,3,3);
+ }));
+}
+function nearest([x,y]){
+ let best=Infinity;
+ seq.forEach((id,i)=>{
+  const [u,v]=loc(data.sites[id]),d=((u-x)*dims[0])**2+((v-y)*dims[1])**2;
+  if(d<best){best=d;current=i}
+ });
+ refresh();
+}
+tracks.forEach((el,i)=>{
+ el.querySelector("img").src=data.maps[i];
+ el.addEventListener("click",e=>{if(e.detail)nearest(cursor(el,e));else openZoom(i)});
+});
+by("marks").onchange=marks;
+function reticle(){
+ ["before","after"].forEach(id=>draw(id,(g,w,h)=>{
+  const [u,v]=hover,x=u*w,y=v*h;
+  g.beginPath();
+  for(const d of [-1,1]){g.moveTo(x+5*d,y);g.lineTo(x+14*d,y);g.moveTo(x,y+5*d);g.lineTo(x,y+14*d)}
+  ink(g,1.25);g.stroke();
+ }));
+}
+for(const id of ["before","after"]){
+ by(id).onpointermove=e=>{hover=cursor(by(id),e);reticle()};
+ by(id).onpointerleave=()=>{hover=center;reticle()};
+}
+function texture(){
+ const k=+by("depth").value,t=data.depth[k];
+ ["before","after"].forEach((id,i)=>{by(id).querySelector("img").src=obj().frames[i][k]});
+ all(".depth").forEach(el=>{el.textContent=t===0?"On surface":"Depth "+signed(t,0)});
+ show("depthval",signed(t,0)+" vx");reticle();
+}
+function contours(){
+ const frame=obj().xy[+by("plane").value];
+ draw("axial",(g,w,h)=>{
+  g.lineJoin="round";g.lineCap="round";const scale=w/data.width;
+  frame.lines.forEach((edges,i)=>{
+   if(!by(i?"b":"a").checked)return;
+   const color=i?"#ffb478":"#6be2c7";
+   g.beginPath();g.setLineDash([]);
+   for(const [[x,y],[a,b]] of edges){g.moveTo(scale*x,scale*y);g.lineTo(scale*a,scale*b)}
+   ink(g,3.5,"#090d1088");g.stroke();ink(g,1.7,color);g.stroke();
+   if(by("dots").checked){
+    const [x,y]=obj().projected[i];g.beginPath();g.setLineDash([3,3]);
+    g.arc(scale*x,scale*y,i?10:7,0,2*Math.PI);ink(g,1.8,color);g.stroke();
+   }
+  });
+ });
+}
+function plane(){
+ const frame=obj().xy[+by("plane").value];
+ by("axial").querySelector("img").src=frame.image;show("z",frame.z);contours();
+}
+function reset(){
+ by("depth").value=data.depth.indexOf(0);
+ by("plane").value=data.planes.indexOf(0);
+}
+by("depth").max=data.depth.length-1;by("plane").max=data.planes.length-1;reset();
+function refresh(){
+ const s=obj(),[a,b]=s.centers,number=seq[current];
+ const [rows,cols]=data.layout;
+ show("index",(current+1)+" / "+N);
+ show("place","Row "+(1+Math.floor(number/cols))+" · Column "+(number%cols+1)+"   /   Turn "+s.turn.toFixed(3));
+ show("coord","Grid "+s.index.join(", ")+"    ·    Initial Z "+a[0].toFixed(1)+"    ·    Adjusted Z "+b[0].toFixed(1));
+ show("shift",signed(s.shifts,3));show("move",s.displacement.toFixed(1)+" vx");
+ show("peak",s.peak.toFixed(3));
+ by("peak").className=s.peak>=.5?"attention":"";
+ show("coordinates","Centers in Z, Y, X order. A ("+a.join(", ")+")  ·  B ("+b.join(", ")+").  XY viewport begins at X "+s.origin[1]+", Y "+s.origin[0]+".");
+ marks();texture();plane();
+}
+function order(){
+ const mode=by("order").value;seq=Array.from({length:N},(_,i)=>i);current=0;
+ if(mode!=="fixed"){
+  const field=mode==="moved"?"displacement":"peak";
+  seq.sort((a,b)=>data.sites[b][field]-data.sites[a][field]||a-b);
+ }
+ refresh();
+}
+function go(d){current=(current+d+N)%N;refresh()}
+by("prev").onclick=()=>go(-1);by("next").onclick=()=>go(1);
+by("order").onchange=order;by("depth").oninput=texture;by("plane").oninput=plane;
+for(const k of ["a","b","dots"])by(k).onchange=contours;
+function zoomChange(){
+ const id=by("which").selectedIndex;
+ by("full").src=data.maps[id];by("full").style.width=by("mag").value+"%";
+}
+function openZoom(i){by("which").selectedIndex=i;zoomChange();by("zoom").showModal()}
+by("inspect").onclick=()=>openZoom(0);by("which").onchange=zoomChange;by("mag").onchange=zoomChange;
+by("full").onclick=e=>{nearest(cursor(by("full"),e));by("zoom").close()};
+by("close").onclick=()=>by("zoom").close();
+window.addEventListener("keydown",e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey||by("zoom").open||["INPUT","SELECT"].includes(e.target.tagName))return;
+ const k=e.key.toLowerCase();
+ if(k==="arrowright"||k==="arrowleft"){go(k==="arrowright"?1:-1)}
+ else if(k==="arrowup"||k==="arrowdown"){by("plane").value=+by("plane").value+(k==="arrowup"?1:-1);plane()}
+ else if(k==="a"||k==="b"){by(k).checked=!by(k).checked;contours()}
+ else if(k==="0"){reset();refresh()}else{return}
+ e.preventDefault();
+});
+window.addEventListener("resize",()=>{marks();reticle();contours()});
+order();
+</script>
+</body>
+</html>

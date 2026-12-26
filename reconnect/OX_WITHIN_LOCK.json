@@ -1,0 +1,22 @@
+{
+  "label": "Oxford layer-conserving refinement, continuous-strip diagnostics and review specification",
+  "utc": "2026-12-26T09:52:45.729831+00:00",
+  "text_newlines": "LF",
+  "sha256": {
+    "OX_RADIAL_LOCK.json": "c24fed61b8e99c7a0821fdbb3e3ac326c955c5f9f3beb252111a3ca5b5d25551",
+    "OX_VIEW_PLAN.md": "4d2661c7ebeab3f0e735440910dde76d79a51b28d907e56ecff8f622664e92be",
+    "OX_WITHIN_PLAN.md": "35fe82d1039fee26a50aedd18965e13cdd975aa28ec5da21cee938f220743246",
+    "delivery/ox_leaf.py": "713bebf58eca54b97f13423860a17ba5884b32abfd7afe4a3d91531411f94b7e",
+    "delivery/ox_volume.py": "c70decf737007184cce852cf0bc7c1717d9b54e5a64ab8e328db62086a577d89",
+    "delivery/ox_within.py": "4186023b4003ea11b91c92c82a005a91d91a92895587f1384971616d48ff6d98",
+    "gaps/leaf_fit.py": "68700a593b770093317a099f69083b2f64cf82442df42797b378a90f525b865f",
+    "gaps/leaf_frames.py": "5df751852f85ffec226564e7aeb92d0c2b839c09c5f66dda3eb3ce3550b07133",
+    "gaps/leaf_geometry.py": "f269ecbac7cce5a5295bc5fa51283e32dbbfb59293734a3c8b8fd93766d063fc",
+    "gaps/leaf_lock.py": "5740a3b4a889bdba1ffda7122d16efe9264348c15f4680fe2c81ce6b02ebfd17",
+    "gaps/leaf_view.html": "add7c22ba8f7856037f8a63d98ceaa3c1109dc7b17e46e32cfb45614b60a8f49",
+    "gaps/surface_views.py": "10a696393176b41581e3aa97734b6843a48e398edaca2b83cdeb46aacfe51b06",
+    "gaps/tifxyz.py": "dbf6a65c654133bdb134f386a7e543745d206865c0858ce267cdbde34beb6024",
+    "tests/test_leaf.py": "6538cec7704e1241f768c2735cddc5e14fe57ec40d0ab04eb96a3c2821d60885",
+    "tests/test_leaf_lock.py": "080ee6b46a05511224bae68dc1c60c85b7199c52c3d32faa5c066cc67fdd5291"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "label": "Post-hoc limitation of radial and lateral strain on the previously tested Oxford fits",
+  "utc": "2026-12-26T11:54:55.886777+00:00",
+  "text_newlines": "LF",
+  "sha256": {
+    "OX_STRAIN_PLAN.md": "613f98c95eeeaacc08e9f1e25233bd859e42eab4292880a1045853812a9a1515",
+    "OX_WITHIN_LOCK.json": "eb98ba501cdc4de119648f155c05ab649a820ffc7cf810e86d3628bf4eb6bdbf",
+    "delivery/ox_strain.py": "162195563a18ced6e71ed66dd1174115a9e2ac81466b13970409ab8fba9f0cc2",
+    "delivery/ox_tables.py": "3fe04282c31e45aa21efe7e5c34549a746b3e153a23f207b6f2239ac99000f6b",
+    "gaps/leaf_strain.py": "ba50b7dd2097688dbe357ad5b56b4bc7f31bdd15633fa31823978f91a4eda3b3",
+    "tests/test_leaf_strain.py": "d65aa045046f75f93fac7e130a823fb5c9fe0d78d206be47ea7c3dd5e7d3178f"
+  }
+}
