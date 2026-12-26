@@ -1,0 +1,9 @@
+# Fixed-correspondence sensitivity to the initial transform
+
+The inverse-forward residual on the far s1 projection probes reached 4.34 spiral-coordinate units at one or more samples, larger than on the near experiment. This diagnostic was added in response. It leaves both fields and the locked endpoints untouched. No nonzero far correction or far score is available at the time of this note. The baseline projections and near results are known.
+
+Use every 997th cylinder node, with indices starting at zero in flattened Z, angle and radius order. On a CPU, compute the distance from each spiral coordinate to its inverse-forward round trip in the original FR20 transform. Report both seeds and both regions. The units and the direction matter. This does not measure a displacement of the output surface.
+
+For a sensitivity check in physical CT space, also take the original, ordered patch centers and manual fiber markers. Send each CT point through the unadjusted forward map and back to the CT. Where the initial target is set, compute residuals in working voxels. Use the same seed assignments, chart inclusion and shared support as the patch and fiber protocol. Report the number and mean residual, tail quantiles and maximum. For graph patches use area weights. For fibers summarize both point-weighted and equal-fiber results, using their reference-based target.
+
+For fixed surface positions and the same fixed matching, replacing the reference point by its round-tripped location can change either capped distance by at most its residual. Thus the absolute change in the paired difference of means is at most twice the average residual under the same weights. This is a deterministic bound for that substitution. It says nothing about error from choosing an incorrect layer, map distortion, missing input samples, or changes in correspondences. Do not use the observed error to filter points or move boundaries.

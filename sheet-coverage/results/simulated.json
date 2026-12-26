@@ -1,0 +1,12 @@
+{
+  "adjusted": 0.5891836971300005,
+  "identical_to_direct": true,
+  "initial": 2.5382897438468364,
+  "overlap_per_seam": 12905,
+  "p95": [
+    5.838875015518582,
+    1.6587776958453568
+  ],
+  "vertices": 166025,
+  "windows": 3
+}

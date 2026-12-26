@@ -1,0 +1,9 @@
+# Local mesh sampling diagnostic
+
+Two far review grids have 1,920,000 triangles each. The face-normal dot product between the initial and adjusted triangle was nonpositive at 1 and 21 triangles. Four intersecting face pairs were present in both placements in s1. The s2 test found none. These summaries are known. This investigation of mesh resolution is an additional check. It will not replace, filter or amend the original results.
+
+Group flagged cells by eight-neighbor adjacency. Include any quad with a face in a detected non-adjacent intersection in either placement or a face with a nonpositive dot product. In the original parameter grid, enlarge the corresponding rectangles by four coarse cells on every side, clip to valid bounds and merge overlapping boxes to avoid double counting.
+
+Map the same fixed fields and starting fits into CT at sampling factors 1, 2, 4 and 8 along both axes on each box. Use the original mesh diagonal, inverse fit, radial correction and late rounding. Retain every diagnostic window. Compare the recomputed coarse vertices to the archived grid and report the maximum difference. Check the normal angles and non-adjacent intersections again on each reprojected pair. Report initial, adjusted, new and removed pairs. A triangle is counted once per sample level. Counts at different densities have different denominators.
+
+The numerical model can distort a region even where the analytical within-turn function is monotone. A large angle identifies a change in orientation between two corresponding triangles, which by itself does not establish an inverted surface or a winding error. No result on these local crops establishes the topology of the entire map. No refined surface is substituted into the scores. Do not release CT pictures or cell-level coordinates.

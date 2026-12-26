@@ -1,0 +1,94 @@
+{
+  "backend": [
+    {
+      "count": 87796,
+      "maximum": 0.007770425174385309,
+      "median": 0.0,
+      "p99": 0.0006905339541845024,
+      "step": 997
+    },
+    {
+      "count": 87796,
+      "maximum": 0.006123015657067299,
+      "median": 0.0,
+      "p99": 0.0006905339541845024,
+      "step": 997
+    }
+  ],
+  "joins": [
+    {
+      "contact_screen": {
+        "added_close": 0,
+        "added_cross": 0,
+        "added_small": 0,
+        "after": {
+          "close": 0,
+          "degenerate": 0,
+          "intersections": 0,
+          "tested": 187726
+        },
+        "before": {
+          "close": 0,
+          "degenerate": 0,
+          "intersections": 0,
+          "tested": 186093
+        },
+        "removed_close": 0,
+        "removed_cross": 0,
+        "removed_small": 0
+      },
+      "degenerate": [
+        0,
+        0
+      ],
+      "motion": [
+        1.7093243598937988,
+        4.712796211242675,
+        6.511994838714598,
+        12.064254760742188
+      ],
+      "opposed": 0,
+      "triangles": 442368,
+      "verified_overlap_per_grid": 25025,
+      "vertices": 224705,
+      "window": "strip"
+    },
+    {
+      "contact_screen": {
+        "added_close": 1,
+        "added_cross": 0,
+        "added_small": 0,
+        "after": {
+          "close": 1,
+          "degenerate": 0,
+          "intersections": 0,
+          "tested": 243135
+        },
+        "before": {
+          "close": 0,
+          "degenerate": 0,
+          "intersections": 0,
+          "tested": 242732
+        },
+        "removed_close": 0,
+        "removed_cross": 0,
+        "removed_small": 0
+      },
+      "degenerate": [
+        0,
+        0
+      ],
+      "motion": [
+        1.8747891187667847,
+        5.154774093627929,
+        7.218680973052978,
+        12.408430099487305
+      ],
+      "opposed": 0,
+      "triangles": 442368,
+      "verified_overlap_per_grid": 25025,
+      "vertices": 224705,
+      "window": "adjacent"
+    }
+  ]
+}

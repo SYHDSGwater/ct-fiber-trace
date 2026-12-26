@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'">
+<title>Sheet Center · Check nearby layers</title>
+<style>
+:root{color-scheme:dark;--ink:#f2f6f3;--sub:#bdd1d1;--hair:#334c50;--a:#71f1ce;--b:#ffb675}
+body{font:16px/1.6 system-ui,sans-serif;margin:0;color:var(--ink);background:#0f1b1f}
+main{width:min(1080px,93vw);margin:40px auto}
+h1,h2,p{margin:.4em 0}h1{font-size:clamp(26px,3vw,41px);line-height:1.25}
+h2{font-size:clamp(19px,2.3vw,28px);font-weight:600}
+small{color:var(--a);letter-spacing:.05em}p{max-width:89ch;color:var(--sub)}
+nav{display:flex;align-items:center;flex-wrap:wrap;gap:8px 24px;position:sticky;top:0;padding:12px 0;border-bottom:1px solid var(--hair);background:#0f1b1ff5;z-index:3}
+label{cursor:pointer}input{accent-color:var(--a);margin:0 6px 0 0}
+section{margin-top:24px}
+.triplet{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:12px 0}
+figure{margin:0}.panel{position:relative;background:#10151b}
+img{display:block;width:100%;height:auto}
+svg{position:absolute;inset:0;display:block;width:100%;height:100%;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.a,.triplet:nth-of-type(1) figcaption{color:var(--a)}
+.b,.triplet:nth-of-type(2) figcaption{color:var(--b)}
+svg .a,svg .b{stroke:currentColor}
+path{stroke-width:.42}circle{stroke-dasharray:1.7 1.3;stroke-width:.48}
+body:has(#rings:not(:checked)) circle,body:has(#lines:not(:checked)) path{display:none}
+figcaption{font-size:14px;padding-bottom:5px}
+.profile{font-size:14px;font-variant-numeric:tabular-nums}
+footer{margin:30px 0;padding:16px 0;border-top:1px solid var(--hair)}
+@media(max-width:690px){main{margin:18px auto}.triplet{gap:6px}figcaption{font-size:11px}.profile{font-size:12px}nav{gap:7px 16px;font-size:14px}body{font-size:15px}}
+@media(max-width:450px){.triplet{grid-template-columns:1fr 1fr;gap:8px}.triplet figure:nth-child(2){grid-row:1;grid-column:1/-1}.triplet figcaption{font-size:13px}}
+</style>
+<main>
+<small>CT FIBER TRACE &nbsp; / &nbsp; LOCAL REVIEW</small>
+<h1>Check the space between layers</h1>
+<p>The warning threshold is %%GAP%% working voxels. Showing %%SHOWN%% of %%ADDED%% newly flagged pairs, closest first. The two grid locations differ by more than three rows or columns. See <a href="proximity.csv">the full table</a> for zero-based locations, including retained and resolved warnings.</p>
+<nav><label><input id="lines" type="checkbox" checked>Surface intersections</label>
+<label><input id="rings" type="checkbox" checked>Projected vertices</label></nav>
+%%VIEWS%%
+<footer><p>Solid curves show intersections with the XY slice. The rings show both vertex positions projected onto that slice, even if a point lies above or below it. The values below each row are local 3 × 3 × 3 CT means at nine positions along the segment connecting the two vertices.</p>
+<p>The proximity screen checks grid vertices. A small gap alone cannot establish a crossing. Even a clean screen leaves the winding assignment uncertain. Check the full mesh for intersections. Keep these images private.</p></footer>
+</main></html>

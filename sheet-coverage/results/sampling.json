@@ -1,0 +1,122 @@
+{
+  "fits": [
+    {
+      "coarse_error": 0.002237585788552656,
+      "groups": 3,
+      "levels": [
+        {
+          "added": 0,
+          "after": 4,
+          "before": 4,
+          "degenerate_after": 0,
+          "degenerate_before": 0,
+          "factor": 1,
+          "max_angle": 92.63142748350849,
+          "opposed": 1,
+          "removed": 0,
+          "triangles": 448,
+          "windows": 2
+        },
+        {
+          "added": 0,
+          "after": 1,
+          "before": 4,
+          "degenerate_after": 0,
+          "degenerate_before": 0,
+          "factor": 2,
+          "max_angle": 95.20163932629168,
+          "opposed": 3,
+          "removed": 3,
+          "triangles": 1792,
+          "windows": 2
+        },
+        {
+          "added": 0,
+          "after": 0,
+          "before": 0,
+          "degenerate_after": 0,
+          "degenerate_before": 0,
+          "factor": 4,
+          "max_angle": 95.37107757262112,
+          "opposed": 8,
+          "removed": 0,
+          "triangles": 7168,
+          "windows": 2
+        },
+        {
+          "added": 0,
+          "after": 0,
+          "before": 0,
+          "degenerate_after": 0,
+          "degenerate_before": 0,
+          "factor": 8,
+          "max_angle": 106.46169669419734,
+          "opposed": 40,
+          "removed": 0,
+          "triangles": 28672,
+          "windows": 2
+        }
+      ],
+      "regions": 2
+    },
+    {
+      "coarse_error": 0.0021870694417930807,
+      "groups": 5,
+      "levels": [
+        {
+          "added": 0,
+          "after": 0,
+          "before": 0,
+          "degenerate_after": 0,
+          "degenerate_before": 0,
+          "factor": 1,
+          "max_angle": 106.0709240765285,
+          "opposed": 21,
+          "removed": 0,
+          "triangles": 1426,
+          "windows": 1
+        },
+        {
+          "added": 0,
+          "after": 0,
+          "before": 0,
+          "degenerate_after": 0,
+          "degenerate_before": 0,
+          "factor": 2,
+          "max_angle": 110.38589410311984,
+          "opposed": 105,
+          "removed": 0,
+          "triangles": 5704,
+          "windows": 1
+        },
+        {
+          "added": 0,
+          "after": 0,
+          "before": 0,
+          "degenerate_after": 0,
+          "degenerate_before": 0,
+          "factor": 4,
+          "max_angle": 111.07443203291893,
+          "opposed": 425,
+          "removed": 0,
+          "triangles": 22816,
+          "windows": 1
+        },
+        {
+          "added": 0,
+          "after": 0,
+          "before": 0,
+          "degenerate_after": 0,
+          "degenerate_before": 0,
+          "factor": 8,
+          "max_angle": 111.17775356193326,
+          "opposed": 1657,
+          "removed": 0,
+          "triangles": 91264,
+          "windows": 1
+        }
+      ],
+      "regions": 1
+    }
+  ]
+}

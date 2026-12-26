@@ -1,0 +1,258 @@
+{
+  "far": [
+    {
+      "contacts": {
+        "added_close": 0,
+        "added_cross": 0,
+        "added_small": 0,
+        "after": {
+          "close": 0,
+          "degenerate": 0,
+          "intersections": 4,
+          "tested": 817830
+        },
+        "before": {
+          "close": 0,
+          "degenerate": 0,
+          "intersections": 4,
+          "tested": 808886
+        },
+        "removed_close": 0,
+        "removed_cross": 0,
+        "removed_small": 0
+      },
+      "geometry": {
+        "area": [
+          18683093.20809591,
+          18791842.628000375
+        ],
+        "area_ratio": [
+          0.8537452138964934,
+          1.00091147523745,
+          1.2003570798371481
+        ],
+        "degenerate": [
+          0,
+          0
+        ],
+        "half_turn": 0,
+        "largest_step": 0.09429795295000076,
+        "motion": [
+          2.0971882343292236,
+          5.893717288970947,
+          8.498283195495608,
+          29.091171264648438
+        ],
+        "opposed": 1,
+        "quarter_turn_steps": 0,
+        "triangles": 1920000,
+        "vertices": 962421
+      },
+      "support": {
+        "after": 233516,
+        "after_fraction": 0.24263394086371765,
+        "became_bright": 99861,
+        "became_dark": 38709,
+        "before": 294668,
+        "before_fraction": 0.3061737015297879,
+        "endpoint": 64,
+        "interior_dip": 6148,
+        "largest_brightening": 685,
+        "largest_darkening": 123,
+        "threshold": 48,
+        "vertices": 962421
+      }
+    },
+    {
+      "contacts": {
+        "added_close": 0,
+        "added_cross": 0,
+        "added_small": 0,
+        "after": {
+          "close": 0,
+          "degenerate": 0,
+          "intersections": 0,
+          "tested": 800040
+        },
+        "before": {
+          "close": 0,
+          "degenerate": 0,
+          "intersections": 0,
+          "tested": 792490
+        },
+        "removed_close": 0,
+        "removed_cross": 0,
+        "removed_small": 0
+      },
+      "geometry": {
+        "area": [
+          18685183.20477026,
+          18794662.36088709
+        ],
+        "area_ratio": [
+          0.8564457847228215,
+          1.0010766569832126,
+          1.1974474639165285
+        ],
+        "degenerate": [
+          0,
+          0
+        ],
+        "half_turn": 0,
+        "largest_step": 0.09418024867773056,
+        "motion": [
+          2.0850164890289307,
+          5.9841227531433105,
+          8.552539634704594,
+          37.588687896728516
+        ],
+        "opposed": 21,
+        "quarter_turn_steps": 0,
+        "triangles": 1920000,
+        "vertices": 962421
+      },
+      "support": {
+        "after": 230563,
+        "after_fraction": 0.23956563707566647,
+        "became_bright": 98847,
+        "became_dark": 37990,
+        "before": 291420,
+        "before_fraction": 0.3027988790768281,
+        "endpoint": 64,
+        "interior_dip": 6238,
+        "largest_brightening": 585,
+        "largest_darkening": 130,
+        "threshold": 48,
+        "vertices": 962421
+      }
+    }
+  ],
+  "near": [
+    {
+      "contacts": {
+        "added_close": 0,
+        "added_cross": 0,
+        "added_small": 0,
+        "after": {
+          "close": 0,
+          "degenerate": 0,
+          "intersections": 0,
+          "tested": 1199789
+        },
+        "before": {
+          "close": 0,
+          "degenerate": 0,
+          "intersections": 0,
+          "tested": 1183446
+        },
+        "removed_close": 0,
+        "removed_cross": 0,
+        "removed_small": 0
+      },
+      "geometry": {
+        "area": [
+          23181855.04107006,
+          23312795.831010837
+        ],
+        "area_ratio": [
+          0.8680310567144597,
+          1.001446192937421,
+          1.175105183638251
+        ],
+        "degenerate": [
+          0,
+          0
+        ],
+        "half_turn": 0,
+        "largest_step": 0.09482917189598083,
+        "motion": [
+          2.221198558807373,
+          5.505798578262329,
+          7.520663309097296,
+          21.672046661376953
+        ],
+        "opposed": 0,
+        "quarter_turn_steps": 0,
+        "triangles": 2496000,
+        "vertices": 1250571
+      },
+      "support": {
+        "after": 128521,
+        "after_fraction": 0.10276985473035917,
+        "became_bright": 109681,
+        "became_dark": 45192,
+        "before": 193010,
+        "before_fraction": 0.15433749863062554,
+        "endpoint": 64,
+        "interior_dip": 8786,
+        "largest_brightening": 476,
+        "largest_darkening": 212,
+        "threshold": 48,
+        "vertices": 1250571
+      }
+    },
+    {
+      "contacts": {
+        "added_close": 0,
+        "added_cross": 0,
+        "added_small": 0,
+        "after": {
+          "close": 0,
+          "degenerate": 0,
+          "intersections": 0,
+          "tested": 1234055
+        },
+        "before": {
+          "close": 0,
+          "degenerate": 0,
+          "intersections": 0,
+          "tested": 1216461
+        },
+        "removed_close": 0,
+        "removed_cross": 0,
+        "removed_small": 0
+      },
+      "geometry": {
+        "area": [
+          23158379.550423812,
+          23291262.909257643
+        ],
+        "area_ratio": [
+          0.8690532866263112,
+          1.0012843647557563,
+          1.1765020665766492
+        ],
+        "degenerate": [
+          0,
+          0
+        ],
+        "half_turn": 0,
+        "largest_step": 0.09513221681118011,
+        "motion": [
+          2.2033300399780273,
+          5.491849422454834,
+          7.5956851005554284,
+          14.54849624633789
+        ],
+        "opposed": 0,
+        "quarter_turn_steps": 0,
+        "triangles": 2496000,
+        "vertices": 1250571
+      },
+      "support": {
+        "after": 128466,
+        "after_fraction": 0.10272587482038205,
+        "became_bright": 107966,
+        "became_dark": 45331,
+        "before": 191101,
+        "before_fraction": 0.15281099593705597,
+        "endpoint": 64,
+        "interior_dip": 8955,
+        "largest_brightening": 496,
+        "largest_darkening": 228,
+        "threshold": 48,
+        "vertices": 1250571
+      }
+    }
+  ]
+}

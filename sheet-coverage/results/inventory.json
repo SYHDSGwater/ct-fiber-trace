@@ -1,0 +1,29 @@
+{
+  "joined_example": {
+    "cache_extension_seconds": 94.85,
+    "cells": 17,
+    "initial_773_seconds": 647.06,
+    "offline_reprojection_seconds": 60.7,
+    "s1_inference_count": 773,
+    "total_seconds": 709.73,
+    "verified_repeat": true
+  },
+  "regions": [
+    {
+      "absent": 1297,
+      "chunks": 6814,
+      "origins": 5572,
+      "present": 5517,
+      "scope": "near"
+    },
+    {
+      "absent": 1661,
+      "chunks": 8278,
+      "origins": 8941,
+      "present": 6617,
+      "scope": "far"
+    }
+  ],
+  "separation": 144,
+  "shared": 0
+}

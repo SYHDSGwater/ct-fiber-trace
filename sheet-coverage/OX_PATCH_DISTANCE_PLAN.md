@@ -1,0 +1,19 @@
+# Matched physical distances on the frozen patch set
+
+This is a post-release check of CT Fiber Trace Sheet Center commit 356cabebf6751957005990a1dffd682ed7a0898a. The FR20 patch satisfaction, line results, held fiber results, raw CT review and method comparisons are already known. Patch-center distances under this protocol have not been evaluated. This is an exploratory corroboration on the same scan. It does not convert model-grown patches into manual ground truth.
+
+## Question
+
+Does the fixed Band correction improve actual projected distances across a two-dimensional set of held graph patches, including patches beyond the correction's support? The original fit, rather than the candidate, chooses a target for every measurement. Run no other candidates and do not tune parameters on these observations.
+
+## Frozen procedure
+
+1. Use the published FR20 s1 and s2 weights, the reference Python scorer and the same 597 patches and erosion settings as the release. Compare the original satisfied-area fractions to the release on both seeds. Stop and investigate discrepancies larger than 0.0001 in fraction units.
+2. Get the initial per-quad target winding from the frozen Python evaluator. Retain all valid quads touching its height region that have a nonnegative baseline target. Keep only the common eligible centers for paired analysis, report unassigned area separately. If under 95% of valid in-region area has a common target, do not generalize the measurements to this set. No threshold on initial or adjusted score affects inclusion.
+3. For each quad, use the arithmetic mean of its four CT corners. Freeze the original transformed height, angle and target index in each seed. Derive a continuous turn coordinate as target plus original theta in turns. Evaluate the same triangular interpolation and late rounding as in the release, with four working voxels between rows and 1,536 columns per turn. Use only the original and released Band correction. The released geometry code, input checksums and patch reader are unchanged.
+4. The main quantity is adjusted minus initial mean Euclidean distance, capped at 24 L2 voxels. Each matched quad has weight equal to its frozen patch area divided by that patch's full count of valid quads. Normalize over the included quads. Pool over the two fits by averaging the two seed estimates. Also report equal-patch means, distance to the nearer of the two cell facets, shares within two and six voxels, and rates going from at most six to over twelve and vice versa.
+5. Include unchanged and out-of-support quads in the main result. Report a secondary subset of centers strictly inside the original correction rectangle in both seeds, selected by initial height and turn coordinates alone. List coverage and retain the full-set denominators. Do not select on the observed amount of movement.
+6. Sort patches by mean original CT height over the common sample, with pattern identifier order breaking ties. Split the nonempty patches into ten contiguous groups by count. Resample ten groups with replacement 4,000 times with NumPy default_rng(261227), both fits carried together. Recompute both numerator and denominator. Report a percentile 95% interval for the main effect, and the count of improving, unchanged and worsening patches and blocks (absolute tolerance 0.000001 voxel). Do not report significance claims across independent scrolls. For a region that does not meet an inclusion rule, report the reason.
+7. Summarize as corroboration only if the primary estimate falls on both fits, its paired interval is below zero, coverage is adequate, and the combined area-weighted adverse transition rate does not exceed the reverse transition rate. Report the full results either way. This local check does not replace the official gate or the hand-trace analysis.
+
+Keep the coordinates, patch IDs and individual measurements private. No raw image or third-party code is part of this supplement.

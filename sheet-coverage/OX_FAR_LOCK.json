@@ -1,0 +1,15 @@
+{
+  "label": "One fixed disjoint region at the far end of PHerc0332",
+  "utc": "2026-12-26T18:30:42.259960+00:00",
+  "text_newlines": "LF",
+  "sha256": {
+    "OX_FAR_PLAN.md": "0eddde2f61a314fc25f6d0411632e8102d1ae5db52859f3e5350754f3c0d4bcf",
+    "OX_PATCH_DISTANCE_PLAN.md": "b01bf49603742ae0029eaef05511cccc66fad666a754efe9867baa1451718ca1",
+    "OX_PATCH_DISTANCE_LOCK.json": "4df6b11596c0603971bb4d5819b46079f194fbaea9397ce67193c333c8b242b5",
+    "output/center-final26/CHECKSUMS.sha256": "8684e7f559175d4c058cc2762630b0c9d1c6a32581d5cd1ce3c4cd83fb8357db",
+    "supplement/graph_centers.py": "2cafcc46d49321e1e2f72418065d3e8b28a00f7119d7a7b3abb588485564981e",
+    "supplement/graph_summary.py": "f94acbbb31294cbe421ae078b822f26002b8382d4eebccc6b379756d84f254a8",
+    "supplement/test_graph_centers.py": "5314828b44256c06006a74eef77592279f144edd3e85b58eeda108e3efc39e90",
+    "supplement/verify_graph.py": "74d19e6fd1788e23848b18067491f4c238c7c81f97fec47f04c7d93af5dc8a75"
+  }
+}

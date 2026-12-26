@@ -1,0 +1,11 @@
+{
+  "label": "Fixed target physical check on published held graph patches",
+  "utc": "2026-12-26T18:15:55.487759+00:00",
+  "text_newlines": "LF",
+  "sha256": {
+    "OX_PATCH_DISTANCE_PLAN.md": "b01bf49603742ae0029eaef05511cccc66fad666a754efe9867baa1451718ca1",
+    "output/center-final26/CHECKSUMS.sha256": "8684e7f559175d4c058cc2762630b0c9d1c6a32581d5cd1ce3c4cd83fb8357db",
+    "output/center-final26/results/official/area.csv": "a57f1db3f92ed06a52bdfb0ff4d1c088164a9fade08c751fbe5f03bb0fc02ba5",
+    "output/center-final26/results/physical/paired.csv": "c9e857cf209b0c1ec60451f1a939f97520818c1a2b9bd00406722fc49ab53bd5"
+  }
+}

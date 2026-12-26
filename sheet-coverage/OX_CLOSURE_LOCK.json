@@ -1,0 +1,12 @@
+{
+  "label": "Additional unchanged-transform diagnostic before far results",
+  "utc": "2026-12-26T18:57:20.948475+00:00",
+  "text_newlines": "LF",
+  "sha256": {
+    "OX_CLOSURE_NOTE.md": "cbe2276c817926e06c48ed2e59cb2561bda6338831bb070a79ad9de439bd26c3",
+    "OX_FAR_LOCK.json": "e2767360c0181bf928d1d82025ae2108eaf92e24651f0f5b5f5312822ce060e8",
+    "supplement/roundtrip.py": "b397b616bec8f96708dd7eb3deb2e3dcf3557013e7c7e50f9cd32be8b74aaf99",
+    "supplement/window_measure.py": "7d1b1e27f492d77d83fe5a23416f31879c429088e5718e2bf5e7f5cb6397bf2f",
+    "supplement/window_report.py": "45a877fd567469829dc25a3784ed40fdb28d1e93188466477930cb22eff71cbb"
+  }
+}

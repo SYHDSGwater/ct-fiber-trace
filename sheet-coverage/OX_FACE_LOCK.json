@@ -1,0 +1,10 @@
+{
+  "label": "Inspect sampling density where the far grids flagged contacts or large normal differences",
+  "utc": "2026-12-26T19:41:19.948093+00:00",
+  "text_newlines": "LF",
+  "sha256": {
+    "OX_FACE_NOTE.md": "c4a1c86a391a2c276a7c762eb64ab15fb9f350e5d328d3492d4740c769a9efc0",
+    "OX_FAR_LOCK.json": "e2767360c0181bf928d1d82025ae2108eaf92e24651f0f5b5f5312822ce060e8",
+    "supplement/face_change.py": "b87030ad66aa0e81015926437e5200d24699259d3e9c10db18c9ba113953527e"
+  }
+}
