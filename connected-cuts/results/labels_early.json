@@ -1,0 +1,2668 @@
+{
+  "1667": {
+    "earlier": {
+      "charts": 19,
+      "labels": {
+        "boundary": {
+          "radius": {
+            "20": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 377,
+                "early_strip": 377,
+                "late_prior": 377,
+                "late_strip": 377,
+                "offset_1": 1020,
+                "offset_2": 1112,
+                "offset_3": 1404,
+                "original": 377,
+                "prior": 377,
+                "strip": 377
+              }
+            },
+            "40": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 1239,
+                "early_strip": 1239,
+                "late_prior": 1239,
+                "late_strip": 1239,
+                "offset_1": 2164,
+                "offset_2": 2228,
+                "offset_3": 2665,
+                "original": 1239,
+                "prior": 1239,
+                "strip": 1239
+              }
+            },
+            "80": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 4093,
+                "early_strip": 4093,
+                "late_prior": 4093,
+                "late_strip": 4093,
+                "offset_1": 3926,
+                "offset_2": 3929,
+                "offset_3": 4562,
+                "original": 4093,
+                "prior": 4093,
+                "strip": 4093
+              }
+            }
+          },
+          "sites": 6681
+        },
+        "recto": {
+          "radius": {
+            "20": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 258023,
+                "early_strip": 258023,
+                "late_prior": 258023,
+                "late_strip": 258023,
+                "offset_1": 77156,
+                "offset_2": 70120,
+                "offset_3": 91600,
+                "original": 258023,
+                "prior": 258023,
+                "strip": 258023
+              }
+            },
+            "40": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 395066,
+                "early_strip": 395066,
+                "late_prior": 395066,
+                "late_strip": 395066,
+                "offset_1": 149379,
+                "offset_2": 140323,
+                "offset_3": 182454,
+                "original": 395066,
+                "prior": 395066,
+                "strip": 395066
+              }
+            },
+            "80": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 432753,
+                "early_strip": 432753,
+                "late_prior": 432753,
+                "late_strip": 432753,
+                "offset_1": 262216,
+                "offset_2": 251003,
+                "offset_3": 310627,
+                "original": 432753,
+                "prior": 432753,
+                "strip": 432753
+              }
+            }
+          },
+          "sites": 434721
+        },
+        "scribble.air": {
+          "radius": {
+            "20": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 1472,
+                "early_strip": 1472,
+                "late_prior": 1472,
+                "late_strip": 1472,
+                "offset_1": 1512,
+                "offset_2": 1175,
+                "offset_3": 1354,
+                "original": 1472,
+                "prior": 1472,
+                "strip": 1472
+              }
+            },
+            "40": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 3566,
+                "early_strip": 3566,
+                "late_prior": 3566,
+                "late_strip": 3566,
+                "offset_1": 2900,
+                "offset_2": 2549,
+                "offset_3": 2773,
+                "original": 3566,
+                "prior": 3566,
+                "strip": 3566
+              }
+            },
+            "80": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 6907,
+                "early_strip": 6907,
+                "late_prior": 6907,
+                "late_strip": 6907,
+                "offset_1": 5023,
+                "offset_2": 5544,
+                "offset_3": 4732,
+                "original": 6907,
+                "prior": 6907,
+                "strip": 6907
+              }
+            }
+          },
+          "sites": 8860
+        },
+        "scribble.recto": {
+          "radius": {
+            "20": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 29702,
+                "early_strip": 29702,
+                "late_prior": 29702,
+                "late_strip": 29702,
+                "offset_1": 7585,
+                "offset_2": 7612,
+                "offset_3": 9582,
+                "original": 29722,
+                "prior": 29722,
+                "strip": 29722
+              }
+            },
+            "40": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 42556,
+                "early_strip": 42556,
+                "late_prior": 42556,
+                "late_strip": 42556,
+                "offset_1": 14543,
+                "offset_2": 15088,
+                "offset_3": 18513,
+                "original": 42556,
+                "prior": 42556,
+                "strip": 42556
+              }
+            },
+            "80": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 46262,
+                "early_strip": 46262,
+                "late_prior": 46262,
+                "late_strip": 46262,
+                "offset_1": 25789,
+                "offset_2": 27409,
+                "offset_3": 31312,
+                "original": 46262,
+                "prior": 46262,
+                "strip": 46262
+              }
+            }
+          },
+          "sites": 47396
+        },
+        "scribble.recto_fibre": {
+          "radius": {
+            "20": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 2855,
+                "early_strip": 2855,
+                "late_prior": 2855,
+                "late_strip": 2855,
+                "offset_1": 1510,
+                "offset_2": 1150,
+                "offset_3": 1027,
+                "original": 2855,
+                "prior": 2855,
+                "strip": 2855
+              }
+            },
+            "40": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 5243,
+                "early_strip": 5243,
+                "late_prior": 5243,
+                "late_strip": 5243,
+                "offset_1": 2945,
+                "offset_2": 2201,
+                "offset_3": 2340,
+                "original": 5243,
+                "prior": 5243,
+                "strip": 5243
+              }
+            },
+            "80": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 7267,
+                "early_strip": 7267,
+                "late_prior": 7267,
+                "late_strip": 7267,
+                "offset_1": 4781,
+                "offset_2": 3971,
+                "offset_3": 4903,
+                "original": 7267,
+                "prior": 7267,
+                "strip": 7267
+              }
+            }
+          },
+          "sites": 8207
+        },
+        "scribble.verso": {
+          "radius": {
+            "20": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 1001,
+                "early_strip": 1001,
+                "late_prior": 1001,
+                "late_strip": 1001,
+                "offset_1": 2889,
+                "offset_2": 2584,
+                "offset_3": 3083,
+                "original": 1001,
+                "prior": 1001,
+                "strip": 1001
+              }
+            },
+            "40": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 4018,
+                "early_strip": 4018,
+                "late_prior": 4018,
+                "late_strip": 4018,
+                "offset_1": 5091,
+                "offset_2": 5245,
+                "offset_3": 5881,
+                "original": 4018,
+                "prior": 4018,
+                "strip": 4018
+              }
+            },
+            "80": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 12596,
+                "early_strip": 12596,
+                "late_prior": 12596,
+                "late_strip": 12596,
+                "offset_1": 8777,
+                "offset_2": 9225,
+                "offset_3": 10223,
+                "original": 12596,
+                "prior": 12596,
+                "strip": 12596
+              }
+            }
+          },
+          "sites": 16781
+        },
+        "scribble.verso_fibre": {
+          "radius": {
+            "20": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 6263,
+                "early_strip": 6263,
+                "late_prior": 6263,
+                "late_strip": 6263,
+                "offset_1": 4205,
+                "offset_2": 6140,
+                "offset_3": 5251,
+                "original": 6263,
+                "prior": 6263,
+                "strip": 6263
+              }
+            },
+            "40": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 12890,
+                "early_strip": 12890,
+                "late_prior": 12890,
+                "late_strip": 12890,
+                "offset_1": 8483,
+                "offset_2": 11549,
+                "offset_3": 9964,
+                "original": 12890,
+                "prior": 12890,
+                "strip": 12890
+              }
+            },
+            "80": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 23938,
+                "early_strip": 23938,
+                "late_prior": 23938,
+                "late_strip": 23938,
+                "offset_1": 16431,
+                "offset_2": 19533,
+                "offset_3": 17757,
+                "original": 23938,
+                "prior": 23938,
+                "strip": 23938
+              }
+            }
+          },
+          "sites": 35822
+        },
+        "verso": {
+          "radius": {
+            "20": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 30789,
+                "early_strip": 30789,
+                "late_prior": 30789,
+                "late_strip": 30789,
+                "offset_1": 70676,
+                "offset_2": 67363,
+                "offset_3": 81818,
+                "original": 30789,
+                "prior": 30789,
+                "strip": 30789
+              }
+            },
+            "40": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 112587,
+                "early_strip": 112587,
+                "late_prior": 112587,
+                "late_strip": 112587,
+                "offset_1": 141054,
+                "offset_2": 129373,
+                "offset_3": 164150,
+                "original": 112590,
+                "prior": 112590,
+                "strip": 112590
+              }
+            },
+            "80": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 333529,
+                "early_strip": 333529,
+                "late_prior": 333529,
+                "late_strip": 333529,
+                "offset_1": 263996,
+                "offset_2": 236916,
+                "offset_3": 303188,
+                "original": 333575,
+                "prior": 333575,
+                "strip": 333575
+              }
+            }
+          },
+          "sites": 442299
+        }
+      },
+      "n": 1000767
+    },
+    "merged": {
+      "charts": 1,
+      "labels": {
+        "boundary": {
+          "radius": {
+            "20": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 477,
+                "early_strip": 477,
+                "late_prior": 477,
+                "late_strip": 477,
+                "offset_1": 1016,
+                "offset_2": 1049,
+                "offset_3": 1353,
+                "original": 477,
+                "prior": 477,
+                "strip": 477
+              }
+            },
+            "40": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 1265,
+                "early_strip": 1265,
+                "late_prior": 1265,
+                "late_strip": 1265,
+                "offset_1": 2105,
+                "offset_2": 2136,
+                "offset_3": 2641,
+                "original": 1265,
+                "prior": 1265,
+                "strip": 1265
+              }
+            },
+            "80": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 4041,
+                "early_strip": 4041,
+                "late_prior": 4041,
+                "late_strip": 4041,
+                "offset_1": 3964,
+                "offset_2": 3856,
+                "offset_3": 4591,
+                "original": 4041,
+                "prior": 4041,
+                "strip": 4041
+              }
+            }
+          },
+          "sites": 6681
+        },
+        "recto": {
+          "radius": {
+            "20": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 216185,
+                "early_strip": 216185,
+                "late_prior": 216185,
+                "late_strip": 216185,
+                "offset_1": 72785,
+                "offset_2": 65484,
+                "offset_3": 89236,
+                "original": 216185,
+                "prior": 216185,
+                "strip": 216185
+              }
+            },
+            "40": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 1,
+                  "delta": 1,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 1,
+                  "delta": 1,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 351610,
+                "early_strip": 351610,
+                "late_prior": 351611,
+                "late_strip": 351611,
+                "offset_1": 147552,
+                "offset_2": 132151,
+                "offset_3": 181077,
+                "original": 351611,
+                "prior": 351611,
+                "strip": 351611
+              }
+            },
+            "80": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 1,
+                  "delta": 1,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 1,
+                  "delta": 1,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 431569,
+                "early_strip": 431569,
+                "late_prior": 431570,
+                "late_strip": 431570,
+                "offset_1": 265158,
+                "offset_2": 250123,
+                "offset_3": 313042,
+                "original": 431570,
+                "prior": 431570,
+                "strip": 431570
+              }
+            }
+          },
+          "sites": 434721
+        },
+        "scribble.air": {
+          "radius": {
+            "20": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 1676,
+                "early_strip": 1676,
+                "late_prior": 1676,
+                "late_strip": 1676,
+                "offset_1": 1385,
+                "offset_2": 1284,
+                "offset_3": 1416,
+                "original": 1676,
+                "prior": 1676,
+                "strip": 1676
+              }
+            },
+            "40": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 3474,
+                "early_strip": 3474,
+                "late_prior": 3474,
+                "late_strip": 3474,
+                "offset_1": 2799,
+                "offset_2": 2723,
+                "offset_3": 2748,
+                "original": 3474,
+                "prior": 3474,
+                "strip": 3474
+              }
+            },
+            "80": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 6601,
+                "early_strip": 6601,
+                "late_prior": 6601,
+                "late_strip": 6601,
+                "offset_1": 5141,
+                "offset_2": 5526,
+                "offset_3": 4834,
+                "original": 6601,
+                "prior": 6601,
+                "strip": 6601
+              }
+            }
+          },
+          "sites": 8860
+        },
+        "scribble.recto": {
+          "radius": {
+            "20": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 21809,
+                "early_strip": 21809,
+                "late_prior": 21809,
+                "late_strip": 21809,
+                "offset_1": 6913,
+                "offset_2": 7914,
+                "offset_3": 8892,
+                "original": 21809,
+                "prior": 21809,
+                "strip": 21809
+              }
+            },
+            "40": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 37098,
+                "early_strip": 37098,
+                "late_prior": 37098,
+                "late_strip": 37098,
+                "offset_1": 13543,
+                "offset_2": 15324,
+                "offset_3": 18397,
+                "original": 37098,
+                "prior": 37098,
+                "strip": 37098
+              }
+            },
+            "80": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 45621,
+                "early_strip": 45621,
+                "late_prior": 45621,
+                "late_strip": 45621,
+                "offset_1": 25833,
+                "offset_2": 28199,
+                "offset_3": 31782,
+                "original": 45621,
+                "prior": 45621,
+                "strip": 45621
+              }
+            }
+          },
+          "sites": 47396
+        },
+        "scribble.recto_fibre": {
+          "radius": {
+            "20": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 2210,
+                "early_strip": 2210,
+                "late_prior": 2210,
+                "late_strip": 2210,
+                "offset_1": 1326,
+                "offset_2": 1265,
+                "offset_3": 865,
+                "original": 2210,
+                "prior": 2210,
+                "strip": 2210
+              }
+            },
+            "40": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 4378,
+                "early_strip": 4378,
+                "late_prior": 4378,
+                "late_strip": 4378,
+                "offset_1": 2928,
+                "offset_2": 2146,
+                "offset_3": 2175,
+                "original": 4378,
+                "prior": 4378,
+                "strip": 4378
+              }
+            },
+            "80": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 6961,
+                "early_strip": 6961,
+                "late_prior": 6961,
+                "late_strip": 6961,
+                "offset_1": 4888,
+                "offset_2": 3921,
+                "offset_3": 4979,
+                "original": 6961,
+                "prior": 6961,
+                "strip": 6961
+              }
+            }
+          },
+          "sites": 8207
+        },
+        "scribble.verso": {
+          "radius": {
+            "20": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 1566,
+                "early_strip": 1566,
+                "late_prior": 1566,
+                "late_strip": 1566,
+                "offset_1": 2154,
+                "offset_2": 2179,
+                "offset_3": 3088,
+                "original": 1566,
+                "prior": 1566,
+                "strip": 1566
+              }
+            },
+            "40": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 4551,
+                "early_strip": 4551,
+                "late_prior": 4551,
+                "late_strip": 4551,
+                "offset_1": 4478,
+                "offset_2": 5159,
+                "offset_3": 5974,
+                "original": 4551,
+                "prior": 4551,
+                "strip": 4551
+              }
+            },
+            "80": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 11950,
+                "early_strip": 11950,
+                "late_prior": 11950,
+                "late_strip": 11950,
+                "offset_1": 8623,
+                "offset_2": 9484,
+                "offset_3": 9950,
+                "original": 11950,
+                "prior": 11950,
+                "strip": 11950
+              }
+            }
+          },
+          "sites": 16781
+        },
+        "scribble.verso_fibre": {
+          "radius": {
+            "20": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 6132,
+                "early_strip": 6132,
+                "late_prior": 6132,
+                "late_strip": 6132,
+                "offset_1": 3908,
+                "offset_2": 5734,
+                "offset_3": 5370,
+                "original": 6132,
+                "prior": 6132,
+                "strip": 6132
+              }
+            },
+            "40": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 12069,
+                "early_strip": 12069,
+                "late_prior": 12069,
+                "late_strip": 12069,
+                "offset_1": 7682,
+                "offset_2": 10889,
+                "offset_3": 9936,
+                "original": 12069,
+                "prior": 12069,
+                "strip": 12069
+              }
+            },
+            "80": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 22745,
+                "early_strip": 22745,
+                "late_prior": 22745,
+                "late_strip": 22745,
+                "offset_1": 15664,
+                "offset_2": 19028,
+                "offset_3": 17768,
+                "original": 22745,
+                "prior": 22745,
+                "strip": 22745
+              }
+            }
+          },
+          "sites": 35822
+        },
+        "verso": {
+          "radius": {
+            "20": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 45775,
+                "early_strip": 45775,
+                "late_prior": 45775,
+                "late_strip": 45775,
+                "offset_1": 69006,
+                "offset_2": 64260,
+                "offset_3": 80281,
+                "original": 45775,
+                "prior": 45775,
+                "strip": 45775
+              }
+            },
+            "40": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 118438,
+                "early_strip": 118438,
+                "late_prior": 118438,
+                "late_strip": 118438,
+                "offset_1": 138808,
+                "offset_2": 125985,
+                "offset_3": 163475,
+                "original": 118438,
+                "prior": 118438,
+                "strip": 118438
+              }
+            },
+            "80": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 315803,
+                "early_strip": 315803,
+                "late_prior": 315803,
+                "late_strip": 315803,
+                "offset_1": 262748,
+                "offset_2": 235990,
+                "offset_3": 306927,
+                "original": 315803,
+                "prior": 315803,
+                "strip": 315803
+              }
+            }
+          },
+          "sites": 442299
+        }
+      },
+      "n": 1000767
+    }
+  },
+  "paris4": {
+    "bench": {
+      "charts": 31,
+      "labels": {
+        "ink": {
+          "radius": {
+            "20": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 1,
+                  "delta": 1,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 1,
+                  "delta": 1,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 1882,
+                "early_strip": 1883,
+                "late_prior": 1883,
+                "late_strip": 1883,
+                "offset_1": 643,
+                "offset_2": 780,
+                "offset_3": 684,
+                "original": 1910,
+                "prior": 1910,
+                "strip": 1910
+              }
+            },
+            "40": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 2465,
+                "early_strip": 2465,
+                "late_prior": 2465,
+                "late_strip": 2465,
+                "offset_1": 1493,
+                "offset_2": 1501,
+                "offset_3": 1503,
+                "original": 2514,
+                "prior": 2514,
+                "strip": 2514
+              }
+            },
+            "80": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 2773,
+                "early_strip": 2773,
+                "late_prior": 2773,
+                "late_strip": 2773,
+                "offset_1": 2598,
+                "offset_2": 2580,
+                "offset_3": 2614,
+                "original": 2822,
+                "prior": 2822,
+                "strip": 2822
+              }
+            }
+          },
+          "sites": 2929
+        },
+        "noink": {
+          "radius": {
+            "20": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": -9,
+                  "lost": 9
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 6,
+                  "delta": 6,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 15,
+                  "delta": 15,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 3857,
+                "early_strip": 3848,
+                "late_prior": 3863,
+                "late_strip": 3863,
+                "offset_1": 2104,
+                "offset_2": 1858,
+                "offset_3": 2183,
+                "original": 3970,
+                "prior": 3970,
+                "strip": 3970
+              }
+            },
+            "40": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": -9,
+                  "lost": 9
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 6,
+                  "delta": 6,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 15,
+                  "delta": 15,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 5292,
+                "early_strip": 5283,
+                "late_prior": 5298,
+                "late_strip": 5298,
+                "offset_1": 3881,
+                "offset_2": 4000,
+                "offset_3": 4353,
+                "original": 5435,
+                "prior": 5435,
+                "strip": 5435
+              }
+            },
+            "80": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": -9,
+                  "lost": 9
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 6,
+                  "delta": 6,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 15,
+                  "delta": 15,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 6282,
+                "early_strip": 6273,
+                "late_prior": 6288,
+                "late_strip": 6288,
+                "offset_1": 5951,
+                "offset_2": 5981,
+                "offset_3": 6195,
+                "original": 6432,
+                "prior": 6432,
+                "strip": 6432
+              }
+            }
+          },
+          "sites": 6698
+        }
+      },
+      "n": 9627
+    },
+    "extra": {
+      "charts": 25,
+      "labels": {
+        "ink": {
+          "radius": {
+            "20": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "early_strip_vs_early_simple": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 1246,
+                "early_simple": 1246,
+                "early_strip": 1246,
+                "late_prior": 1246,
+                "late_simple": 1246,
+                "late_strip": 1246,
+                "offset_1": 602,
+                "offset_2": 595,
+                "offset_3": 482,
+                "original": 1276,
+                "prior": 1275,
+                "simple": 1275,
+                "strip": 1275
+              }
+            },
+            "40": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "early_strip_vs_early_simple": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 1907,
+                "early_simple": 1907,
+                "early_strip": 1907,
+                "late_prior": 1907,
+                "late_simple": 1907,
+                "late_strip": 1907,
+                "offset_1": 1294,
+                "offset_2": 1201,
+                "offset_3": 1074,
+                "original": 1946,
+                "prior": 1945,
+                "simple": 1945,
+                "strip": 1945
+              }
+            },
+            "80": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "early_strip_vs_early_simple": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 0,
+                  "delta": 0,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 2441,
+                "early_simple": 2441,
+                "early_strip": 2441,
+                "late_prior": 2441,
+                "late_simple": 2441,
+                "late_strip": 2441,
+                "offset_1": 2228,
+                "offset_2": 2184,
+                "offset_3": 2019,
+                "original": 2502,
+                "prior": 2501,
+                "simple": 2501,
+                "strip": 2501
+              }
+            }
+          },
+          "sites": 2929
+        },
+        "noink": {
+          "radius": {
+            "20": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 1,
+                  "delta": 0,
+                  "lost": 1
+                },
+                "early_strip_vs_early_simple": {
+                  "added": 1,
+                  "delta": 0,
+                  "lost": 1
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 16,
+                  "delta": 16,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 17,
+                  "delta": 17,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 1,
+                  "delta": 1,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 1,
+                  "delta": 1,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 3096,
+                "early_simple": 3096,
+                "early_strip": 3096,
+                "late_prior": 3112,
+                "late_simple": 3112,
+                "late_strip": 3113,
+                "offset_1": 1908,
+                "offset_2": 1333,
+                "offset_3": 1679,
+                "original": 3228,
+                "prior": 3223,
+                "simple": 3223,
+                "strip": 3224
+              }
+            },
+            "40": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 1,
+                  "delta": 0,
+                  "lost": 1
+                },
+                "early_strip_vs_early_simple": {
+                  "added": 1,
+                  "delta": 0,
+                  "lost": 1
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 17,
+                  "delta": 17,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 18,
+                  "delta": 18,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 1,
+                  "delta": 1,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 1,
+                  "delta": 1,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 4630,
+                "early_simple": 4630,
+                "early_strip": 4630,
+                "late_prior": 4647,
+                "late_simple": 4647,
+                "late_strip": 4648,
+                "offset_1": 3653,
+                "offset_2": 2609,
+                "offset_3": 3712,
+                "original": 4791,
+                "prior": 4786,
+                "simple": 4786,
+                "strip": 4787
+              }
+            },
+            "80": {
+              "contrast": {
+                "early_strip_vs_early_prior": {
+                  "added": 1,
+                  "delta": 0,
+                  "lost": 1
+                },
+                "early_strip_vs_early_simple": {
+                  "added": 1,
+                  "delta": 0,
+                  "lost": 1
+                },
+                "late_prior_vs_early_prior": {
+                  "added": 7,
+                  "delta": 7,
+                  "lost": 0
+                },
+                "late_strip_vs_early_strip": {
+                  "added": 8,
+                  "delta": 8,
+                  "lost": 0
+                },
+                "late_strip_vs_late_prior": {
+                  "added": 1,
+                  "delta": 1,
+                  "lost": 0
+                },
+                "strip_vs_prior": {
+                  "added": 1,
+                  "delta": 1,
+                  "lost": 0
+                }
+              },
+              "totals": {
+                "early_prior": 5897,
+                "early_simple": 5897,
+                "early_strip": 5897,
+                "late_prior": 5904,
+                "late_simple": 5904,
+                "late_strip": 5905,
+                "offset_1": 5603,
+                "offset_2": 4255,
+                "offset_3": 5406,
+                "original": 6067,
+                "prior": 6062,
+                "simple": 6062,
+                "strip": 6063
+              }
+            }
+          },
+          "sites": 6698
+        }
+      },
+      "n": 9627
+    }
+  },
+  "t2_registration": {
+    "above_1um": 0,
+    "above_40um": 0,
+    "comparison_vertices": 9937722,
+    "control_p95": {
+      "max": 6.483839576354297,
+      "mean": 6.026847716660283,
+      "min": 5.605677973647473,
+      "missing": 0,
+      "n": 20,
+      "p05": 5.624562521658414,
+      "p50": 5.999463903795882,
+      "p95": 6.399926368441045
+    },
+    "high_only": 0,
+    "largest": 0.004940051322398239,
+    "low_only": 0,
+    "median": {
+      "max": 0.001337275242686022,
+      "mean": 0.0011822251286832963,
+      "min": 0.0010301905320811069,
+      "missing": 0,
+      "n": 20,
+      "p05": 0.001049723512128499,
+      "p50": 0.0011690675369036103,
+      "p95": 0.0013251280299236728
+    },
+    "n": 20,
+    "total_samples": 1000000
+  }
+}

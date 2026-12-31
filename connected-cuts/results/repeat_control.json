@@ -1,0 +1,119 @@
+{
+  "fixed_raster": {
+    "common": 884898,
+    "different_coordinates": 0,
+    "different_support": 0,
+    "matched_shape": true,
+    "maximum": 0.0,
+    "over_one": 0,
+    "over_small": 0
+  },
+  "four_workers": {
+    "match": {
+      "base": {
+        "common": 883946,
+        "different_coordinates": 4943,
+        "different_support": 23,
+        "matched_shape": true,
+        "maximum": 0.5197973502032501,
+        "over_one": 0,
+        "over_small": 3963
+      },
+      "offer": {
+        "common": 885222,
+        "different_coordinates": 5018,
+        "different_support": 1230,
+        "matched_shape": true,
+        "maximum": 0.5197973502032501,
+        "over_one": 0,
+        "over_small": 4020
+      },
+      "original_raw": {
+        "common": 884433,
+        "different_coordinates": 4945,
+        "different_support": 0,
+        "matched_shape": true,
+        "maximum": 0.5197973502032501,
+        "over_one": 0,
+        "over_small": 3964
+      },
+      "selection": {
+        "common": 884578,
+        "different_coordinates": 4982,
+        "different_support": 699,
+        "matched_shape": true,
+        "maximum": 0.5197973502032501,
+        "over_one": 0,
+        "over_small": 3992
+      },
+      "variant_raw": {
+        "common": 923001,
+        "different_coordinates": 60159,
+        "different_support": 2,
+        "matched_shape": true,
+        "maximum": 1007.5456142829261,
+        "over_one": 3,
+        "over_small": 48484
+      }
+    },
+    "repeats": 2,
+    "selected_range": [
+      860,
+      933
+    ]
+  },
+  "one_worker": {
+    "match": {
+      "base": {
+        "common": 883956,
+        "different_coordinates": 0,
+        "different_support": 0,
+        "matched_shape": true,
+        "maximum": 0.0,
+        "over_one": 0,
+        "over_small": 0
+      },
+      "offer": {
+        "common": 886352,
+        "different_coordinates": 0,
+        "different_support": 0,
+        "matched_shape": true,
+        "maximum": 0.0,
+        "over_one": 0,
+        "over_small": 0
+      },
+      "original_raw": {
+        "common": 884433,
+        "different_coordinates": 0,
+        "different_support": 0,
+        "matched_shape": true,
+        "maximum": 0.0,
+        "over_one": 0,
+        "over_small": 0
+      },
+      "selection": {
+        "common": 885184,
+        "different_coordinates": 0,
+        "different_support": 0,
+        "matched_shape": true,
+        "maximum": 0.0,
+        "over_one": 0,
+        "over_small": 0
+      },
+      "variant_raw": {
+        "common": 923002,
+        "different_coordinates": 0,
+        "different_support": 0,
+        "matched_shape": true,
+        "maximum": 0.0,
+        "over_one": 0,
+        "over_small": 0
+      }
+    },
+    "repeats": 2,
+    "selected_range": [
+      1148,
+      1148
+    ]
+  }
+}

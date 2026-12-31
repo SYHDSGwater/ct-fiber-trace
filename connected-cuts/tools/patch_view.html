@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; script-src 'unsafe-inline'; connect-src 'none'">
+<title>Source-guided CT patch</title>
+<style>
+:root{color-scheme:dark;--bg:#0a151b;--card:#11242c;--edge:#304750;--light:#eaf2ee;--soft:#acc3c8;--new:#64f5c4;--old:#ffd58a;--mark:#ff826a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--light);font:15px/1.55 system-ui,"Microsoft Yahei",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1620px,95%);margin:0 auto;padding:22px 0}
+header,.bar,.row,.meta,.tabs,.head,.rail{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+header,.bar,.head,.row,.rail{justify-content:space-between}
+header{padding:0 0 18px}
+.eyebrow,.code,.tag{font:600 12px/1.6 ui-monospace,Consolas,monospace;letter-spacing:.09em;text-transform:uppercase;color:var(--new)}
+h1{font-size:clamp(23px,2.35vw,37px);font-weight:620;letter-spacing:-.03em;margin:6px 0;line-height:1.18}
+p{margin:0;color:var(--soft)}
+button,.digit{font:inherit;font-size:14px;color:var(--light);border:1px solid var(--edge);background:#152831;border-radius:7px;padding:7px 12px;cursor:pointer;line-height:1.32;touch-action:manipulation}
+button:hover{filter:brightness(1.3)}
+button:focus-visible,input:focus-visible{outline:2px solid var(--old);outline-offset:4px}
+button[aria-pressed=true]{background:#184435;color:#a2ffdd;border-color:#38866c}
+button:disabled{opacity:.45;cursor:default}
+#lang{background:transparent}
+.meta{gap:clamp(10px,2vw,32px)}
+.meta span,.mini{font-size:12px;color:var(--soft)}
+.meta strong{display:block;font-size:21px;color:var(--light);line-height:1.25}
+.meta strong.add,.green{color:var(--new)}
+.bar{padding:12px 0;border-top:1px solid var(--edge)}
+.tabs{gap:6px}
+.tabs label,.tabs>span{margin-right:3px;color:var(--soft);font-size:13px}
+.images{display:grid;grid-template-columns:1fr 1fr .76fr;gap:12px;align-items:start}
+figure{margin:0;border:1px solid var(--edge);background:var(--card);border-radius:10px;overflow:hidden;min-width:0}
+.head{padding:10px 12px;font-weight:610;flex-wrap:nowrap}
+.head span{font-size:14px}
+.tag{letter-spacing:.035em}
+.gold,.old{color:var(--old)}
+.plot{position:relative;background-color:#040c0f;background-image:radial-gradient(#36444a .67px,transparent .9px);background-size:8px 8px}
+canvas{display:block;width:100%;height:auto;cursor:crosshair;touch-action:pan-y}
+figcaption{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px;padding:8px 12px;min-height:35px;font-size:12px;color:var(--soft)}
+.figN{font-size:12px!important;font-weight:500;white-space:nowrap;line-height:20px}
+.rail{padding:12px 0;gap:14px}
+.rail label{font-size:14px;font-weight:600}
+input{accent-color:var(--new);flex:1;min-width:110px;cursor:pointer}
+#current{font:600 14px ui-monospace,Consolas,monospace;min-width:80px}
+.legend{display:flex;gap:15px;align-items:center;flex-wrap:wrap}
+.legend span:before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;background:currentColor;margin-right:7px}
+#probe{font:14px/1.6 ui-monospace,Consolas,monospace;color:var(--light)}
+.read{padding:16px 0;border-top:1px solid var(--edge)}
+.note{display:grid;grid-template-columns:1fr 1fr;gap:28px;border-top:1px solid var(--edge);padding-top:14px}
+.note h2{font-size:15px;line-height:1.45;font-weight:600;margin:0 0 6px}
+.note p,.read p{font-size:13px}
+footer{display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap;color:var(--soft);font-size:12px;padding:15px 0}
+footer span:last-child{color:var(--old)}
+body.zoom .images{grid-template-columns:1fr 1fr}
+body.zoom figure:nth-child(3){grid-column:1/-1;width:min(640px,100%);justify-self:center}
+@media(max-width:1030px){.images{grid-template-columns:1fr 1fr}.images figure:nth-child(3){grid-column:1/-1;width:min(520px,100%);justify-self:center}main{width:94%}.rail{background:var(--bg)}.meta{gap:25px}.head{padding:8px}.head span{font-size:13px}}
+@media(max-width:660px){main{padding:14px 0}.images,body.zoom .images,.note{grid-template-columns:1fr}.meta strong{font-size:18px}.meta{gap:14px}.tabs{gap:5px}.tabs label{width:100%}button{padding:8px 10px;font-size:13px}#zoom{display:none}.rail{gap:7px}.rail label{display:none}.rail input{min-width:60px;width:54%}.rail button{padding:9px 14px}#current{min-width:65px}.note{gap:8px}#probe{font-size:12px}.head{padding:10px 12px}.note p,.read p{font-size:13px}}
+.settings{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:10px}
+.stretch{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end}
+.top{max-width:740px}
+.ex{font-size:13px;color:var(--soft)}
+#marks[hidden]{display:none}
+#bar{height:7px;width:165px;display:inline-block;border-radius:4px;background:linear-gradient(90deg,#154d49,#47cdab,#f0d37a,#ff9973,#ef5574)}
+.inspect{display:flex;overflow:auto;gap:10px;padding-bottom:16px}
+.item{padding:12px 18px;border-radius:7px;flex:1;background:#132932;min-width:210px;border:1px solid var(--edge)}
+.item>span{display:block;white-space:normal;font-size:13px;color:var(--soft)}
+.item>strong{font-size:21px;line-height:1.45;display:block;margin-bottom:7px}
+.meter{display:block;background:#213a44;height:5px;border-radius:3px;position:relative;margin:5px 0}
+.score{display:block;background:var(--new);height:100%;border-radius:3px}
+.meter:after{content:"";position:absolute;width:2px;height:11px;background:white;top:-3px;left:var(--line)}
+#ramp{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#ramp[hidden],#depth[hidden]{display:none}
+@media(max-width:900px){.settings{grid-template-columns:1fr}.stretch{justify-content:start}.inspect{display:grid;grid-template-columns:1fr 1fr}.item{min-width:0;padding:10px}.item>strong{font-size:18px}.item>span{font-size:12px}}
+@media(max-width:380px){.inspect{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<header><div class="top"><div class="eyebrow" id="where"></div><h1 id="title"></h1><p id="subtitle"></p></div>
+<div class="meta"><span><strong id="n"></strong><span id="ni"></span></span>
+<span><strong class="add" id="m"></strong><span id="mi"></span></span><span><strong id="f"></strong><span id="fi"></span></span><button id="lang"></button></div>
+</header>
+<div class="settings bar">
+<div class="tabs"><span id="mode"></span><button id="a0"></button><button id="a1"></button><button id="a2"></button></div>
+<div class="tabs stretch"><button id="heat"></button><button id="tint"></button><button id="line"></button><button id="marks"></button><button id="reset"></button></div>
+</div>
+<section class="images">
+<figure><div class="head"><span id="left"></span><span id="nL" class="old figN"></span></div><div class="plot"><canvas id="a"></canvas></div><figcaption><span id="footL"></span><span id="ncoarse"></span></figcaption></figure>
+<figure><div class="head"><span id="right"></span><span id="nR" class="green figN"></span></div><div class="plot"><canvas id="b"></canvas></div><figcaption><span id="footR"></span><span id="nfine"></span></figcaption></figure>
+<figure><div class="head"><span id="xy"></span><span id="zplane" class="figN"></span></div><div class="plot"><canvas id="c"></canvas></div><figcaption><span id="sL" class="gold"></span><span id="sR" class="green"></span></figcaption></figure>
+</section>
+<div class="rail">
+ <div class="tabs"><span id="depthLabel"></span><span class="tabs" id="depth"></span></div>
+ <div id="ramp"><span>0</span><span id="bar"></span><span id="unit"></span></div>
+ <label for="slider" id="select"></label><button id="prev" aria-label="Previous XY">−</button>
+ <input id="slider" type="range" min="0" step="1" value="0" aria-label="Z">
+ <button id="next" aria-label="Next XY">+</button><output id="current" for="slider"></output>
+</div>
+<section class="read"><div class="row"><div id="probe" role="status"></div><p id="marker" style="color:#ff91a5"></p></div><p id="hint"></p></section>
+<section class="inspect">
+<div class="item"><span id="c0"></span><strong id="v0"></strong><div class="meter"><div class="score" id="b0"></div></div><span id="t0"></span></div>
+<div class="item"><span id="c1"></span><strong id="v1"></strong><div class="meter"><div class="score" id="b1"></div></div><span id="t1"></span></div>
+<div class="item"><span id="c2"></span><strong id="v2"></strong><div class="meter"><div class="score" id="b2"></div></div><span id="t2"></span></div>
+<div class="item"><span id="c3"></span><strong id="v3"></strong><div class="meter"><div class="score" id="b3"></div></div><span id="t3"></span></div>
+</section>
+<section class="note"><div><h2 id="what"></h2><p id="explain"></p></div><div><h2 id="limit"></h2><p id="caveat"></p></div></section>
+<footer><span id="position"></span><span id="private"></span></footer>
+</main>
+<script id="dataset" type="application/json">__DATA__</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id),put=(id,v)=>$(id).textContent=v;
+const d=JSON.parse($("dataset").textContent), z0=d.sections.findIndex(x=>x.z===d.center), D=d.extent;
+let zh=location.hash==="#zh" || (location.hash!=="#en"&&navigator.language.startsWith("zh"));
+const t=(a,b)=>zh?b:a;
+let mode=0,z=z0,offset=2,heat=false,paint=true,lines=true,marks=true,hold=false,pos=null;
+const max=d.errors.map(r=>Math.max(...r.flat())/1e6), priorCol="#ffd58a", addedCol="#62ffca";
+const canvases=[$('a'),$('b'),$('c')], hidden=canvases.map((x,i)=>{const q=document.createElement("canvas");x.width=x.height=q.width=q.height=i===2?d.size:D;return q});
+const picture=src=>{const im=new Image();im.src=src;return im};
+const shots=d.layers.map(layer=>layer.map(picture)), frames=d.sections.map(s=>picture(s.view));
+const leftMode=()=>mode===2?1:0, typ=i=>i===0?leftMode():2;
+const pressed=(id,x)=>$(id).setAttribute("aria-pressed",String(x));
+function labels(){
+ document.documentElement.lang=zh?"zh":"en";
+ put("where",d.name+"  /  "+d.stamp+"  /  "+t("CT  ·  SAME FOOTPRINT","CT  ·  同一局部窗口"));
+ put("title",t("Sample the paper between the old grid points","沿原曲面补齐网格间的细节"));
+ put("subtitle",t("All 100 positions in the complete coarse window stay fixed. Added points come from the input triangles.","完整粗网格的 100 个点保持原坐标，细分时沿输入三角面重新取样。"));
+ put("n",d.kept+" → 81");put("ni",t("Coarse cells available","可用粗网格数"));
+ put("m",d.factor+"×");put("mi",t("Sampling per axis","每轴采样密度"));
+ put("f",max[2].toFixed(6));put("fi",t("Error bound · voxels","偏差上界 · 原体素"));
+ put("lang",t("中文","English"));
+ put("mode",t("Compare A","左图对照"));
+ put("a0",t("Before","补边前"));put("a1",t("Coarse","粗网格补边"));put("a2",t("Linear","线性细分"));
+ put("heat",t("Error map","偏差分布"));put("tint",t("Show margin","补边位置"));put("line",t("Section lines","交线"));put("marks",t("Ink marks","墨迹点"));put("reset",t("Reset","重置"));
+ $("marks").hidden=d.marks.length===0;
+ for(let i=0;i<3;i++)pressed("a"+i,mode===i);
+ for(const [v,key]of [[heat,"heat"],[paint,"tint"],[lines,"line"],[marks,"marks"]])pressed(key,v);
+ put("left","A   "+$(["a0","a1","a2"][mode]).textContent);
+ put("right","B   "+t(d.adjusted?"Adjusted on source":"Refined on source",d.adjusted?"曲面内微调":"沿曲面细分"));
+ put("xy",t("C   Registered XY slice","C   同位置 XY 切片"));
+ put("nL",mode===0?d.kept+" / 81":t("Max ","最大 ")+max[leftMode()].toFixed(3));
+ put("nR",t("Max ","最大 ")+max[2].toFixed(3));
+ put("footL",mode===0?t((81-d.kept)+" cells missing","缺 "+(81-d.kept)+" 格"):mode===1?t("Full proposal","完整粗网格"):t("Subdivide existing triangles","沿已有三角面插值"));
+ put("footR",t("Local checks passed","局部复检通过"));put("sL",t("A section","A 的交线"));put("sR",t("B section","B 的交线"));
+ const shape=i=>{const n=d.errors[i].length;return n+" × "+n+t(" cells"," 格")};
+ put("ncoarse",shape(leftMode()));put("nfine",shape(2));
+ put("depthLabel",heat?t("Source error","原曲面偏差"):t("Texture offset · voxels","纹理偏移 · 体素"));put("unit",t("2+ native voxels","2+ 原体素"));put("select",t("Slice","切片"));
+ $("ramp").hidden=!heat;
+ $("depth").hidden=heat;
+ put("marker",d.marks.length?t(d.marks.length+" existing ink samples in this comparison","本次对照涉及 "+d.marks.length+" 个已有墨迹采样点"):"");
+ put("hint",t("Hover the surfaces to compare the same location. Click to pin. Select Error map, then compare with Linear at equal resolution. Use ← and → to change Z.","移动指针对比两侧相同位置，点击固定。打开偏差分布，再切到线性细分，查看相同分辨率下的差异。左右键切换 Z 层。"));
+ ["a","b","c"].forEach((id,i)=>$(id).setAttribute("aria-label",$(["left","right","xy"][i]).textContent));
+ const heading=zh?["完整粗网格","同密度线性细分","沿原曲面取样","最差局部尺度比"]:["Full coarse window","Linear subdivision","On-source refinement","Worst local scale ratio"];
+ const span=Math.max(1.5,...max)*1.05;
+ for(let i=0;i<4;i++){
+    const hi=i===3?1.25:1,b=i===3?1.5:span,v=i===3?d.max_stretch:max[i];
+    put("c"+i,heading[i]);put("v"+i,v.toFixed(i===3?4:6));
+    const bar=$("b"+i);
+    bar.style.width=(100*v/b)+"%";
+    bar.style.background=v>hi?"#ff927d":"#61e6bd";
+    bar.parentElement.style.setProperty("--line",(100*hi/b)+"%");
+    put("t"+i,i===3?t("Limit 1.25 on both splits","两种剖分均要求 ≤ 1.25"):t("Voxels · limit 1","原体素 · 上限 1"));
+ }
+ put("what",t("What the map measures","偏差是怎样计算的"));
+ put("explain",t("For each cell, compare both flat triangulations to the input surface at corresponding addresses. The maximum includes edge crossings and interior vertices. White ticks denote thresholds. Errors use "+d.source_pitch+" µm source voxels. The CT texture uses "+d.pitch+" µm voxels.","逐格检查两种对角线剖分，比较其与输入曲面对应位置的距离。最大值覆盖格子内部和边缘。白色刻度表示门槛。偏差单位是原网格的 "+d.source_pitch+" μm 体素，显示的 CT 纹理间距为 "+d.pitch+" μm。"));
+ put("limit",t("What to verify in CT","仍需检查层位"));
+ put("caveat",t("This is a separate patch. The input chart may follow a wrong layer. Passing the geometric checks cannot show new text. Marks indicate existing labeled locations. The same material may appear in other charts.","这里只导出独立局部网格。输入曲面本身仍可能跟错层。已有墨迹标记只用于核查邻域，其他图也可能覆盖这些位置。通过几何检查不能证明发现了新文字。"));
+ put("position",t("Center row / column ","中心行 / 列 ")+d.row+" / "+d.col+"   ·   "+d.chunks+t(" CT tiles"," 个 CT 块")+"   ·   "+t(d.adjusted?"Adjusted new interior samples":"Fixed address subdivision",d.adjusted?"已微调新增内点":"固定地址细分"));
+ put("private",t("Local research only · keep CT and annotations private","本地研究视图 · 请勿公开 CT 或标注"));
+}
+const available=(i,u,v)=>i!==0||mode!==0||!!d.old[Math.floor(v*9)]?.[Math.floor(u*9)];
+function color(x){
+ const swatches=[[21,77,73],[71,205,171],[240,211,122],[255,153,115],[239,85,116]];
+ let h=Math.min(3.9999,Math.max(x/500000,0)),a=Math.floor(h);
+ return "rgb("+swatches[a].map((v,i)=>Math.round(v+(swatches[a+1][i]-v)*(h-a))).join(",")+")";
+}
+function plot(){
+ const scene=d.sections[z];
+ put("zplane","Z = "+scene.z);put("current","Z "+scene.z);
+ $("slider").value=z;$("prev").disabled=!z;$("next").disabled=z===frames.length-1;
+ document.querySelectorAll("#depth button").forEach((v,i)=>{pressed(v.id,i===offset);v.disabled=heat});
+ hidden.forEach((el,i)=>{
+ const ctx=el.getContext("2d"), m=typ(i);
+ ctx.clearRect(0,0,el.width,el.height);
+ if(i!==2){
+     if(!heat)ctx.drawImage(shots[m][offset],0,0);
+     else {
+        const arr=d.errors[m],k=D/arr.length;
+        arr.forEach((r,y)=>r.forEach((val,x)=>{
+          ctx.fillStyle=color(val);ctx.fillRect(x*k,y*k,k,k);
+          ctx.strokeStyle="#00121733";ctx.lineWidth=1;ctx.strokeRect(x*k,y*k,k,k);
+        }));
+     }
+     const c=D/9;
+     d.old.forEach((r,y)=>r.forEach((v,x)=>{
+       if(v)return;
+       if(!i&&!mode){ctx.clearRect(x*c,y*c,c,c);return}
+       if(paint){
+          if(!heat){ctx.fillStyle="rgba(32,255,188,.25)";ctx.fillRect(x*c,y*c,c,c)}
+          ctx.strokeStyle="#b2ffed";ctx.lineWidth=2.2;ctx.strokeRect(x*c+1,y*c+1,c-2,c-2)
+       }
+     }));
+ }else{
+     ctx.drawImage(frames[z],0,0);
+     const length=d.pitch<5?250:500, size=length/d.pitch;
+     ctx.fillStyle="#061319bb";ctx.fillRect(8,d.size-42,size+26,35);
+     ctx.fillStyle="#fff";ctx.fillRect(20,d.size-16,size,2);ctx.font="14px system-ui";ctx.fillText(length+" µm",20,d.size-23);
+ }
+ if(lines){
+    for(const side of i===2?[0,1]:[i]){
+       const path=new Path2D(),j=i===2?1:5;
+       for(const p of scene.lines[typ(side)]){
+          if(!available(side,(p[5]+p[7])/(2*D),(p[6]+p[8])/(2*D)))continue;
+          path.moveTo(p[j],p[j+1]);path.lineTo(p[j+2],p[j+3])
+       }
+       ctx.lineCap="round";ctx.lineWidth=side===0?3.6:2.2;
+       ctx.strokeStyle=side===0?priorCol:addedCol;
+       if(i===2&&side===1)ctx.setLineDash([6,5]);
+       ctx.stroke(path);ctx.setLineDash([]);
+    }
+ }
+ if(marks&&i>0){
+   for(const state of [0,1])for(const [c,r,x,y,h,,is]of d.marks){
+     if(state!==is||(i===2&&Math.abs(h-scene.z)>.5))continue;
+     const a=i===2?x-d.origin[0]+.5:c*D/9,b=i===2?y-d.origin[1]+.5:r*D/9;
+     if(is){
+       ctx.beginPath();ctx.arc(a,b,i===2?8:14,0,Math.PI*2);
+       ctx.strokeStyle="#06161b";ctx.lineWidth=i===2?5:8;ctx.stroke();
+       ctx.strokeStyle="white";ctx.lineWidth=i===2?2:4;ctx.stroke();
+     }
+     ctx.beginPath();ctx.arc(a,b,i===2?2.5:4,0,Math.PI*2);ctx.lineWidth=1.5;ctx.strokeStyle="#6b0f30";ctx.fillStyle="#ff6c8c";ctx.stroke();ctx.fill()
+   }
+ }
+ });
+ draw();
+}
+function show(i){
+ const ar=d.errors[typ(i)],n=ar.length;
+ const u=Math.floor(pos.u*n),v=Math.floor(pos.v*n);
+ return available(i,pos.u,pos.v)&&(ar[v]?.[u]!=null)?(ar[v][u]/1e6).toFixed(6):"—";
+}
+function draw(){
+ canvases.forEach((el,i)=>{
+    const ctx=el.getContext("2d");ctx.clearRect(0,0,el.width,el.height);ctx.drawImage(hidden[i],0,0);
+    if(!pos||!available(i,pos.u,pos.v))return;
+    const a=i===2?pos.x:pos.u*D,b=i===2?pos.y:pos.v*D;
+    if(!Number.isFinite(a)||!Number.isFinite(b))return;
+    ctx.strokeStyle="#001014";ctx.lineWidth=6;ctx.beginPath();ctx.arc(a,b,i===2?10:15,0,2*Math.PI);ctx.stroke();
+    ctx.strokeStyle=hold?"#ff7999":"#fff";ctx.lineWidth=2.5;ctx.stroke();
+    ctx.fillStyle="#fff";ctx.fillRect(a-2,b-2,4,4);
+ });
+ put("probe",pos?(t("Local cell bounds","所在格的偏差上界")+"   A "+show(0)+"   B "+show(1)+"   ·   "+t("row","行")+" "+(d.row-4+9*pos.v).toFixed(1)+" / "+t("column","列")+" "+(d.col-4+9*pos.u).toFixed(1)):t("Move to compare local bounds","移动指针，查看所在网格的偏差上界"));
+}
+function locate(event,i){
+ const el=canvases[i],box=el.getBoundingClientRect();
+ const x=(event.clientX-box.left)*el.width/box.width,y=(event.clientY-box.top)*el.height/box.height;
+ let diff=((i===2?18:12)*el.width/box.width)**2;
+ const j=i===2?1:5;
+ pos=i===2?null:{u:Math.max(0,Math.min(.999999,x/D)),v:Math.max(0,Math.min(.999999,y/D))};
+ for(const v of d.sections[z].lines[typ(i)]){
+   const dx=v[j+2]-v[j],dy=v[j+3]-v[j+1];
+   const r=Math.max(0,Math.min(1,((x-v[j])*dx+(y-v[j+1])*dy)/(dx*dx+dy*dy+1e-15)));
+   const fit=h=>v[h]+r*(v[h+2]-v[h]);
+   const q=(x-fit(j))**2+(y-fit(j+1))**2;
+   if(q<diff){
+      diff=q;pos={u:Math.min(.999999,fit(5)/D),v:Math.min(.999999,fit(6)/D),x:fit(1),y:fit(2)};
+   }
+ }
+ draw();
+}
+canvases.forEach((v,i)=>{
+ v.onpointermove=e=>{if(!hold)locate(e,i)};
+ v.onpointerleave=()=>{if(!hold){pos=null;draw()}};
+ v.onclick=e=>{if(hold){hold=false;pos=null}else{locate(e,i);hold=!!pos}draw()};
+});
+const redraw=()=>{hold=false;pos=null;labels();plot()};
+const step=k=>{z=Math.min(d.sections.length-1,Math.max(k,0));redraw()};
+$("slider").max=d.sections.length-1;$("slider").oninput=e=>step(Number(e.target.value));
+$("prev").onclick=()=>step(z-1);$("next").onclick=()=>step(z+1);
+$("lang").onclick=()=>{zh=!zh;labels();draw()};
+$("line").onclick=()=>{lines=!lines;redraw()};
+$("marks").onclick=()=>{marks=!marks;redraw()};
+$("heat").onclick=()=>{heat=!heat;redraw()};
+$("tint").onclick=()=>{paint=!paint;redraw()};
+$("reset").onclick=()=>{mode=0;offset=2;z=z0;heat=false;paint=true;lines=true;marks=true;redraw()};
+for(let j=0;j<3;j++)$("a"+j).onclick=()=>{mode=j;redraw()};
+document.addEventListener("keydown",e=>{
+ if(e.key==="Escape"){hold=false;pos=null;draw()}
+ if(e.target===$("slider")||e.ctrlKey||e.altKey)return;
+ if(e.key==="ArrowRight")step(z+1);
+ if(e.key==="ArrowLeft")step(z-1);
+});
+d.depth.forEach((v,i)=>{
+ const b=document.createElement('button');b.id="layer"+i;b.textContent=(v>0?"+":"")+v;
+ b.onclick=()=>{offset=i;redraw()};$("depth").append(b);
+});
+labels();
+Promise.all([...shots.flat(),...frames].map(a=>a.decode())).then(plot).catch(()=>put("probe",t("Failed to decode image","图像读取失败")));
+</script></body></html>

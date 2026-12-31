@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; script-src 'unsafe-inline'; connect-src 'none'">
+<title>Ink marks · CT coverage</title>
+<style>
+:root{color-scheme:dark;--bg:#0a151b;--card:#11242c;--edge:#304750;--light:#eaf2ee;--soft:#acc3c8;--new:#64f5c4;--old:#ffd58a;--mark:#ff826a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--light);font:15px/1.55 system-ui,"Microsoft Yahei",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1620px,95%);margin:0 auto;padding:22px 0}
+header,.bar,.row,.meta,.tabs,.head,.rail{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+header,.bar,.head,.row,.rail{justify-content:space-between}
+header{padding:0 0 18px}
+.eyebrow,.code,.tag{font:600 12px/1.6 ui-monospace,Consolas,monospace;letter-spacing:.09em;text-transform:uppercase;color:var(--new)}
+h1{font-size:clamp(23px,2.35vw,37px);font-weight:620;letter-spacing:-.03em;margin:6px 0;line-height:1.18}
+p{margin:0;color:var(--soft)}
+button,.digit{font:inherit;font-size:14px;color:var(--light);border:1px solid var(--edge);background:#152831;border-radius:7px;padding:7px 12px;cursor:pointer;line-height:1.32;touch-action:manipulation}
+button:hover{filter:brightness(1.3)}
+button:focus-visible,input:focus-visible{outline:2px solid var(--old);outline-offset:4px}
+button[aria-pressed=true]{background:#184435;color:#a2ffdd;border-color:#38866c}
+button:disabled{opacity:.45;cursor:default}
+#lang{background:transparent}
+.meta{gap:clamp(10px,2vw,32px)}
+.meta span,.mini{font-size:12px;color:var(--soft)}
+.meta strong{display:block;font-size:21px;color:var(--light);line-height:1.25}
+.meta strong.add,.green{color:var(--new)}
+.bar{padding:12px 0;border-top:1px solid var(--edge)}
+.tabs{gap:6px}
+.tabs label,.tabs>span{margin-right:3px;color:var(--soft);font-size:13px}
+.images{display:grid;grid-template-columns:1fr 1fr .76fr;gap:12px;align-items:start}
+figure{margin:0;border:1px solid var(--edge);background:var(--card);border-radius:10px;overflow:hidden;min-width:0}
+.head{padding:10px 12px;font-weight:610;flex-wrap:nowrap}
+.head span{font-size:14px}
+.tag{letter-spacing:.035em}
+.gold,.old{color:var(--old)}
+.plot{position:relative;background-color:#040c0f;background-image:radial-gradient(#36444a .67px,transparent .9px);background-size:8px 8px}
+canvas{display:block;width:100%;height:auto;cursor:crosshair;touch-action:pan-y}
+figcaption{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px;padding:8px 12px;min-height:35px;font-size:12px;color:var(--soft)}
+.figN{font-size:12px!important;font-weight:500;white-space:nowrap;line-height:20px}
+.rail{padding:12px 0;gap:14px}
+.rail label{font-size:14px;font-weight:600}
+input{accent-color:var(--new);flex:1;min-width:110px;cursor:pointer}
+#current{font:600 14px ui-monospace,Consolas,monospace;min-width:80px}
+.legend{display:flex;gap:15px;align-items:center;flex-wrap:wrap}
+.legend span:before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;background:currentColor;margin-right:7px}
+#probe{font:14px/1.6 ui-monospace,Consolas,monospace;color:var(--light)}
+.read{padding:16px 0;border-top:1px solid var(--edge)}
+.note{display:grid;grid-template-columns:1fr 1fr;gap:28px;border-top:1px solid var(--edge);padding-top:14px}
+.note h2{font-size:15px;line-height:1.45;font-weight:600;margin:0 0 6px}
+.note p,.read p{font-size:13px}
+footer{display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap;color:var(--soft);font-size:12px;padding:15px 0}
+footer span:last-child{color:var(--old)}
+body.zoom .images{grid-template-columns:1fr 1fr}
+body.zoom figure:nth-child(3){grid-column:1/-1;width:min(640px,100%);justify-self:center}
+@media(max-width:1030px){.images{grid-template-columns:1fr 1fr}.images figure:nth-child(3){grid-column:1/-1;width:min(520px,100%);justify-self:center}main{width:94%}.rail{background:var(--bg)}.meta{gap:25px}.head{padding:8px}.head span{font-size:13px}}
+@media(max-width:660px){main{padding:14px 0}.images,body.zoom .images,.note{grid-template-columns:1fr}.meta strong{font-size:18px}.meta{gap:14px}.tabs{gap:5px}.tabs label{width:100%}button{padding:8px 10px;font-size:13px}#zoom{display:none}.rail{gap:7px}.rail label{display:none}.rail input{min-width:60px;width:54%}.rail button{padding:9px 14px}#current{min-width:65px}.note{gap:8px}#probe{font-size:12px}.head{padding:10px 12px}.note p,.read p{font-size:13px}}
+</style>
+</head>
+<body><main>
+<header>
+<div><div class="eyebrow" id="where"></div><h1 id="title"></h1><p id="subtitle"></p></div>
+<div class="meta"><span><strong id="prior"></strong><span id="field0"></span></span>
+<span><strong class="add" id="delta"></strong><span id="field1"></span></span>
+<span><strong id="scale"></strong><span id="field2"></span></span>
+<button id="lang">中文</button></div>
+</header>
+<nav class="bar">
+<div class="tabs"><span id="depthLabel"></span><span class="tabs" id="depth"></span></div>
+<div class="tabs"><button id="marks" aria-pressed="true"></button><button id="tint" aria-pressed="true"></button><button id="line" aria-pressed="true"></button><button id="zoom" aria-pressed="false"></button><button id="reset"></button></div>
+</nav>
+<section class="images">
+<figure><div class="head"><span id="left"></span><span id="nL" class="old figN"></span></div><div class="plot"><canvas id="a"></canvas></div><figcaption><span id="areaL"></span><span id="grid"></span></figcaption></figure>
+<figure><div class="head"><span id="right"></span><span id="nR" class="green figN"></span></div><div class="plot"><canvas id="b"></canvas></div><figcaption><span id="areaR"></span><span id="addhere"></span></figcaption></figure>
+<figure><div class="head"><span id="xy"></span><span id="zplane" class="figN"></span></div><div class="plot"><canvas id="c"></canvas></div><figcaption><span id="dim"></span><span id="mm"></span></figcaption></figure>
+</section>
+<div class="rail"><label for="slider" id="select"></label>
+<button id="prev" aria-label="Previous XY">−</button>
+<input id="slider" type="range" min="0" step="1" value="0" aria-label="Z">
+<button id="next" aria-label="Next XY">+</button>
+<output id="current" for="slider"></output></div>
+<section class="read"><div class="row"><span class="legend"><span id="gold" class="gold"></span><span id="mint" class="green"></span><span id="coral" style="color:#ff718c"></span><span id="chosen"></span></span><span id="probe" role="status"></span></div><p id="hint"></p></section>
+<section class="note"><div><h2 id="what"></h2><p id="explain"></p></div><div><h2 id="limit"></h2><p id="caveat"></p></div></section>
+<footer><span id="position"></span><span id="private"></span></footer>
+</main>
+<script id="dataset" type="application/json">__DATA__</script>
+<script>
+"use strict";
+const dat=JSON.parse(document.getElementById("dataset").textContent), s=dat.stats;
+const $=id=>document.getElementById(id), put=(key,value)=>$(key).textContent=value;
+const number=n=>n.toLocaleString("en-US"), orig=dat.frames.findIndex(f=>f.z===dat.center);
+let zh=(location.hash==="#zh"||(location.hash!=="#en"&&navigator.language.startsWith("zh"))), marks=true,stack=2,k=orig,lines=true,tint=true,focus=false,hold=false,pointer=null;
+const csv=(a,b)=>zh?b:a;
+const size=dat.size, W=dat.n*dat.step, H=dat.n*dat.step;
+const minted="#65ffcf",gold="#ffd58a";
+const visible=["a","b","c"].map(key=>$(key));
+const fresh=()=>document.createElement("canvas");
+const backing=visible.map((el,i)=>{const q=fresh();el.width=q.width=i===2?size:W;el.height=q.height=i===2?size:H;return q;});
+const pic=src=>{const im=new Image;im.src=src;return im;};
+const layers=dat.views.map(v=>pic(v.view)), xy=dat.frames.map(f=>pic(f.view));
+function controls(){
+ document.documentElement.lang=zh?"zh":"en";
+ put("where","PHerc1667   /   "+dat.stamp+"   /   "+csv("MANUAL INK MARKS · CT","墨迹标记与 CT 复核"));
+ put("title",csv("A complete 9 × 9 window around an ink mark","一处已有墨迹标记，补全了 9 × 9 邻域"));
+ put("subtitle",csv("The outlines mark the same 81 cells. Both panels use the same surface frame and contrast.","虚框对应同样的 81 格。两幅展开图使用相同的平面坐标与灰度范围。"));
+ put("prior",number(s.original)+" → "+number(s.after));put("delta","+"+number(s.gained)+" / −"+number(s.lost));
+ put("field0",csv("Covered ink samples on one chart","整张图覆盖的墨迹采样点"));put("field1",csv("Gained / lost","新增 / 丢失"));put("field2",csv("Distance · two splits","两种剖分下的距离"));
+ put("scale",s.site_distances.map(v=>v.toFixed(1)).join(" / ")+" µm");put("lang",csv("中文","English"));
+ put("depthLabel",csv("Normal offset · voxels","沿法线偏移 · 体素"));
+ put("marks",csv("Ink marks","墨迹标记"));
+ put("tint",csv("Highlight additions","高亮补边"));put("line",csv("Section lines","切面交线"));put("zoom",csv("Larger view","放大查看"));put("reset",csv("Reset","重置"));
+ put("left",csv("A   Checked raster","A   复检后的展开图"));put("right",csv("B   With the margin","B   补边后"));put("xy",csv("C   Native XY section","C   原始 XY 切片"));
+ const win=dat.flags.slice(s.target[1]-4,s.target[1]+5).flatMap(row=>row.slice(s.target[0]-4,s.target[0]+5));
+ const keep=win.filter(x=>x===1).length,extra=win.filter(x=>x===2).length;
+ put("nL",keep+" / 81");put("nR",(keep+extra)+" / 81");
+ put("areaL",csv("Missing in outline ","框内缺失 ")+(81-keep)+csv(" cells"," 格"));put("areaR",csv("Added in outline ","框内补回 ")+extra+csv(" cells"," 格"));
+ put("grid",dat.n+" × "+dat.n+csv(" field"," 视野"));
+ put("addhere",csv("Total in field +","视野内共新增 ")+s.new_here+csv(" cells"," 格"));
+ put("dim",size+" × "+size+" · "+dat.pitch+" µm");put("mm",(size*dat.pitch/1000).toFixed(2)+" mm");
+ put("select",csv("XY slice","XY 层面"));put("gold",csv("Original surface","原有网格"));put("mint",csv("New surface","补边网格"));
+ put("coral",csv("Gained ink samples in B","B 中新增覆盖的墨迹采样点"));put("chosen",csv("Selected sample","选中采样点"));
+ put("hint",csv("Hover a section line to link the panels. Click to pin the cursor. The arrow keys step through Z. The surface offset changes texture only.","将指针移到交线附近联动查看，点击即可固定。用左右方向键切换 Z。法线偏移只改变采样纹理。"));
+ put("what",csv("What changed around this mark","标记附近发生了什么"));
+ const first=s.original_center_supported?csv("The center was already close to the checked surface. ","此处原本已靠近复检后的表面，缺的是周围网格。"):csv("The center was beyond the original distance limit. ","此处原本超出了距离门槛。");
+ put("explain",first+csv("B preserves every previous XYZ. The displayed window is centered on one projection. Both triangulations must be within 40 µm of the mark and both assigned neighborhoods must be complete. In C a mark appears only within half a voxel of the slice.","B 保留所有原有 XYZ。虚框只画第一种剖分投影的邻域。计分要求两种剖分距离都不超过 40 μm，且各自的邻域完整。C 只显示与切面相距半个体素以内的标记。"));
+ put("limit",csv("Read this as a coverage check","如何理解结果"));
+ put("caveat",csv("This view was chosen for the largest cluster of gains. The "+s.shown+" displayed points belong to sampled strokes. They are correlated. The counts above use "+number(s.count)+" positions on this one chart. A nearby sheet may still be wrong. There is no test of ink visibility or text decipherment here.","这里优先展示新增覆盖最密集处。B 中的 "+s.shown+" 个采样点沿标注笔画分布，彼此相关。顶部计数以这一张图上的 "+number(s.count)+" 个墨迹点为范围。邻层仍可能误配，实验没有验证墨迹可见性或文字辨认。"));
+ put("position",csv("Selected cell (row, col) ","中心格（行，列） ")+(s.v+s.target[1])+" / "+(s.u+s.target[0])+"  ·  "+csv("Signed offset ","有符号法向距离 ")+s.signed_depth.toFixed(2)+csv(" voxels"," 体素")+"  ·  "+dat.chunks+csv(" local CT tiles"," 个本地 CT 块"));
+ put("private",csv("Local research view · keep CT and labels private","本地研究视图 · 请勿公开 CT 或标注"));
+ ["tint","line","zoom","marks"].forEach((el,i)=>$(el).setAttribute("aria-pressed",String([tint,lines,focus,marks][i])));
+ visible.forEach((e,i)=>e.setAttribute("aria-label",$(["left","right","xy"][i]).textContent));
+}
+function overlay(ctx,i){
+ if(!marks)return;
+ ctx.save();
+ const d=dat.step;
+ if(i!==2){
+    const [x,y]=s.target;
+    ctx.lineWidth=5;ctx.strokeStyle="#09242bc0";ctx.strokeRect((x-4)*d,(y-4)*d,d*9,d*9);
+    ctx.setLineDash([16,9]);ctx.strokeStyle="#f8fdff";ctx.lineWidth=3;ctx.strokeRect((x-4)*d,(y-4)*d,d*9,d*9);ctx.setLineDash([]);
+ }
+ if(i>0){
+   for(const chosen of [0,1])for(const [u,v,x,y,z,,p]of s.positions){
+     if(chosen!==p || (i===2&&Math.abs(z-dat.frames[k].z)>.5))continue;
+     const a=i===2?x-dat.origin[0]+.5:u*d,b=i===2?y-dat.origin[1]+.5:v*d;
+     if(p){
+       ctx.beginPath();ctx.arc(a,b,i===2?9:17,0,Math.PI*2);
+       ctx.strokeStyle="#10191f";ctx.lineWidth=i===2?5:8;ctx.stroke();
+       ctx.strokeStyle="white";ctx.lineWidth=i===2?2:4;ctx.stroke();
+     }
+     ctx.beginPath();ctx.arc(a,b,i===2?2.6:5,0,Math.PI*2);
+     ctx.strokeStyle="#4d1428";ctx.lineWidth=i===2?1:2;ctx.stroke();
+     ctx.fillStyle="#ff718c";ctx.fill();
+   }
+ }
+ ctx.restore();
+}
+function plot(){
+ put("zplane","Z = "+dat.frames[k].z);
+ put("current","Z "+dat.frames[k].z);
+ $("slider").value=k;
+ $("prev").disabled=k===0;$("next").disabled=k===dat.frames.length-1;
+ document.querySelectorAll("#depth button").forEach((button,i)=>button.setAttribute("aria-pressed",String(i===stack)));
+ visible.forEach((el,i)=>{
+  const ctx=backing[i].getContext("2d"),c=dat.step;
+  ctx.clearRect(0,0,el.width,el.height);
+  ctx.drawImage(i===2?xy[k]:layers[stack],0,0);
+  if(i<2){
+    dat.flags.forEach((row,y)=>row.forEach((v,x)=>{
+      if(v===2){
+        if(i===0) ctx.clearRect(x*c,y*c,c,c);
+        if(i===1 && tint){ctx.fillStyle="rgba(25,248,180,.28)";ctx.fillRect(x*c,y*c,c,c);}
+      }
+    }));
+  }
+  ctx.lineCap="round";
+  if(lines){
+    for(const m of [1,2]){
+      if(i===0 && m===2)continue;
+      const path=new Path2D();
+      const j=(i===2)?1:5;
+      for(const v of dat.frames[k].lines)if(v[0]===m){
+       path.moveTo(v[j],v[j+1]);path.lineTo(v[j+2],v[j+3]);
+      }
+      ctx.strokeStyle=m===1?"#ffd58ad9":minted;
+      ctx.lineWidth=i===2?1.5:2.2;
+      ctx.stroke(path);
+    }
+  }
+  overlay(ctx,i);
+  if(i===2){
+    const len=250/dat.pitch;
+    ctx.font="14px system-ui";ctx.fillStyle="#061319bb";ctx.fillRect(9,size-41,len+25,35);
+    ctx.fillStyle="white";ctx.fillText("250 µm",19,size-23);
+    ctx.fillRect(19,size-16,len,2.5);
+  }
+ });
+ draw();
+}
+function draw(){
+  visible.forEach((el,i)=>{
+    const ctx=el.getContext("2d");
+    ctx.clearRect(0,0,el.width,el.height);ctx.drawImage(backing[i],0,0);
+    if(!pointer)return;
+    const j=i===2?0:2;
+    const radius=i===2?8:15, u=pointer[j],v=pointer[j+1];
+    if(i===0&&dat.flags[Math.floor(v/dat.step)]?.[Math.floor(u/dat.step)]!==1)return;
+    if(u<0||v<0||u>el.width||v>el.height)return;
+    ctx.beginPath();ctx.arc(u,v,radius,0,Math.PI*2);ctx.lineWidth=5;ctx.strokeStyle="#091214";ctx.stroke();
+    ctx.lineWidth=2;ctx.strokeStyle=hold?"#ff8a73":"white";ctx.stroke();
+    ctx.fillStyle="#fff";ctx.fillRect(u-1.5,v-1.5,3,3);
+  });
+  if(pointer)put("probe",(hold?csv("Pinned","已固定"):csv("Cursor","指针"))+"   XY ("+(pointer[0]+dat.origin[0]-.5).toFixed(1)+", "+(pointer[1]+dat.origin[1]-.5).toFixed(1)+")   UV ("+(s.u+pointer[2]/dat.step).toFixed(1)+", "+(s.v+pointer[3]/dat.step).toFixed(1)+")");
+  else put("probe",csv("Hover a section line","指向切面交线"));
+}
+function locate(event,index){
+ const el=visible[index],rect=el.getBoundingClientRect();
+ const x=(event.clientX-rect.left)*el.width/rect.width, y=(event.clientY-rect.top)*el.height/rect.height;
+ let best=(22*el.width/rect.width)**2;
+ const j=index===2?1:5;
+ const lerp=(v,i,t)=>v[i]+t*(v[i+2]-v[i]);
+ pointer=null;
+ for(const v of dat.frames[k].lines){
+  if(index===0&&v[0]===2)continue;
+  const dx=v[j+2]-v[j],dy=v[j+3]-v[j+1];
+  const a=Math.min(Math.max(((x-v[j])*dx+(y-v[j+1])*dy)/(dx*dx+dy*dy+1e-12),0),1);
+  const d=(x-lerp(v,j,a))**2+(y-lerp(v,j+1,a))**2;
+  if(d<best){best=d;pointer=[1,2,5,6].map(m=>lerp(v,m,a));}
+ }
+ draw();
+}
+visible.forEach((el,i)=>{
+ el.addEventListener("pointermove",event=>{if(!hold)locate(event,i)});
+ el.addEventListener("pointerleave",()=>{if(!hold){pointer=null;draw()}});
+ el.addEventListener("click",event=>{if(hold){hold=false;pointer=null}else{locate(event,i);hold=!!pointer}draw()});
+});
+function section(q){k=Math.min(dat.frames.length-1,Math.max(0,Number(q)));hold=false;pointer=null;plot()}
+$("slider").max=dat.frames.length-1;
+$("slider").addEventListener("input",event=>section(event.target.value));
+$("prev").onclick=()=>section(k-1);$("next").onclick=()=>section(k+1);
+$("lang").onclick=()=>{zh=!zh;controls();draw()};
+$("zoom").onclick=()=>{focus=!focus;document.body.classList.toggle("zoom",focus);controls()};
+$("tint").onclick=()=>{tint=!tint;controls();plot()};
+$("line").onclick=()=>{lines=!lines;controls();plot()};
+$("marks").onclick=()=>{marks=!marks;controls();plot()};
+$("reset").onclick=()=>{stack=2;marks=true;lines=true;tint=true;focus=false;document.body.classList.remove("zoom");controls();section(orig)};
+document.addEventListener("keydown",e=>{
+ if(e.key==="Escape"){hold=false;pointer=null;draw()}
+ if(e.target===$("slider")||e.ctrlKey||e.altKey)return;
+ if(e.key==="ArrowLeft")section(k-1);
+ if(e.key==="ArrowRight")section(k+1);
+});
+dat.views.forEach((v,i)=>{
+ const button=document.createElement("button");
+ button.textContent=(v.offset>0?"+":"")+v.offset;
+ button.onclick=()=>{stack=i;plot()};
+ $("depth").append(button);
+});
+controls();
+Promise.all(layers.concat(xy).map(a=>a.decode())).then(plot).catch(()=>put("probe",csv("Missing image. Generate the page again.","图像丢失，请重新生成网页。")));
+</script></body></html>

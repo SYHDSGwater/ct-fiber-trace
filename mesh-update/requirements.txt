@@ -1,0 +1,3 @@
+# Python 3.11 or newer. The real-data projection also requires the Oxford stack.
+-r ../reconnect/requirements.txt
+numba>=0.60

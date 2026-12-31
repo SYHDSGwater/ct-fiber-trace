@@ -1,0 +1,426 @@
+{
+  "bench": {
+    "all": {
+      "added_sites": 48895,
+      "area_fraction_delta": 0.0005014880486179377,
+      "base": 96553906,
+      "cases": 183,
+      "changed_old_sites": 0,
+      "coplanar": 0,
+      "eligible_105": 29486,
+      "eligible_110": 41140,
+      "extra_coplanar_charts": 0,
+      "extra_grazing_charts": 0,
+      "fraction_delta": 0.0005021340099902328,
+      "grazing": 0,
+      "gross": 19480230.644784927,
+      "improved": 163,
+      "initial_core_failures": 4,
+      "max_quads": 12203,
+      "max_scale": 1.2496312051417149,
+      "median_quads": 39,
+      "new": 48483,
+      "reread": 167,
+      "spatial": {
+        "beyond_cm2": [
+          11.08694508247217,
+          10.34254920375847,
+          8.930004648708048,
+          6.30944731164242
+        ],
+        "bounded_quads": 46979,
+        "integration_draws_per_triangle": 64,
+        "measured_gains": 153,
+        "no_scan_quads": 1504,
+        "outside_scan_quads": 0,
+        "sum_individual_error_limits_cm2": 0.08401046870160207,
+        "thresholds_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "total_cm2": 11.857279268351224,
+        "unlocated_gains": 10
+      },
+      "start_area": 38844855223.311775,
+      "tests": {
+        "bent": 0,
+        "invalid": 0,
+        "local_scale_or_normal": 0,
+        "new_complete": 48483,
+        "nonlocal_close_vertices": 0,
+        "offered": 48895,
+        "too_long": 0,
+        "topology_pruned": 0,
+        "trial_pairs": 0
+      },
+      "unchanged": 20,
+      "union_pairs": 0
+    },
+    "continuous_test": {
+      "0.25": {
+        "after_withdrawal": 5468,
+        "improved": 105,
+        "max_millionths": 249923,
+        "within": 13011
+      },
+      "0.5": {
+        "after_withdrawal": 22419,
+        "improved": 150,
+        "max_millionths": 499943,
+        "within": 35445
+      },
+      "1.0": {
+        "after_withdrawal": 48483,
+        "improved": 163,
+        "max_millionths": 999992,
+        "within": 59771
+      },
+      "2.0": {
+        "after_withdrawal": 67806,
+        "improved": 167,
+        "max_millionths": 1999682,
+        "within": 73150
+      },
+      "continuous": 77703,
+      "matched_vertices": 169637,
+      "offered_cells": 78077,
+      "refusals": {
+        "extent": 3,
+        "orientation": 0,
+        "unmatched": 4,
+        "unsupported": 367
+      },
+      "vertices": 169642
+    },
+    "direct": {
+      "added_sites": 22684,
+      "area_fraction_delta": 0.00028006394014956073,
+      "base": 81602832,
+      "cases": 149,
+      "changed_old_sites": 0,
+      "coplanar": 0,
+      "eligible_105": 14971,
+      "eligible_110": 20045,
+      "extra_coplanar_charts": 0,
+      "extra_grazing_charts": 0,
+      "fraction_delta": 0.0002803579169899398,
+      "grazing": 0,
+      "gross": 9198877.956177229,
+      "improved": 132,
+      "initial_core_failures": 0,
+      "max_quads": 4725,
+      "max_scale": 1.2490359113750589,
+      "median_quads": 38,
+      "new": 22878,
+      "reread": 135,
+      "spatial": {
+        "beyond_cm2": [
+          5.369661301857498,
+          4.985416867077301,
+          4.255134714546924,
+          2.8874626522845914
+        ],
+        "bounded_quads": 22647,
+        "integration_draws_per_triangle": 64,
+        "measured_gains": 128,
+        "no_scan_quads": 231,
+        "outside_scan_quads": 0,
+        "sum_individual_error_limits_cm2": 0.061611454059909705,
+        "thresholds_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "total_cm2": 5.768995384703509,
+        "unlocated_gains": 4
+      },
+      "start_area": 32845635004.86643,
+      "tests": {
+        "bent": 0,
+        "invalid": 0,
+        "local_scale_or_normal": 0,
+        "new_complete": 22878,
+        "nonlocal_close_vertices": 0,
+        "offered": 22684,
+        "too_long": 0,
+        "topology_pruned": 0,
+        "trial_pairs": 0
+      },
+      "unchanged": 17,
+      "union_pairs": 0
+    },
+    "retry": {
+      "added_sites": 26211,
+      "area_fraction_delta": 0.0017137815106364007,
+      "base": 14951074,
+      "cases": 34,
+      "changed_old_sites": 0,
+      "coplanar": 0,
+      "eligible_105": 14515,
+      "eligible_110": 21095,
+      "extra_coplanar_charts": 0,
+      "extra_grazing_charts": 0,
+      "fraction_delta": 0.0017125859988386118,
+      "grazing": 0,
+      "gross": 10281352.688607698,
+      "improved": 31,
+      "initial_core_failures": 4,
+      "max_quads": 12203,
+      "max_scale": 1.2496312051417149,
+      "median_quads": 44.0,
+      "new": 25605,
+      "reread": 32,
+      "spatial": {
+        "beyond_cm2": [
+          5.7172837806146735,
+          5.357132336681168,
+          4.67486993416113,
+          3.4219846593578263
+        ],
+        "bounded_quads": 24332,
+        "integration_draws_per_triangle": 64,
+        "measured_gains": 25,
+        "no_scan_quads": 1273,
+        "outside_scan_quads": 0,
+        "sum_individual_error_limits_cm2": 0.02239901464169236,
+        "thresholds_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "total_cm2": 6.088283883647715,
+        "unlocated_gains": 6
+      },
+      "start_area": 5999220218.445343,
+      "tests": {
+        "bent": 0,
+        "invalid": 0,
+        "local_scale_or_normal": 0,
+        "new_complete": 25605,
+        "nonlocal_close_vertices": 0,
+        "offered": 26211,
+        "too_long": 0,
+        "topology_pruned": 0,
+        "trial_pairs": 0
+      },
+      "unchanged": 3,
+      "union_pairs": 0
+    }
+  },
+  "extra": {
+    "all": {
+      "added_sites": 7298,
+      "area_fraction_delta": 0.0001202038136321842,
+      "base": 34443667,
+      "cases": 32,
+      "changed_old_sites": 0,
+      "coplanar": 0,
+      "eligible_105": 4259,
+      "eligible_110": 6080,
+      "extra_coplanar_charts": 0,
+      "extra_grazing_charts": 0,
+      "fraction_delta": 0.00020360782143202116,
+      "grazing": 0,
+      "gross": 2177713.286541926,
+      "improved": 32,
+      "initial_core_failures": 3,
+      "max_quads": 3478,
+      "max_scale": 1.249263641380615,
+      "median_quads": 76.0,
+      "new": 7013,
+      "reread": 32,
+      "spatial": {
+        "beyond_cm2": [
+          1.271615965536697,
+          1.1700985219426154,
+          0.9770555522268147,
+          0.657467535000897
+        ],
+        "bounded_quads": 7013,
+        "integration_draws_per_triangle": 64,
+        "measured_gains": 32,
+        "no_scan_quads": 0,
+        "outside_scan_quads": 0,
+        "sum_individual_error_limits_cm2": 0.021324073087674537,
+        "thresholds_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "total_cm2": 1.3748413659142493,
+        "unlocated_gains": 0
+      },
+      "start_area": 18116840229.425552,
+      "tests": {
+        "bent": 0,
+        "invalid": 0,
+        "local_scale_or_normal": 0,
+        "new_complete": 7013,
+        "nonlocal_close_vertices": 0,
+        "offered": 7298,
+        "too_long": 0,
+        "topology_pruned": 0,
+        "trial_pairs": 0
+      },
+      "unchanged": 0,
+      "union_pairs": 0
+    },
+    "continuous_test": {
+      "0.25": {
+        "after_withdrawal": 3266,
+        "improved": 22,
+        "max_millionths": 248216,
+        "within": 3957
+      },
+      "0.5": {
+        "after_withdrawal": 4395,
+        "improved": 31,
+        "max_millionths": 499964,
+        "within": 5915
+      },
+      "1.0": {
+        "after_withdrawal": 7013,
+        "improved": 32,
+        "max_millionths": 999482,
+        "within": 9872
+      },
+      "2.0": {
+        "after_withdrawal": 11847,
+        "improved": 32,
+        "max_millionths": 1999995,
+        "within": 14325
+      },
+      "continuous": 17973,
+      "matched_vertices": 41958,
+      "offered_cells": 18064,
+      "refusals": {
+        "extent": 0,
+        "orientation": 0,
+        "unmatched": 6,
+        "unsupported": 85
+      },
+      "vertices": 41967
+    },
+    "direct": {
+      "added_sites": 1674,
+      "area_fraction_delta": 6.923576168091955e-05,
+      "base": 23985039,
+      "cases": 23,
+      "changed_old_sites": 0,
+      "coplanar": 0,
+      "eligible_105": 822,
+      "eligible_110": 1354,
+      "extra_coplanar_charts": 0,
+      "extra_grazing_charts": 0,
+      "fraction_delta": 6.962673690044865e-05,
+      "grazing": 0,
+      "gross": 984686.6047934591,
+      "improved": 23,
+      "initial_core_failures": 0,
+      "max_quads": 201,
+      "max_scale": 1.249263641380615,
+      "median_quads": 59,
+      "new": 1670,
+      "reread": 23,
+      "spatial": {
+        "beyond_cm2": [
+          0.573687209335821,
+          0.5279141056060686,
+          0.4426738679627786,
+          0.2901160100404973
+        ],
+        "bounded_quads": 1670,
+        "integration_draws_per_triangle": 64,
+        "measured_gains": 23,
+        "no_scan_quads": 0,
+        "outside_scan_quads": 0,
+        "sum_individual_error_limits_cm2": 0.013355835834534126,
+        "thresholds_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "total_cm2": 0.6201371448036704,
+        "unlocated_gains": 0
+      },
+      "start_area": 14222225348.389944,
+      "tests": {
+        "bent": 0,
+        "invalid": 0,
+        "local_scale_or_normal": 0,
+        "new_complete": 1670,
+        "nonlocal_close_vertices": 0,
+        "offered": 1674,
+        "too_long": 0,
+        "topology_pruned": 0,
+        "trial_pairs": 0
+      },
+      "unchanged": 0,
+      "union_pairs": 0
+    },
+    "retry": {
+      "added_sites": 5624,
+      "area_fraction_delta": 0.0003063272539623305,
+      "base": 10458628,
+      "cases": 9,
+      "changed_old_sites": 0,
+      "coplanar": 0,
+      "eligible_105": 3437,
+      "eligible_110": 4726,
+      "extra_coplanar_charts": 0,
+      "extra_grazing_charts": 0,
+      "fraction_delta": 0.0005108700682345715,
+      "grazing": 0,
+      "gross": 1193026.681748467,
+      "improved": 9,
+      "initial_core_failures": 3,
+      "max_quads": 3478,
+      "max_scale": 1.2487408700825604,
+      "median_quads": 145,
+      "new": 5343,
+      "reread": 9,
+      "spatial": {
+        "beyond_cm2": [
+          0.6979287562008761,
+          0.6421844163365467,
+          0.5343816842640362,
+          0.36735152496039974
+        ],
+        "bounded_quads": 5343,
+        "integration_draws_per_triangle": 64,
+        "measured_gains": 9,
+        "no_scan_quads": 0,
+        "outside_scan_quads": 0,
+        "sum_individual_error_limits_cm2": 0.007968237253140411,
+        "thresholds_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "total_cm2": 0.7547042211105788,
+        "unlocated_gains": 0
+      },
+      "start_area": 3894614881.0356107,
+      "tests": {
+        "bent": 0,
+        "invalid": 0,
+        "local_scale_or_normal": 0,
+        "new_complete": 5343,
+        "nonlocal_close_vertices": 0,
+        "offered": 5624,
+        "too_long": 0,
+        "topology_pruned": 0,
+        "trial_pairs": 0
+      },
+      "unchanged": 0,
+      "union_pairs": 0
+    }
+  }
+}

@@ -1,0 +1,7 @@
+# Rechecking the final raster under both predicates
+
+Dec 29 UTC. The first downstream experiment found renewed transverse contacts on 82 and 78 benchmark grids and on 28 and 27 additional grids before postprocessing. Its final mask removed all of those contacts. We have already examined historical core failures and some extended contact lists on that failing subset. We have not run either arm through an extended postprocessing pass over all exports.
+
+Keep the actual 183 and 32 pairs from [the flattening test](FLATTENING.md), including every recorded identical-input reuse. Count extra positive-depth pairs on the raw output and on the historically checked output. On the original resampled XYZ, solve the union of the two contact sets using the same sparse selection as the original pass. On any core failure of that new mask, attempt a local [component retry](../tools/component_retry.py) using eight-neighbor components calculated on the resampled input, including the usual component fallback and area limit. Keep numerical grazes and coplanar events separate.
+
+Verify unchanged surviving coordinates, full coverage of the conflict graph, and the two contact counts on the saved surface. Use the local scale and area tests again. Measure how many historical choices would require a different mask or an additional omission. Attribute this to the new coordinates in the delivered surface. Do not claim that the grid prior to flattening would have the same defects. These results supplement the original comparison.

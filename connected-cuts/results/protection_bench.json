@@ -1,0 +1,1010 @@
+{
+  "eligible_steps": 2999506,
+  "explicit_frame": 99,
+  "n": 31,
+  "operations": {
+    "all_early": {
+      "added": 516,
+      "after_pp": {
+        "best": 0.0012790560979469845,
+        "weighted": -0.0008978005898385742,
+        "worst": -0.006640026759441309
+      },
+      "changed": 175,
+      "coverage_pp": {
+        "best": 5.899174937429308e-06,
+        "weighted": -0.00010997936479228404,
+        "worst": -0.000600021442331844
+      },
+      "forced": 1333,
+      "largest_pp": {
+        "best": 2.4796431508100625e-05,
+        "weighted": -0.00013565747058260003,
+        "worst": -0.0015648196537099146
+      },
+      "n": 1775322,
+      "prior": 1773540,
+      "scored": 31,
+      "status": {
+        "added": 17,
+        "no changed positions": 9,
+        "nothing missing": 4,
+        "would sacrifice an existing request": 1
+      }
+    },
+    "all_late": {
+      "added": 115,
+      "after_pp": {
+        "best": 0.0,
+        "weighted": -7.193595890354779e-05,
+        "worst": -0.0006687312890774066
+      },
+      "changed": 70,
+      "coverage_pp": {
+        "best": 0.0,
+        "weighted": -7.193595890276026e-05,
+        "worst": -0.0006687312890663044
+      },
+      "forced": 46,
+      "largest_pp": {
+        "best": 0.0002426619063244928,
+        "weighted": -6.37573621457891e-05,
+        "worst": -0.0006687312890552022
+      },
+      "n": 1775322,
+      "prior": 1775106,
+      "scored": 31,
+      "status": {
+        "added": 12,
+        "no changed positions": 10,
+        "nothing missing": 9
+      }
+    },
+    "partial_early": {
+      "added": 410,
+      "after_pp": {
+        "best": 0.0012790560979469845,
+        "weighted": -0.0007109600340308386,
+        "worst": -0.007275768644077196
+      },
+      "changed": 147,
+      "coverage_pp": {
+        "best": 5.899174937429308e-06,
+        "weighted": -0.00011220211624504132,
+        "worst": -0.000600021442331844
+      },
+      "forced": 1158,
+      "largest_pp": {
+        "best": 5.899174937429308e-06,
+        "weighted": -0.0001452851400560965,
+        "worst": -0.0015648196537099146
+      },
+      "n": 1171070,
+      "prior": 1169561,
+      "scored": 31,
+      "status": {
+        "added": 16,
+        "no changed positions": 10,
+        "nothing missing": 4,
+        "would sacrifice an existing request": 1
+      }
+    },
+    "partial_late": {
+      "added": 102,
+      "after_pp": {
+        "best": 0.0,
+        "weighted": -5.294527536686165e-05,
+        "worst": -0.0006687312890774066
+      },
+      "changed": 57,
+      "coverage_pp": {
+        "best": 0.0,
+        "weighted": -5.294527536900319e-05,
+        "worst": -0.0006687312890663044
+      },
+      "forced": 43,
+      "largest_pp": {
+        "best": 0.0002426619063244928,
+        "weighted": -4.3297283738388906e-05,
+        "worst": -0.0006687312890552022
+      },
+      "n": 1171070,
+      "prior": 1170880,
+      "scored": 31,
+      "status": {
+        "added": 9,
+        "no changed positions": 10,
+        "nothing missing": 12
+      }
+    }
+  },
+  "provided_curves": 430,
+  "radius_um": {
+    "20": {
+      "changes": {
+        "all_early_vs_prior_early": {
+          "explicit_net_mm": 0.2494281744999844,
+          "exports": [
+            15,
+            16,
+            0
+          ],
+          "fibers": [
+            25,
+            620,
+            0
+          ],
+          "gained_mm": 3.6078518285017416,
+          "gained_steps": 189,
+          "longest_run_per_fiber": [
+            0,
+            645,
+            0
+          ],
+          "lost_mm": 0.0,
+          "lost_steps": 0,
+          "max_added_mm_per_fiber": 0.5945962493238767,
+          "max_lost_mm_per_fiber": 0.0,
+          "net_longest_mm": 0.0,
+          "net_mm": 3.6078518285017416,
+          "other_net_mm": 0.4030046810250624,
+          "shape_tag_net_mm": 2.955418972976691
+        },
+        "all_late_vs_prior_late": {
+          "explicit_net_mm": 0.0,
+          "exports": [
+            10,
+            21,
+            0
+          ],
+          "fibers": [
+            9,
+            636,
+            0
+          ],
+          "gained_mm": 0.4605531478550399,
+          "gained_steps": 24,
+          "longest_run_per_fiber": [
+            0,
+            645,
+            0
+          ],
+          "lost_mm": 0.0,
+          "lost_steps": 0,
+          "max_added_mm_per_fiber": 0.09587166188844276,
+          "max_lost_mm_per_fiber": 0.0,
+          "net_longest_mm": 0.0,
+          "net_mm": 0.4605531478550399,
+          "other_net_mm": 0.23028258815768277,
+          "shape_tag_net_mm": 0.2302705596973865
+        },
+        "held_early_vs_hidden_early": {
+          "explicit_net_mm": 0.0,
+          "exports": [
+            0,
+            29,
+            2
+          ],
+          "fibers": [
+            1,
+            642,
+            2
+          ],
+          "gained_mm": 0.03840049376873642,
+          "gained_steps": 2,
+          "longest_run_per_fiber": [
+            0,
+            645,
+            0
+          ],
+          "lost_mm": 0.11519945299171276,
+          "lost_steps": 6,
+          "max_added_mm_per_fiber": 0.019199811140795647,
+          "max_lost_mm_per_fiber": 0.05759696223983883,
+          "net_longest_mm": 0.0,
+          "net_mm": -0.07679895922297633,
+          "other_net_mm": 0.0,
+          "shape_tag_net_mm": -0.07679895922297691
+        },
+        "held_late_vs_hidden_late": {
+          "explicit_net_mm": 0.0,
+          "exports": [
+            0,
+            31,
+            0
+          ],
+          "fibers": [
+            0,
+            645,
+            0
+          ],
+          "gained_mm": 0.0,
+          "gained_steps": 0,
+          "longest_run_per_fiber": [
+            0,
+            645,
+            0
+          ],
+          "lost_mm": 0.0,
+          "lost_steps": 0,
+          "max_added_mm_per_fiber": 0.0,
+          "max_lost_mm_per_fiber": 0.0,
+          "net_longest_mm": 0.0,
+          "net_mm": 0.0,
+          "other_net_mm": 0.0,
+          "shape_tag_net_mm": 0.0
+        },
+        "partial_early_vs_given_early": {
+          "explicit_net_mm": 0.03839798674518533,
+          "exports": [
+            15,
+            16,
+            0
+          ],
+          "fibers": [
+            18,
+            627,
+            0
+          ],
+          "gained_mm": 2.4182100591972544,
+          "gained_steps": 126,
+          "longest_run_per_fiber": [
+            0,
+            645,
+            0
+          ],
+          "lost_mm": 0.0,
+          "lost_steps": 0,
+          "max_added_mm_per_fiber": 0.5945962493238767,
+          "max_lost_mm_per_fiber": 0.0,
+          "net_longest_mm": 0.0,
+          "net_mm": 2.4182100591972544,
+          "other_net_mm": 0.2879231849010812,
+          "shape_tag_net_mm": 2.091888887550951
+        },
+        "partial_late_vs_given_late": {
+          "explicit_net_mm": 0.0,
+          "exports": [
+            8,
+            23,
+            0
+          ],
+          "fibers": [
+            7,
+            638,
+            0
+          ],
+          "gained_mm": 0.38375640569248276,
+          "gained_steps": 20,
+          "longest_run_per_fiber": [
+            0,
+            645,
+            0
+          ],
+          "lost_mm": 0.0,
+          "lost_steps": 0,
+          "max_added_mm_per_fiber": 0.09587166188844276,
+          "max_lost_mm_per_fiber": 0.0,
+          "net_longest_mm": 0.0,
+          "net_mm": 0.38375640569248276,
+          "other_net_mm": 0.23028258815768277,
+          "shape_tag_net_mm": 0.15347381753482842
+        }
+      },
+      "totals": {
+        "all_early": {
+          "at_least_one_mm": 336,
+          "explicit_mm": 1408.6574520383322,
+          "exports": 29,
+          "fibers": 644,
+          "length_mm": 16610.208723748477,
+          "longest_sum_mm": 709.6429778771112,
+          "steps": 868948,
+          "sum_with_repeats_mm": 16931.161174957968
+        },
+        "all_late": {
+          "at_least_one_mm": 336,
+          "explicit_mm": 1408.7342503244859,
+          "exports": 29,
+          "fibers": 644,
+          "length_mm": 16621.196451781536,
+          "longest_sum_mm": 709.8428415741539,
+          "steps": 869522,
+          "sum_with_repeats_mm": 16943.531296733177
+        },
+        "given_early": {
+          "at_least_one_mm": 218,
+          "explicit_mm": 950.318306442157,
+          "exports": 29,
+          "fibers": 429,
+          "length_mm": 10970.481162391938,
+          "longest_sum_mm": 467.55882579880546,
+          "steps": 573916,
+          "sum_with_repeats_mm": 11160.513231983754
+        },
+        "given_late": {
+          "at_least_one_mm": 218,
+          "explicit_mm": 950.4335027150561,
+          "exports": 29,
+          "fibers": 429,
+          "length_mm": 10981.910228618708,
+          "longest_sum_mm": 467.75868949584816,
+          "steps": 574513,
+          "sum_with_repeats_mm": 11173.74708273571
+        },
+        "held_early": {
+          "at_least_one_mm": 118,
+          "explicit_mm": 458.08971742167535,
+          "exports": 27,
+          "fibers": 215,
+          "length_mm": 5636.042910568816,
+          "longest_sum_mm": 242.08415207830575,
+          "steps": 294839,
+          "sum_with_repeats_mm": 5766.1185005087955
+        },
+        "held_late": {
+          "at_least_one_mm": 118,
+          "explicit_mm": 458.3007476094301,
+          "exports": 27,
+          "fibers": 215,
+          "length_mm": 5638.8256700149705,
+          "longest_sum_mm": 242.08415207830575,
+          "steps": 294985,
+          "sum_with_repeats_mm": 5769.016462343925
+        },
+        "hidden_early": {
+          "at_least_one_mm": 118,
+          "explicit_mm": 458.08971742167535,
+          "exports": 27,
+          "fibers": 215,
+          "length_mm": 5636.1197095280395,
+          "longest_sum_mm": 242.08415207830575,
+          "steps": 294843,
+          "sum_with_repeats_mm": 5766.195299468018
+        },
+        "hidden_late": {
+          "at_least_one_mm": 118,
+          "explicit_mm": 458.3007476094301,
+          "exports": 27,
+          "fibers": 215,
+          "length_mm": 5638.8256700149705,
+          "longest_sum_mm": 242.08415207830575,
+          "steps": 294985,
+          "sum_with_repeats_mm": 5769.016462343925
+        },
+        "partial_early": {
+          "at_least_one_mm": 218,
+          "explicit_mm": 950.3567044289023,
+          "exports": 29,
+          "fibers": 429,
+          "length_mm": 10972.899372451137,
+          "longest_sum_mm": 467.55882579880546,
+          "steps": 574042,
+          "sum_with_repeats_mm": 11163.680233036768
+        },
+        "partial_late": {
+          "at_least_one_mm": 218,
+          "explicit_mm": 950.4335027150561,
+          "exports": 29,
+          "fibers": 429,
+          "length_mm": 10982.2939850244,
+          "longest_sum_mm": 467.75868949584816,
+          "steps": 574533,
+          "sum_with_repeats_mm": 11174.438037647094
+        },
+        "prior_early": {
+          "at_least_one_mm": 336,
+          "explicit_mm": 1408.408023863832,
+          "exports": 29,
+          "fibers": 644,
+          "length_mm": 16606.600871919978,
+          "longest_sum_mm": 709.6429778771112,
+          "steps": 868759,
+          "sum_with_repeats_mm": 16926.70853145177
+        },
+        "prior_late": {
+          "at_least_one_mm": 336,
+          "explicit_mm": 1408.7342503244859,
+          "exports": 29,
+          "fibers": 644,
+          "length_mm": 16620.735898633677,
+          "longest_sum_mm": 709.8428415741539,
+          "steps": 869498,
+          "sum_with_repeats_mm": 16942.76354507963
+        }
+      }
+    },
+    "40": {
+      "changes": {
+        "all_early_vs_prior_early": {
+          "explicit_net_mm": 0.2877910038823793,
+          "exports": [
+            17,
+            14,
+            0
+          ],
+          "fibers": [
+            27,
+            618,
+            0
+          ],
+          "gained_mm": 6.203430986236157,
+          "gained_steps": 325,
+          "longest_run_per_fiber": [
+            0,
+            645,
+            0
+          ],
+          "lost_mm": 0.0,
+          "lost_steps": 0,
+          "max_added_mm_per_fiber": 0.7672610262418893,
+          "max_lost_mm_per_fiber": 0.0,
+          "net_longest_mm": 0.0,
+          "net_mm": 6.203430986236157,
+          "other_net_mm": 1.6119888762869705,
+          "shape_tag_net_mm": 4.3036511060668525
+        },
+        "all_late_vs_prior_late": {
+          "explicit_net_mm": 0.0,
+          "exports": [
+            12,
+            19,
+            0
+          ],
+          "fibers": [
+            12,
+            633,
+            0
+          ],
+          "gained_mm": 0.9787014388897005,
+          "gained_steps": 51,
+          "longest_run_per_fiber": [
+            0,
+            645,
+            0
+          ],
+          "lost_mm": 0.0,
+          "lost_steps": 0,
+          "max_added_mm_per_fiber": 0.19180703125250875,
+          "max_lost_mm_per_fiber": 0.0,
+          "net_longest_mm": 0.0,
+          "net_mm": 0.9787014388897005,
+          "other_net_mm": 0.4605120370733675,
+          "shape_tag_net_mm": 0.5181894018162966
+        },
+        "held_early_vs_hidden_early": {
+          "explicit_net_mm": 0.0,
+          "exports": [
+            2,
+            28,
+            1
+          ],
+          "fibers": [
+            1,
+            642,
+            2
+          ],
+          "gained_mm": 0.07680032344956197,
+          "gained_steps": 4,
+          "longest_run_per_fiber": [
+            0,
+            645,
+            0
+          ],
+          "lost_mm": 0.0959985489297454,
+          "lost_steps": 5,
+          "max_added_mm_per_fiber": 0.05759964082161605,
+          "max_lost_mm_per_fiber": 0.05759696223983338,
+          "net_longest_mm": 0.0,
+          "net_mm": -0.01919822548018342,
+          "other_net_mm": 0.0,
+          "shape_tag_net_mm": -0.01919822548019147
+        },
+        "held_late_vs_hidden_late": {
+          "explicit_net_mm": 0.0,
+          "exports": [
+            0,
+            31,
+            0
+          ],
+          "fibers": [
+            0,
+            645,
+            0
+          ],
+          "gained_mm": 0.0,
+          "gained_steps": 0,
+          "longest_run_per_fiber": [
+            0,
+            645,
+            0
+          ],
+          "lost_mm": 0.0,
+          "lost_steps": 0,
+          "max_added_mm_per_fiber": 0.0,
+          "max_lost_mm_per_fiber": 0.0,
+          "net_longest_mm": 0.0,
+          "net_mm": 0.0,
+          "other_net_mm": 0.0,
+          "shape_tag_net_mm": 0.0
+        },
+        "partial_early_vs_given_early": {
+          "explicit_net_mm": 0.03839798674519261,
+          "exports": [
+            16,
+            15,
+            0
+          ],
+          "fibers": [
+            21,
+            624,
+            0
+          ],
+          "gained_mm": 4.58680546722323,
+          "gained_steps": 239,
+          "longest_run_per_fiber": [
+            0,
+            645,
+            0
+          ],
+          "lost_mm": 0.0,
+          "lost_steps": 0,
+          "max_added_mm_per_fiber": 0.7672610262418893,
+          "max_lost_mm_per_fiber": 0.0,
+          "net_longest_mm": 0.0,
+          "net_mm": 4.58680546722323,
+          "other_net_mm": 1.2283078729675798,
+          "shape_tag_net_mm": 3.320099607510543
+        },
+        "partial_late_vs_given_late": {
+          "explicit_net_mm": 0.0,
+          "exports": [
+            9,
+            22,
+            0
+          ],
+          "fibers": [
+            8,
+            637,
+            0
+          ],
+          "gained_mm": 0.7483063445402313,
+          "gained_steps": 39,
+          "longest_run_per_fiber": [
+            0,
+            645,
+            0
+          ],
+          "lost_mm": 0.0,
+          "lost_steps": 0,
+          "max_added_mm_per_fiber": 0.19180703125250875,
+          "max_lost_mm_per_fiber": 0.0,
+          "net_longest_mm": 0.0,
+          "net_mm": 0.7483063445402313,
+          "other_net_mm": 0.4605120370733675,
+          "shape_tag_net_mm": 0.28779430746682194
+        }
+      },
+      "totals": {
+        "all_early": {
+          "at_least_one_mm": 640,
+          "explicit_mm": 2716.00933084129,
+          "exports": 29,
+          "fibers": 644,
+          "length_mm": 32951.76373257508,
+          "longest_sum_mm": 1877.9963397804524,
+          "steps": 1723369,
+          "sum_with_repeats_mm": 33920.592532191484
+        },
+        "all_late": {
+          "at_least_one_mm": 641,
+          "explicit_mm": 2716.124533365208,
+          "exports": 29,
+          "fibers": 644,
+          "length_mm": 32970.05215723413,
+          "longest_sum_mm": 1878.501928869869,
+          "steps": 1724324,
+          "sum_with_repeats_mm": 33942.912427752904
+        },
+        "given_early": {
+          "at_least_one_mm": 427,
+          "explicit_mm": 1822.8478946043792,
+          "exports": 29,
+          "fibers": 429,
+          "length_mm": 21775.763124667,
+          "longest_sum_mm": 1244.8273588644104,
+          "steps": 1138863,
+          "sum_with_repeats_mm": 22362.684192259618
+        },
+        "given_late": {
+          "at_least_one_mm": 428,
+          "explicit_mm": 1823.0014951150429,
+          "exports": 29,
+          "fibers": 429,
+          "length_mm": 21795.149580069206,
+          "longest_sum_mm": 1245.3329479538268,
+          "steps": 1139875,
+          "sum_with_repeats_mm": 22387.96410609264
+        },
+        "held_early": {
+          "at_least_one_mm": 213,
+          "explicit_mm": 892.8736452330285,
+          "exports": 27,
+          "fibers": 215,
+          "length_mm": 11169.777978696358,
+          "longest_sum_mm": 633.1689809160423,
+          "steps": 584180,
+          "sum_with_repeats_mm": 11547.980542671952
+        },
+        "held_late": {
+          "at_least_one_mm": 213,
+          "explicit_mm": 893.1230382501657,
+          "exports": 27,
+          "fibers": 215,
+          "length_mm": 11173.92387572603,
+          "longest_sum_mm": 633.1689809160423,
+          "steps": 584398,
+          "sum_with_repeats_mm": 11552.740828022123
+        },
+        "hidden_early": {
+          "at_least_one_mm": 213,
+          "explicit_mm": 892.8736452330285,
+          "exports": 27,
+          "fibers": 215,
+          "length_mm": 11169.797176921837,
+          "longest_sum_mm": 633.1689809160423,
+          "steps": 584181,
+          "sum_with_repeats_mm": 11548.038142802261
+        },
+        "hidden_late": {
+          "at_least_one_mm": 213,
+          "explicit_mm": 893.1230382501657,
+          "exports": 27,
+          "fibers": 215,
+          "length_mm": 11173.92387572603,
+          "longest_sum_mm": 633.1689809160423,
+          "steps": 584398,
+          "sum_with_repeats_mm": 11552.740828022123
+        },
+        "partial_early": {
+          "at_least_one_mm": 427,
+          "explicit_mm": 1822.8862925911246,
+          "exports": 29,
+          "fibers": 429,
+          "length_mm": 21780.349930134224,
+          "longest_sum_mm": 1244.8273588644104,
+          "steps": 1139102,
+          "sum_with_repeats_mm": 22370.553786038035
+        },
+        "partial_late": {
+          "at_least_one_mm": 428,
+          "explicit_mm": 1823.0014951150429,
+          "exports": 29,
+          "fibers": 429,
+          "length_mm": 21795.897886413746,
+          "longest_sum_mm": 1245.3329479538268,
+          "steps": 1139914,
+          "sum_with_repeats_mm": 22389.922004797794
+        },
+        "prior_early": {
+          "at_least_one_mm": 640,
+          "explicit_mm": 2715.7215398374074,
+          "exports": 29,
+          "fibers": 644,
+          "length_mm": 32945.56030158884,
+          "longest_sum_mm": 1877.9963397804524,
+          "steps": 1723044,
+          "sum_with_repeats_mm": 33910.72233506188
+        },
+        "prior_late": {
+          "at_least_one_mm": 641,
+          "explicit_mm": 2716.124533365208,
+          "exports": 29,
+          "fibers": 644,
+          "length_mm": 32969.07345579524,
+          "longest_sum_mm": 1878.501928869869,
+          "steps": 1724273,
+          "sum_with_repeats_mm": 33940.704934114765
+        }
+      }
+    },
+    "80": {
+      "changes": {
+        "all_early_vs_prior_early": {
+          "explicit_net_mm": 0.0,
+          "exports": [
+            17,
+            14,
+            0
+          ],
+          "fibers": [
+            24,
+            621,
+            0
+          ],
+          "gained_mm": 6.18456416755708,
+          "gained_steps": 324,
+          "longest_run_per_fiber": [
+            2,
+            643,
+            0
+          ],
+          "lost_mm": 0.07677411357105879,
+          "lost_steps": 4,
+          "max_added_mm_per_fiber": 0.6719926920737053,
+          "max_lost_mm_per_fiber": 0.0,
+          "net_longest_mm": 1.7668423499875598,
+          "net_mm": 6.1077900539860215,
+          "other_net_mm": 1.9382723939436983,
+          "shape_tag_net_mm": 4.169517660042329
+        },
+        "all_late_vs_prior_late": {
+          "explicit_net_mm": 0.0,
+          "exports": [
+            11,
+            19,
+            1
+          ],
+          "fibers": [
+            10,
+            634,
+            1
+          ],
+          "gained_mm": 1.4010724037297624,
+          "gained_steps": 73,
+          "longest_run_per_fiber": [
+            0,
+            645,
+            0
+          ],
+          "lost_mm": 0.11519905683593122,
+          "lost_steps": 6,
+          "max_added_mm_per_fiber": 0.26879582985907474,
+          "max_lost_mm_per_fiber": 0.03840363425470423,
+          "net_longest_mm": 0.0,
+          "net_mm": 1.2858733468938313,
+          "other_net_mm": 0.6908871770549522,
+          "shape_tag_net_mm": 0.5949861698389068
+        },
+        "held_early_vs_hidden_early": {
+          "explicit_net_mm": 0.0,
+          "exports": [
+            2,
+            28,
+            1
+          ],
+          "fibers": [
+            2,
+            642,
+            1
+          ],
+          "gained_mm": 0.0960021801636803,
+          "gained_steps": 5,
+          "longest_run_per_fiber": [
+            0,
+            645,
+            0
+          ],
+          "lost_mm": 0.07679764486777803,
+          "lost_steps": 4,
+          "max_added_mm_per_fiber": 0.05759964082161605,
+          "max_lost_mm_per_fiber": 0.05759696223983701,
+          "net_longest_mm": 0.0,
+          "net_mm": 0.01920453529590227,
+          "other_net_mm": 0.0,
+          "shape_tag_net_mm": 0.019204535295899404
+        },
+        "held_late_vs_hidden_late": {
+          "explicit_net_mm": 0.0,
+          "exports": [
+            0,
+            31,
+            0
+          ],
+          "fibers": [
+            0,
+            645,
+            0
+          ],
+          "gained_mm": 0.0,
+          "gained_steps": 0,
+          "longest_run_per_fiber": [
+            0,
+            645,
+            0
+          ],
+          "lost_mm": 0.0,
+          "lost_steps": 0,
+          "max_added_mm_per_fiber": 0.0,
+          "max_lost_mm_per_fiber": 0.0,
+          "net_longest_mm": 0.0,
+          "net_mm": 0.0,
+          "other_net_mm": 0.0,
+          "shape_tag_net_mm": 0.0
+        },
+        "partial_early_vs_given_early": {
+          "explicit_net_mm": 0.0,
+          "exports": [
+            16,
+            15,
+            0
+          ],
+          "fibers": [
+            20,
+            625,
+            0
+          ],
+          "gained_mm": 4.817499648766648,
+          "gained_steps": 251,
+          "longest_run_per_fiber": [
+            2,
+            643,
+            0
+          ],
+          "lost_mm": 0.07677411357105879,
+          "lost_steps": 4,
+          "max_added_mm_per_fiber": 0.6719926920737053,
+          "max_lost_mm_per_fiber": 0.0,
+          "net_longest_mm": 1.7668423499875598,
+          "net_mm": 4.7407255351955895,
+          "other_net_mm": 1.554591390624315,
+          "shape_tag_net_mm": 3.1861341445712825
+        },
+        "partial_late_vs_given_late": {
+          "explicit_net_mm": 0.0,
+          "exports": [
+            9,
+            22,
+            0
+          ],
+          "fibers": [
+            7,
+            638,
+            0
+          ],
+          "gained_mm": 1.0746777629800113,
+          "gained_steps": 56,
+          "longest_run_per_fiber": [
+            0,
+            645,
+            0
+          ],
+          "lost_mm": 0.0,
+          "lost_steps": 0,
+          "max_added_mm_per_fiber": 0.26879582985907474,
+          "max_lost_mm_per_fiber": 0.0,
+          "net_longest_mm": 0.0,
+          "net_mm": 1.0746777629800113,
+          "other_net_mm": 0.6908871770549522,
+          "shape_tag_net_mm": 0.38379058592511867
+        }
+      },
+      "totals": {
+        "all_early": {
+          "at_least_one_mm": 644,
+          "explicit_mm": 3825.1670001915772,
+          "exports": 29,
+          "fibers": 644,
+          "length_mm": 49106.70963998157,
+          "longest_sum_mm": 4849.804742636174,
+          "steps": 2567777,
+          "sum_with_repeats_mm": 54389.841511622326
+        },
+        "all_late": {
+          "at_least_one_mm": 644,
+          "explicit_mm": 3825.358996961717,
+          "exports": 29,
+          "fibers": 644,
+          "length_mm": 49129.64229465342,
+          "longest_sum_mm": 4851.052079383581,
+          "steps": 2568977,
+          "sum_with_repeats_mm": 54425.25190395247
+        },
+        "given_early": {
+          "at_least_one_mm": 429,
+          "explicit_mm": 2587.125402126115,
+          "exports": 29,
+          "fibers": 429,
+          "length_mm": 32455.897682827443,
+          "longest_sum_mm": 3223.5935037334507,
+          "steps": 1697139,
+          "sum_with_repeats_mm": 35946.33859560101
+        },
+        "given_late": {
+          "at_least_one_mm": 429,
+          "explicit_mm": 2587.317398896254,
+          "exports": 29,
+          "fibers": 429,
+          "length_mm": 32479.210957228024,
+          "longest_sum_mm": 3226.607682830845,
+          "steps": 1698357,
+          "sum_with_repeats_mm": 35985.31289980488
+        },
+        "held_early": {
+          "at_least_one_mm": 215,
+          "explicit_mm": 1238.0415980654623,
+          "exports": 27,
+          "fibers": 215,
+          "length_mm": 16644.72337163544,
+          "longest_sum_mm": 1624.4443965527355,
+          "steps": 870319,
+          "sum_with_repeats_mm": 18429.078043255086
+        },
+        "held_late": {
+          "at_least_one_mm": 215,
+          "explicit_mm": 1238.0415980654623,
+          "exports": 27,
+          "fibers": 215,
+          "length_mm": 16649.145464078505,
+          "longest_sum_mm": 1624.4443965527355,
+          "steps": 870553,
+          "sum_with_repeats_mm": 18436.7907827752
+        },
+        "hidden_early": {
+          "at_least_one_mm": 215,
+          "explicit_mm": 1238.0415980654623,
+          "exports": 27,
+          "fibers": 215,
+          "length_mm": 16644.704167100143,
+          "longest_sum_mm": 1624.4443965527355,
+          "steps": 870318,
+          "sum_with_repeats_mm": 18429.21244769118
+        },
+        "hidden_late": {
+          "at_least_one_mm": 215,
+          "explicit_mm": 1238.0415980654623,
+          "exports": 27,
+          "fibers": 215,
+          "length_mm": 16649.145464078505,
+          "longest_sum_mm": 1624.4443965527355,
+          "steps": 870553,
+          "sum_with_repeats_mm": 18436.7907827752
+        },
+        "partial_early": {
+          "at_least_one_mm": 429,
+          "explicit_mm": 2587.125402126115,
+          "exports": 29,
+          "fibers": 429,
+          "length_mm": 32460.638408362644,
+          "longest_sum_mm": 3225.360346083438,
+          "steps": 1697386,
+          "sum_with_repeats_mm": 35957.861126308635
+        },
+        "partial_late": {
+          "at_least_one_mm": 429,
+          "explicit_mm": 2587.317398896254,
+          "exports": 29,
+          "fibers": 429,
+          "length_mm": 32480.285634991003,
+          "longest_sum_mm": 3226.607682830845,
+          "steps": 1698413,
+          "sum_with_repeats_mm": 35988.192325818796
+        },
+        "prior_early": {
+          "at_least_one_mm": 644,
+          "explicit_mm": 3825.1670001915772,
+          "exports": 29,
+          "fibers": 644,
+          "length_mm": 49100.60184992759,
+          "longest_sum_mm": 4848.0379002861855,
+          "steps": 2567457,
+          "sum_with_repeats_mm": 54375.551043292195
+        },
+        "prior_late": {
+          "at_least_one_mm": 644,
+          "explicit_mm": 3825.358996961717,
+          "exports": 29,
+          "fibers": 644,
+          "length_mm": 49128.356421306526,
+          "longest_sum_mm": 4851.052079383581,
+          "steps": 2568910,
+          "sum_with_repeats_mm": 54422.103682580084
+        }
+      }
+    }
+  },
+  "shape_tag": 387,
+  "total_length_mm": 57373.46788074728,
+  "traces": 645,
+  "withheld_curves": 215
+}

@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Surface review · CT Fiber Trace</title>
+<style>
+:root{--ink:#17363c;--soft:#486368;--rule:#d6ded9;--warm:#fbfaf6;--water:#06635c;--a:#ffce76;--b:#ff8581;--c:#53ecce;--night:#10252c}
+*{box-sizing:border-box}
+body{margin:0;background:#f2f3ee;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:14px;color:var(--ink);line-height:1.45}
+button,input,select{font:inherit;color:inherit}button,select{background:#fff;border:1px solid #bacbc7;border-radius:6px;padding:7px 12px;cursor:pointer;min-height:36px}button:disabled{opacity:.44;cursor:default}
+button:not(:disabled):hover,select:hover{border-color:var(--water);box-shadow:0 1px 4px #152b2a20}
+:focus-visible{outline:3px solid #1780da;outline-offset:3px}
+header{background:var(--night);color:white}
+.bar,main{max-width:1490px;margin:auto;padding:0 clamp(14px,3.8vw,62px)}
+.bar,.line,.tools,.brand,.dotline{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.bar{height:54px;justify-content:space-between}
+.brand{font-size:15px;font-weight:630;letter-spacing:.02em}
+.mark{color:#77d9c4}
+.badge{font-size:12px;color:#e2f0eb;letter-spacing:.03em;border:1px solid #446269;padding:4px 10px;border-radius:4px}
+.title{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;padding:22px 0 18px}
+h1,h2,p{margin:0}
+h1{font-size:clamp(24px,2.6vw,36px);font-family:Georgia,Cambria,serif;letter-spacing:-.026em;font-weight:500;line-height:1.16}
+h2{font-size:16px;font-weight:660;letter-spacing:-.015em}
+.muted,small{color:var(--soft);font-size:13px}
+.title p{margin-top:6px}
+.stats{display:flex;gap:22px;align-items:center;padding:6px 0;flex-wrap:wrap}
+.stats div{display:grid;gap:1px;padding-left:18px;border-left:1px solid #bfcfcb}
+.stats b{font-size:23px;line-height:1.13;font-weight:600;font-variant-numeric:tabular-nums}
+.stats small{font-size:12px}
+.split{display:grid;grid-template-columns:minmax(0,1.95fr) minmax(325px,1fr);gap:18px;align-items:start}
+.box{background:var(--warm);border:1px solid var(--rule);border-radius:10px;overflow:hidden;min-width:0}
+.pad{padding:16px 18px}
+.line{justify-content:space-between}
+.tag{font-weight:630;font-size:12px;letter-spacing:.025em;display:flex;align-items:center;gap:7px}
+.tag i,.dotline i{height:9px;width:9px;border-radius:3px;display:inline-block}
+.tools button{min-width:34px;padding:5px 9px}
+button.primary{background:var(--water);border-color:var(--water);color:#fff;font-weight:600}
+button[aria-pressed=true]{background:#dbf0e9;color:#0f5e52;border-color:#83b3a4}
+.stage{background:#0d2026;color:#fff;padding:12px 15px 11px;position:relative}
+.plane{display:grid;grid-template-columns:90px minmax(0,1fr);align-items:center;gap:10px;border-bottom:1px solid #30454b;padding:6px 0}
+.plane:last-child{border:none}.plane canvas{display:block;width:100%;height:clamp(88px,9.6vw,144px);background:#070e12;cursor:crosshair;touch-action:manipulation;border-radius:2px}
+.plane:last-child canvas{height:clamp(50px,5.3vw,80px)}
+#preview .plane:last-child canvas{image-rendering:pixelated}
+#legend{padding:8px 16px;background:var(--night);color:#ebf1ef;display:flex;flex-wrap:wrap;gap:6px 14px;border-top:1px solid #30454b;font-size:11px}
+.dotline{gap:5px}
+.hint{font-size:13px;color:var(--soft);margin:7px 0 9px}
+.locks{padding:15px 18px;border-top:1px solid var(--rule)}
+#selection{font-weight:600;font-size:13px}
+#brush{width:110px;accent-color:var(--water)}
+#width{display:inline-block;min-width:64px}
+#choice{max-width:100%;flex:1;min-width:120px}
+#count{text-align:right;font-size:12px;font-variant-numeric:tabular-nums}
+#slice{display:block;width:100%;background:#10242b;aspect-ratio:1}
+#layers{background:var(--night);color:#fff;display:flex;justify-content:space-evenly;align-items:center;flex-wrap:wrap;padding:8px 4px 10px;gap:4px}
+#layers label{font-size:12px;display:flex;align-items:center;gap:3px;cursor:pointer}
+#layers input{width:14px;height:14px}
+#layers label:nth-of-type(1) input{accent-color:var(--a)}
+#layers label:nth-of-type(2) input{accent-color:var(--b)}
+#layers label:nth-of-type(3) input{accent-color:var(--c)}
+#depths{font-size:13px}
+#details{font-variant-numeric:tabular-nums;border-top:1px solid var(--rule);padding-top:10px;margin-top:10px}
+#callout{font-weight:560;color:#8b431b}
+footer{padding:17px 0 28px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;line-height:1.5}
+code{font-family:Consolas,monospace;background:#dfe9e3;border-radius:3px;padding:2px 5px;overflow-wrap:anywhere}
+#error{background:#fce7db;color:#9b3411;padding:12px 16px;margin-bottom:10px}
+#focus{max-width:130px;accent-color:var(--water)}.num{font-variant-numeric:tabular-nums}
+@media(max-width:1050px){.split{grid-template-columns:minmax(0,1.62fr) minmax(290px,1fr)}.plane{grid-template-columns:67px minmax(0,1fr)}.tag{font-size:11px;gap:4px}.stats div:first-child{border:none;padding:0}.pad,.locks{padding:13px}.stats{gap:16px}}
+@media(max-width:800px){.split{grid-template-columns:1fr}.stats{width:100%}.stats b{font-size:20px}.bar{height:auto;min-height:54px;padding-top:7px;padding-bottom:7px}.title{padding:17px 0 12px;gap:8px}.plane canvas{height:104px}.stage{padding:6px 10px}.plane{grid-template-columns:minmax(0,1fr);gap:4px}.plane:last-child canvas{height:68px}.tools{gap:6px}.stats div{padding-left:9px}.pad,.locks{padding:12px}.tag{font-size:12px}.plane{padding:7px 0}}
+</style>
+<header><div class="bar">
+ <div class="brand"><svg class="mark" width="31" height="28" viewBox="0 0 31 28" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2 6Q12 0 19 5T29 4M2 11Q12 5 19 10T29 9M2 16Q12 10 19 15T29 14M2 21Q12 15 19 20T29 19M2 26Q12 20 19 25T29 24"/></svg> CT Fiber Trace</div>
+ <div id="kind" class="badge">Local review</div>
+</div></header>
+<main>
+ <div class="title">
+  <div><h1>Review the surface update</h1><p class="muted" id="context"></p></div>
+  <div class="stats">
+   <div><b id="retained"></b><small>Proposal retained</small></div>
+   <div><b id="angles"></b><small>Rotations ≥ 90°</small></div>
+   <div><b id="cross"></b><small>New intersections</small></div>
+  </div>
+ </div>
+ <div id="error" role="alert" hidden></div>
+ <div class="split">
+  <section class="box">
+   <div class="pad">
+    <div class="line"><h2 id="mode">Matched surfaces</h2><div class="tools"><button id="whole" aria-pressed="true">Whole grid</button><button id="detail" aria-pressed="false">Close-up</button></div></div>
+    <div class="muted" style="margin-top:5px" id="scalenote"></div>
+   </div>
+   <div id="preview" class="stage"></div>
+   <div id="legend"></div>
+   <div class="locks">
+    <div class="line"><h2>Protect reviewed positions</h2><span id="selection" aria-live="polite">0 circles</span></div>
+    <p class="hint">Click a map to mark a circle. All marked vertices will keep their original positions on the next run. The preview stays unchanged until you rerun.</p>
+    <div class="line"><div class="tools"><label for="brush">Radius</label><input type="range" min="0" max="38" value="8" id="brush"><span class="num" id="width"></span></div>
+    <div class="tools"><button id="undo" disabled>Undo</button><button id="save" class="primary" disabled>Save locks</button></div></div>
+    <p class="muted" style="margin-top:12px">Run again on the same input pair in a new folder with <code>--locks review-locks.json</code>.</p>
+   </div>
+  </section>
+  <section class="box">
+   <div class="pad">
+    <div class="line"><h2 id="xy">XY section</h2><span id="count" class="muted"></span></div>
+    <div class="tools" style="margin-top:10px"><button id="back" aria-label="Previous site">←</button><select id="choice" aria-label="Inspection site"></select><button id="next" aria-label="Next site">→</button></div>
+   </div>
+   <canvas id="slice" width="670" height="670" aria-label="Axial section of this grid and its surface intersections"></canvas>
+   <div id="layers"></div>
+   <div class="pad">
+    <div class="line"><div class="tools" id="depths"><button data-d="0">−3</button><button data-d="1" aria-pressed="true">Center</button><button data-d="2">+3</button></div><span id="z" class="muted"></span></div>
+    <div id="details"></div><p class="muted" id="callout"></p>
+   </div>
+  </section>
+ </div>
+ <footer class="muted"><span>XY cuts cover this grid only. Check neighboring layers and the original scan before accepting any change.</span><span id="size"></span></footer>
+</main>
+<script type="application/json" id="dataset">__LOCAL_DATA__</script>
+<script>
+"use strict";
+const el=s=>document.getElementById(s);
+const data=JSON.parse(el("dataset").textContent), info=data.report, [H,W]=info.shape;
+const colors=["#ffce76","#ff8581","#53ecce"], names=["Original","Proposal","Edited"];
+const percent=n=>(100*n).toFixed(2)+"%";
+const motionText=n=>n>0&&n<.005?n.toPrecision(2):n.toFixed(2);
+const text=(id,s)=>el(id).textContent=s, fmt=n=>n.toLocaleString("en-US");
+let active=0, depth=1, detail=W/H>7, pins=[], planes=[], sequences=[], ready=false;
+const overlays=[], axis=el("slice").getContext("2d");
+const showError=m=>{el("error").hidden=false;text("error",m)};
+function image(src){return new Promise((yes,no)=>{let x=new Image();x.onload=()=>yes(x);x.onerror=()=>no(new Error("Cannot decode the local preview."));x.src=src})}
+text("kind",data.simulated?"Simulated papyrus · Offline":data.volume?"Private scan · Offline":"Local geometry · Offline");
+text("context",data.simulated?"Synthetic demonstration. A deliberate edit crosses a neighboring layer.":data.volume?"Identical CT intensity scaling, crop and slice depth. Keep these views private.":"Geometry only. Provide local scan data for matched textures and CT slices.");
+text("size",fmt(H)+" × "+fmt(W)+" grid · working level "+info.working_level);
+text("retained",percent(info.proposal_exact_fraction));
+text("angles",fmt(info.proposal.normal_ge90)+" → "+fmt(info.output.normal_ge90));
+text("cross",fmt(info.proposal.added_intersections)+" → "+fmt(info.output.added_intersections));
+if(info.fallback_to_original) showError("The edit did not pass the checks. This export keeps the entire original surface.");
+else if(info.output.intersections) showError(fmt(info.output.intersections)+" pre-existing intersecting triangle pairs remain in this grid. Check them before use.");
+text("mode",data.volume?"Matched surface textures":"Proposed and retained motion");
+text("xy",data.volume?"XY section":"XY geometry");
+text("scalenote",(data.volume?"Shared grayscale range 12–182.":"Black to white spans 0–"+motionText(data.vmax)+" working voxels.")+(info.motion_limit?" Checks start after the "+info.motion_limit+"-voxel limit.":" Checks compare the original and proposal."));
+if(info.format_version===2){
+ const a=info.repair;
+ el("scalenote").textContent+=" Both diagonal splits checked. "+fmt(info.original_support)+" complete quads keep their edge eligibility. Extra repair movements "+fmt(a.changed_vertices)+".";
+ if(a.status==="declined")showError("Local repair declined. The checked pre-repair grid is preserved. "+a.reason);
+}
+for (const [name,c] of [["Kept","#173943"],["Blended or limited","#54a8a7"],["Back to original","#f1a444"],["Protected","#c091f2"],["Pending lock","#f5f2dc"],...(info.format_version===2?[["Local repair","#f9706a"]]:[])]){
+ let label=document.createElement("span");label.className="dotline";label.innerHTML='<i style="background:'+c+'"></i>'+name;el("legend").append(label);
+}
+for(const [i,name] of names.entries()){
+ let label=document.createElement("label"), check=document.createElement("input");check.type="checkbox";check.checked=true;check.onchange=drawCut;overlays.push(check);
+ label.style.color=colors[i];label.append(check,document.createTextNode(name));el("layers").append(label);
+}
+for(const [k,s] of data.sites.entries()){
+ let option=document.createElement("option");
+ option.text=s.name;option.value=k;el("choice").append(option);
+}
+function drawCut(){
+ if(!ready)return;
+ let site=data.sites[active], at=site.slices[depth], c=axis, width=el("slice").width, mul=width/data.span;
+ c.fillStyle="#09181e";c.fillRect(0,0,width,width);
+ if(data.volume)c.drawImage(sequences[active][depth],0,0,width,width);
+ c.save();c.translate(width/2,width/2);
+ c.strokeStyle="rgba(255,255,255,.68)";c.lineWidth=1.5;c.beginPath();c.arc(0,0,mul*4,0,Math.PI*2);c.stroke();c.restore();
+ for(let i=0;i<3;i++){
+   if(!overlays[i].checked)continue;
+   c.beginPath();
+   for(let seg of at.lines[i]){c.moveTo(seg[0][0]*mul,seg[0][1]*mul);c.lineTo(seg[1][0]*mul,seg[1][1]*mul)}
+   c.lineWidth=[6.5,5.1,3.7][i];c.strokeStyle=colors[i];c.lineJoin="round";c.lineCap="round";
+   c.setLineDash([[],[9,7],[]][i]);c.stroke();
+ }
+ c.setLineDash([]);c.fillStyle="#08191cdd";c.fillRect(24,width-61,169,44);
+ c.fillStyle="white";c.fillRect(35,width-40,mul*10,3);c.font="19px Arial";c.fillText("10 vx",45+mul*10,width-33);
+ text("z","z = "+at.z+" · "+data.span+" vx across");
+ text("count","Site "+(active+1)+" of "+data.sites.length);
+ text("details","Row "+site.i+" · column "+site.j+" · motion "+motionText(site.shift)+" → "+motionText(site.kept)+" vx");
+ text("callout",site.reasons.map(k=>k.replaceAll("_"," ")).join(" · "));
+ el("choice").value=active;
+ for(const b of el("depths").children)b.setAttribute("aria-pressed",+b.dataset.d===depth);
+}
+function layout(canvas){
+ const bounds=canvas.getBoundingClientRect(), site=data.sites[active];
+ const cr=Math.max(1,window.devicePixelRatio||1);
+ canvas.width=Math.max(1,Math.round(bounds.width*cr));canvas.height=Math.max(1,Math.round(bounds.height*cr));
+ const cw=canvas.width,ch=canvas.height;
+ const scale=detail?Math.max(cw/Math.min(W,220),ch/Math.min(H,70)):Math.min(cw/W,ch/H);
+ function start(size,len,at){
+   if(len*scale<=size)return (size-len*scale)*.5;
+   return Math.max(size-len*scale,Math.min(0,size*.5-(at+.5)*scale));
+ }
+ return {scale,cw,ch,x:start(cw,W,site.j),y:start(ch,H,site.i)};
+}
+function render(p){
+ const c=p.canvas.getContext("2d"), s=data.sites[active];
+ const {x,y,cw,ch,scale:k}=p.pos=layout(p.canvas);
+ c.fillStyle="#081317";c.fillRect(0,0,cw,ch);c.imageSmoothingEnabled=!p.isMask;
+ c.drawImage(p.pic,x,y,k*W,k*H);
+ c.save();c.beginPath();c.rect(x,y,k*W,k*H);c.clip();
+ const cx=x+(s.j+.5)*k,cy=y+(s.i+.5)*k;
+ c.strokeStyle="#f3e3a0";c.lineWidth=1.6;c.setLineDash([7,5]);
+ c.beginPath();c.moveTo(cx,0);c.lineTo(cx,ch);c.moveTo(0,cy);c.lineTo(cw,cy);c.stroke();c.setLineDash([]);
+ c.strokeStyle="white";c.fillStyle="#e0cafe52";c.lineWidth=2;
+ for(let [i,j,r] of pins){c.beginPath();c.arc(x+(j+.5)*k,y+(i+.5)*k,Math.max(2,k*(r+.5)),0,Math.PI*2);c.fill();c.stroke()}
+ c.restore();
+}
+function redraw(){
+ if(!ready)return;
+ for(const p of planes)render(p);
+ el("whole").setAttribute("aria-pressed",!detail);el("detail").setAttribute("aria-pressed",detail);
+ text("selection",pins.length+(pins.length===1?" circle":" circles"));
+ el("undo").disabled=el("save").disabled=!pins.length;
+}
+function choose(i){active=(i+data.sites.length)%data.sites.length;depth=1;drawCut();redraw()}
+el("choice").onchange=ev=>choose(+ev.target.value);
+el("back").onclick=()=>choose(active-1);el("next").onclick=()=>choose(active+1);
+for(let b of el("depths").children)b.onclick=()=>{depth=+b.dataset.d;drawCut()};
+el("whole").onclick=()=>{detail=false;redraw()};el("detail").onclick=()=>{detail=true;redraw()};
+el("brush").max=Math.min(38,Math.max(H,W));el("brush").oninput=()=>text("width",el("brush").value+" nodes");el("brush").oninput();
+el("undo").onclick=()=>{pins.pop();redraw()};
+el("save").onclick=()=>{
+ if(!pins.length)return;
+ const record=JSON.stringify({version:1,shape:info.shape,pair_sha256:info.pair_sha256,circles:pins});
+ const link=document.createElement("a");link.href=URL.createObjectURL(new Blob([record],{type:"application/json"}));
+ link.download="review-locks.json";link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000);
+};
+async function init(){
+ let imgs=await Promise.all([...data.planes,data.mask].map(image));
+ let labels=data.volume?names:names.slice(1);let swatches=data.volume?colors:colors.slice(1);
+ labels=[...labels,"Edit map"];swatches=[...swatches,"#a1b9bf"];
+ for(const [i,pic] of imgs.entries()){
+    const row=document.createElement("div"), tag=document.createElement("span"), canvas=document.createElement("canvas");
+    row.className="plane";tag.className="tag";tag.innerHTML='<i style="background:'+swatches[i]+'"></i>'+labels[i];canvas.setAttribute("aria-label",labels[i]+". Click to protect positions.");
+    let p={pic,canvas,isMask:i===imgs.length-1};
+    row.append(tag,canvas);el("preview").append(row);planes.push(p);
+    canvas.addEventListener("click",ev=>{
+      if(!ready||pins.length>=5000)return;
+      let r=canvas.getBoundingClientRect(),{x,y,cw,ch,scale:k}=p.pos;
+      let j=Math.floor(((ev.clientX-r.left)*cw/r.width-x)/k),i=Math.floor(((ev.clientY-r.top)*ch/r.height-y)/k);
+      if(i>=0&&j>=0&&i<H&&j<W){pins.push([i,j,+el("brush").value]);redraw()}
+    });
+ }
+ if(data.volume)sequences=await Promise.all(data.sites.map(s=>Promise.all(s.slices.map(item=>image(item.image)))));
+ ready=true;choose(0);window.addEventListener("resize",redraw);
+}
+init().catch(e=>showError(e.message));
+</script>
+</html>

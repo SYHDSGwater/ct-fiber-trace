@@ -1,0 +1,1898 @@
+{
+  "all": {
+    "all": {
+      "conservative": {
+        "area_cm2": 13.18904279129694,
+        "cells": 53867,
+        "charts": 204,
+        "charts_with_cells": 185,
+        "distance_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "integration_bound_cm2": 0.008139545969732853,
+        "largest_frame_40": 2.9693695141497263,
+        "outside_other_new_too_cm2": [
+          6.676387385880998,
+          5.1298211410841565,
+          3.6152348011295112,
+          1.9542303999111714
+        ],
+        "outside_other_new_too_cm2_positive_charts": [
+          178,
+          175,
+          172,
+          155
+        ],
+        "outside_prior_cm2": [
+          6.820072404618048,
+          5.266989890025123,
+          3.735729842322524,
+          2.043134981471541
+        ],
+        "outside_prior_cm2_positive_charts": [
+          178,
+          175,
+          172,
+          156
+        ],
+        "positive_frames_40": 10,
+        "same_split_cm2": [
+          12.319204758951534,
+          11.477666030935143,
+          9.877122980696582,
+          6.946100137670139
+        ],
+        "same_split_cm2_positive_charts": [
+          185,
+          185,
+          185,
+          182
+        ],
+        "without_largest_frame_40": 0.645865286979785
+      },
+      "extra": {
+        "area_cm2": 2.226114158867649,
+        "cells": 8046,
+        "charts": 204,
+        "charts_with_cells": 166,
+        "distance_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "integration_bound_cm2": 0.0034911495944474464,
+        "largest_frame_40": 0.39926581430950553,
+        "outside_other_new_too_cm2": [
+          1.2458840287323472,
+          0.8904507221724908,
+          0.5962493929904649,
+          0.334749658283763
+        ],
+        "outside_other_new_too_cm2_positive_charts": [
+          163,
+          160,
+          149,
+          133
+        ],
+        "outside_prior_cm2": [
+          1.2658231670535836,
+          0.9091266605297443,
+          0.6136574056320526,
+          0.34824759176354
+        ],
+        "outside_prior_cm2_positive_charts": [
+          163,
+          160,
+          149,
+          133
+        ],
+        "positive_frames_40": 10,
+        "same_split_cm2": [
+          2.0932332031589618,
+          1.965434510944557,
+          1.720742257165765,
+          1.2735285054475596
+        ],
+        "same_split_cm2_positive_charts": [
+          166,
+          166,
+          166,
+          166
+        ],
+        "without_largest_frame_40": 0.19698357868095934
+      },
+      "offer": {
+        "area_cm2": 23.912187116621958,
+        "cells": 90853,
+        "charts": 204,
+        "charts_with_cells": 189,
+        "distance_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "integration_bound_cm2": 0.011316528575193807,
+        "largest_frame_40": 4.589884067367478,
+        "outside_other_new_too_cm2": [
+          13.589061576381225,
+          10.176861538095823,
+          6.841101262956536,
+          3.6320110280298294
+        ],
+        "outside_other_new_too_cm2_positive_charts": [
+          181,
+          181,
+          177,
+          172
+        ],
+        "outside_prior_cm2": [
+          13.807714040718842,
+          10.391823129698691,
+          7.0352045362617845,
+          3.7809983217670404
+        ],
+        "outside_prior_cm2_positive_charts": [
+          181,
+          181,
+          177,
+          172
+        ],
+        "positive_frames_40": 10,
+        "same_split_cm2": [
+          22.453257667425856,
+          21.04067781408504,
+          18.341739507006526,
+          13.351523686031642
+        ],
+        "same_split_cm2_positive_charts": [
+          189,
+          189,
+          189,
+          188
+        ],
+        "without_largest_frame_40": 2.2512171955890565
+      },
+      "selected": {
+        "area_cm2": 15.415156950164588,
+        "cells": 61913,
+        "charts": 204,
+        "charts_with_cells": 188,
+        "distance_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "integration_bound_cm2": 0.008856654790845407,
+        "largest_frame_40": 3.3686353284592268,
+        "outside_other_new_too_cm2": [
+          7.9222714146133475,
+          6.020271863256649,
+          4.211484194119972,
+          2.2889800581949356
+        ],
+        "outside_other_new_too_cm2_positive_charts": [
+          180,
+          179,
+          174,
+          164
+        ],
+        "outside_prior_cm2": [
+          8.08589557167163,
+          6.1761165505548705,
+          4.349387247954572,
+          2.3913825732350817
+        ],
+        "outside_prior_cm2_positive_charts": [
+          180,
+          179,
+          174,
+          164
+        ],
+        "positive_frames_40": 10,
+        "same_split_cm2": [
+          14.412437962110518,
+          13.443100541879703,
+          11.597865237862369,
+          8.219628643117739
+        ],
+        "same_split_cm2_positive_charts": [
+          188,
+          188,
+          188,
+          186
+        ],
+        "without_largest_frame_40": 0.8428488656607445
+      }
+    },
+    "direct_passed": {
+      "conservative": {
+        "area_cm2": 6.390191799416421,
+        "cells": 24331,
+        "charts": 169,
+        "charts_with_cells": 153,
+        "distance_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "integration_bound_cm2": 0.005711719915844904,
+        "largest_frame_40": 1.8900612844335256,
+        "outside_other_new_too_cm2": [
+          4.13481924385405,
+          3.368769740275294,
+          2.400537020233141,
+          1.2720854371661088
+        ],
+        "outside_other_new_too_cm2_positive_charts": [
+          149,
+          146,
+          143,
+          129
+        ],
+        "outside_prior_cm2": [
+          4.23027379003548,
+          3.463904650104485,
+          2.487066189141527,
+          1.3351028974397081
+        ],
+        "outside_prior_cm2_positive_charts": [
+          149,
+          146,
+          143,
+          130
+        ],
+        "positive_frames_40": 9,
+        "same_split_cm2": [
+          5.944219913095221,
+          5.514233592754124,
+          4.699014646949025,
+          3.178694521535063
+        ],
+        "same_split_cm2_positive_charts": [
+          153,
+          153,
+          153,
+          151
+        ],
+        "without_largest_frame_40": 0.5104757357996144
+      },
+      "extra": {
+        "area_cm2": 1.0307833964350461,
+        "cells": 3588,
+        "charts": 169,
+        "charts_with_cells": 137,
+        "distance_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "integration_bound_cm2": 0.0024210704166133415,
+        "largest_frame_40": 0.2048925859513053,
+        "outside_other_new_too_cm2": [
+          0.6913099837659683,
+          0.5333940971197597,
+          0.35164663786929007,
+          0.18875354502306596
+        ],
+        "outside_other_new_too_cm2_positive_charts": [
+          135,
+          132,
+          122,
+          108
+        ],
+        "outside_prior_cm2": [
+          0.702696700668268,
+          0.5458543697878403,
+          0.3635936903613876,
+          0.19721998306547936
+        ],
+        "outside_prior_cm2_positive_charts": [
+          135,
+          132,
+          122,
+          108
+        ],
+        "positive_frames_40": 9,
+        "same_split_cm2": [
+          0.9622713979570154,
+          0.8963478966844186,
+          0.7710364938253694,
+          0.545885357163148
+        ],
+        "same_split_cm2_positive_charts": [
+          137,
+          137,
+          137,
+          137
+        ],
+        "without_largest_frame_40": 0.14675405191798482
+      },
+      "offer": {
+        "area_cm2": 11.945862817583878,
+        "cells": 42583,
+        "charts": 169,
+        "charts_with_cells": 156,
+        "distance_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "integration_bound_cm2": 0.008138712532273254,
+        "largest_frame_40": 2.7055805131949655,
+        "outside_other_new_too_cm2": [
+          8.093184865918106,
+          6.46050001290543,
+          4.403691218398395,
+          2.261901667878141
+        ],
+        "outside_other_new_too_cm2_positive_charts": [
+          152,
+          152,
+          148,
+          144
+        ],
+        "outside_prior_cm2": [
+          8.228271800209384,
+          6.601575513836652,
+          4.537904159121151,
+          2.3612351511526897
+        ],
+        "outside_prior_cm2_positive_charts": [
+          152,
+          152,
+          148,
+          144
+        ],
+        "positive_frames_40": 9,
+        "same_split_cm2": [
+          11.169240538473785,
+          10.419460725371726,
+          8.9930742858468,
+          6.332684034458574
+        ],
+        "same_split_cm2_positive_charts": [
+          156,
+          156,
+          156,
+          156
+        ],
+        "without_largest_frame_40": 1.69811070520343
+      },
+      "selected": {
+        "area_cm2": 7.420975195851466,
+        "cells": 27919,
+        "charts": 169,
+        "charts_with_cells": 155,
+        "distance_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "integration_bound_cm2": 0.006203654274640038,
+        "largest_frame_40": 2.09495387038483,
+        "outside_other_new_too_cm2": [
+          4.826129227620018,
+          3.9021638373950536,
+          2.7521836581024295,
+          1.4608389821891754
+        ],
+        "outside_other_new_too_cm2_positive_charts": [
+          151,
+          150,
+          145,
+          137
+        ],
+        "outside_prior_cm2": [
+          4.932970490703747,
+          4.009759019892325,
+          2.850659879502912,
+          1.5323228805051878
+        ],
+        "outside_prior_cm2_positive_charts": [
+          151,
+          150,
+          145,
+          137
+        ],
+        "positive_frames_40": 9,
+        "same_split_cm2": [
+          6.906491311052231,
+          6.410581489438543,
+          5.470051140774396,
+          3.724579878698211
+        ],
+        "same_split_cm2_positive_charts": [
+          155,
+          155,
+          155,
+          154
+        ],
+        "without_largest_frame_40": 0.6572297877175997
+      }
+    },
+    "prior_passed": {
+      "conservative": {
+        "area_cm2": 12.137825425613515,
+        "cells": 47036,
+        "charts": 198,
+        "charts_with_cells": 179,
+        "distance_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "integration_bound_cm2": 0.007788193183943292,
+        "largest_frame_40": 2.9156946318653607,
+        "outside_other_new_too_cm2": [
+          6.231628764049829,
+          4.882678792409377,
+          3.4959211056578856,
+          1.9077412170076777
+        ],
+        "outside_other_new_too_cm2_positive_charts": [
+          172,
+          169,
+          166,
+          149
+        ],
+        "outside_prior_cm2": [
+          6.362643510848504,
+          5.012670157900089,
+          3.6143540946005426,
+          1.9959542246335529
+        ],
+        "outside_prior_cm2_positive_charts": [
+          172,
+          169,
+          166,
+          150
+        ],
+        "positive_frames_40": 10,
+        "same_split_cm2": [
+          11.344681780070434,
+          10.577737025889656,
+          9.12184250149273,
+          6.421324073734766
+        ],
+        "same_split_cm2_positive_charts": [
+          179,
+          179,
+          179,
+          176
+        ],
+        "without_largest_frame_40": 0.5802264737925249
+      },
+      "extra": {
+        "area_cm2": 1.958450624558145,
+        "cells": 7154,
+        "charts": 198,
+        "charts_with_cells": 160,
+        "distance_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "integration_bound_cm2": 0.003247601495313385,
+        "largest_frame_40": 0.3838622069340229,
+        "outside_other_new_too_cm2": [
+          1.111558986116429,
+          0.8084132474023865,
+          0.5513212894882193,
+          0.3168716661167037
+        ],
+        "outside_other_new_too_cm2_positive_charts": [
+          157,
+          154,
+          143,
+          127
+        ],
+        "outside_prior_cm2": [
+          1.1259557837660512,
+          0.8238228540072955,
+          0.5664226882606997,
+          0.32834773686009394
+        ],
+        "outside_prior_cm2_positive_charts": [
+          157,
+          154,
+          143,
+          127
+        ],
+        "positive_frames_40": 10,
+        "same_split_cm2": [
+          1.840455651509786,
+          1.727063774456053,
+          1.5100128101764099,
+          1.1128698444245286
+        ],
+        "same_split_cm2_positive_charts": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "without_largest_frame_40": 0.16745908255419645
+      },
+      "offer": {
+        "area_cm2": 21.69022049699932,
+        "cells": 80274,
+        "charts": 198,
+        "charts_with_cells": 183,
+        "distance_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "integration_bound_cm2": 0.010729740106417123,
+        "largest_frame_40": 4.477863585613603,
+        "outside_other_new_too_cm2": [
+          12.46925400580652,
+          9.476205366395417,
+          6.468765081909596,
+          3.4904899756010153
+        ],
+        "outside_other_new_too_cm2_positive_charts": [
+          175,
+          175,
+          171,
+          166
+        ],
+        "outside_prior_cm2": [
+          12.654397710808142,
+          9.6671429437953,
+          6.649561695484461,
+          3.628927561007664
+        ],
+        "outside_prior_cm2_positive_charts": [
+          175,
+          175,
+          171,
+          166
+        ],
+        "positive_frames_40": 10,
+        "same_split_cm2": [
+          20.3663906201203,
+          19.08529397636335,
+          16.642398204232673,
+          12.08696051128877
+        ],
+        "same_split_cm2_positive_charts": [
+          183,
+          183,
+          183,
+          182
+        ],
+        "without_largest_frame_40": 1.990901496295992
+      },
+      "selected": {
+        "area_cm2": 14.09627605017166,
+        "cells": 54190,
+        "charts": 198,
+        "charts_with_cells": 182,
+        "distance_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "integration_bound_cm2": 0.008438179219641077,
+        "largest_frame_40": 3.2995568387993788,
+        "outside_other_new_too_cm2": [
+          7.34318775016626,
+          5.691092039811765,
+          4.0472423951461005,
+          2.2246128831243825
+        ],
+        "outside_other_new_too_cm2_positive_charts": [
+          174,
+          173,
+          168,
+          158
+        ],
+        "outside_prior_cm2": [
+          7.488599294614553,
+          5.836493011907388,
+          4.180776782861238,
+          2.324301961493647
+        ],
+        "outside_prior_cm2_positive_charts": [
+          174,
+          173,
+          168,
+          158
+        ],
+        "positive_frames_40": 10,
+        "same_split_cm2": [
+          13.185137431580245,
+          12.304800800345713,
+          10.631855311669161,
+          7.534193918159336
+        ],
+        "same_split_cm2_positive_charts": [
+          182,
+          182,
+          182,
+          180
+        ],
+        "without_largest_frame_40": 0.7476855563467217
+      }
+    }
+  },
+  "bench": {
+    "all": {
+      "conservative": {
+        "area_cm2": 11.85407666081726,
+        "cells": 46962,
+        "charts": 172,
+        "charts_with_cells": 153,
+        "distance_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "integration_bound_cm2": 0.0075776044153385985,
+        "largest_frame_40": 2.9693695141497263,
+        "outside_other_new_too_cm2": [
+          6.070198758581649,
+          4.768322734233801,
+          3.4421494971473554,
+          1.8988609059717105
+        ],
+        "outside_other_new_too_cm2_positive_charts": [
+          146,
+          143,
+          140,
+          127
+        ],
+        "outside_prior_cm2": [
+          6.207736261718557,
+          4.9015646130096515,
+          3.5602715965557343,
+          1.9860861122952884
+        ],
+        "outside_prior_cm2_positive_charts": [
+          146,
+          143,
+          140,
+          128
+        ],
+        "positive_frames_40": 6,
+        "same_split_cm2": [
+          11.084244860451081,
+          10.34041887557941,
+          8.927551612934042,
+          6.307517372864819
+        ],
+        "same_split_cm2_positive_charts": [
+          153,
+          153,
+          153,
+          150
+        ],
+        "without_largest_frame_40": 0.47277998299762913
+      },
+      "extra": {
+        "area_cm2": 1.6611638302676275,
+        "cells": 6495,
+        "charts": 172,
+        "charts_with_cells": 134,
+        "distance_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "integration_bound_cm2": 0.0028599412219186505,
+        "largest_frame_40": 0.39926581430950553,
+        "outside_other_new_too_cm2": [
+          0.9369849037760174,
+          0.6930743920166382,
+          0.5009857966952243,
+          0.3008892482898056
+        ],
+        "outside_other_new_too_cm2_positive_charts": [
+          131,
+          128,
+          118,
+          102
+        ],
+        "outside_prior_cm2": [
+          0.9522582320156757,
+          0.7088860496765857,
+          0.5160375770102471,
+          0.31264554883865314
+        ],
+        "outside_prior_cm2_positive_charts": [
+          131,
+          128,
+          118,
+          102
+        ],
+        "positive_frames_40": 6,
+        "same_split_cm2": [
+          1.5660640642345263,
+          1.4745418399010493,
+          1.2983667071312224,
+          0.973478551475242
+        ],
+        "same_split_cm2_positive_charts": [
+          134,
+          134,
+          134,
+          134
+        ],
+        "without_largest_frame_40": 0.10171998238571872
+      },
+      "offer": {
+        "area_cm2": 18.541775255847096,
+        "cells": 73081,
+        "charts": 172,
+        "charts_with_cells": 157,
+        "distance_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "integration_bound_cm2": 0.009507941923168018,
+        "largest_frame_40": 4.589884067367478,
+        "outside_other_new_too_cm2": [
+          10.370804063144726,
+          7.944712896867858,
+          5.649085072057917,
+          3.2051832930548843
+        ],
+        "outside_other_new_too_cm2_positive_charts": [
+          149,
+          149,
+          145,
+          140
+        ],
+        "outside_prior_cm2": [
+          10.560178238144388,
+          8.13345073621449,
+          5.822559664847677,
+          3.339760452013162
+        ],
+        "outside_prior_cm2_positive_charts": [
+          149,
+          149,
+          145,
+          140
+        ],
+        "positive_frames_40": 6,
+        "same_split_cm2": [
+          17.41140105358374,
+          16.317658499341597,
+          14.230958889175218,
+          10.341925575931619
+        ],
+        "same_split_cm2_positive_charts": [
+          157,
+          157,
+          157,
+          156
+        ],
+        "without_largest_frame_40": 1.059201004690438
+      },
+      "selected": {
+        "area_cm2": 13.515240491084887,
+        "cells": 53457,
+        "charts": 172,
+        "charts_with_cells": 156,
+        "distance_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "integration_bound_cm2": 0.008099342718282056,
+        "largest_frame_40": 3.3686353284592268,
+        "outside_other_new_too_cm2": [
+          7.007183662357668,
+          5.461397126250442,
+          3.9431352938425754,
+          2.1997501542615177
+        ],
+        "outside_other_new_too_cm2_positive_charts": [
+          148,
+          147,
+          142,
+          133
+        ],
+        "outside_prior_cm2": [
+          7.15999449373423,
+          5.61045066268624,
+          4.076309173565976,
+          2.298731661133942
+        ],
+        "outside_prior_cm2_positive_charts": [
+          148,
+          147,
+          142,
+          133
+        ],
+        "positive_frames_40": 6,
+        "same_split_cm2": [
+          12.65030892468563,
+          11.814960715480462,
+          10.225918320065286,
+          7.280995924340101
+        ],
+        "same_split_cm2_positive_charts": [
+          156,
+          156,
+          156,
+          154
+        ],
+        "without_largest_frame_40": 0.5744999653833478
+      }
+    },
+    "direct_passed": {
+      "conservative": {
+        "area_cm2": 5.77005465461275,
+        "cells": 22661,
+        "charts": 146,
+        "charts_with_cells": 130,
+        "distance_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "integration_bound_cm2": 0.005312222118890163,
+        "largest_frame_40": 1.8900612844335256,
+        "outside_other_new_too_cm2": [
+          3.839875939504189,
+          3.1756124773581242,
+          2.3100740703457694,
+          1.2543422547308394
+        ],
+        "outside_other_new_too_cm2_positive_charts": [
+          126,
+          123,
+          120,
+          109
+        ],
+        "outside_prior_cm2": [
+          3.9335553102140413,
+          3.2688031438167218,
+          2.394519270267157,
+          1.3158321807330193
+        ],
+        "outside_prior_cm2_positive_charts": [
+          126,
+          123,
+          120,
+          110
+        ],
+        "positive_frames_40": 6,
+        "same_split_cm2": [
+          5.3704424943613445,
+          4.985729880956941,
+          4.255570639605327,
+          2.8880872231148573
+        ],
+        "same_split_cm2_positive_charts": [
+          130,
+          130,
+          130,
+          128
+        ],
+        "without_largest_frame_40": 0.4200127859122429
+      },
+      "extra": {
+        "area_cm2": 0.7071871779840615,
+        "cells": 2719,
+        "charts": 146,
+        "charts_with_cells": 114,
+        "distance_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "integration_bound_cm2": 0.001885690456881169,
+        "largest_frame_40": 0.2048925859513053,
+        "outside_other_new_too_cm2": [
+          0.4957279768988426,
+          0.40251347784189906,
+          0.2856172491446131,
+          0.16788612711830253
+        ],
+        "outside_other_new_too_cm2_positive_charts": [
+          112,
+          109,
+          100,
+          86
+        ],
+        "outside_prior_cm2": [
+          0.5063498036563208,
+          0.41435475917630377,
+          0.2968471342963993,
+          0.176026316350223
+        ],
+        "outside_prior_cm2_positive_charts": [
+          112,
+          109,
+          100,
+          86
+        ],
+        "positive_frames_40": 6,
+        "same_split_cm2": [
+          0.662299553907348,
+          0.6191046073731814,
+          0.5365215047238684,
+          0.3861954247779537
+        ],
+        "same_split_cm2_positive_charts": [
+          114,
+          114,
+          114,
+          114
+        ],
+        "without_largest_frame_40": 0.08072466319330793
+      },
+      "offer": {
+        "area_cm2": 8.661938553387891,
+        "cells": 33790,
+        "charts": 146,
+        "charts_with_cells": 133,
+        "distance_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "integration_bound_cm2": 0.00653825209632017,
+        "largest_frame_40": 2.7055805131949655,
+        "outside_other_new_too_cm2": [
+          5.974161399444539,
+          4.928121503920556,
+          3.578325179190091,
+          1.986050791493161
+        ],
+        "outside_other_new_too_cm2_positive_charts": [
+          129,
+          129,
+          125,
+          121
+        ],
+        "outside_prior_cm2": [
+          6.099882609234678,
+          5.058079032302657,
+          3.7007855198492896,
+          2.0770434740011763
+        ],
+        "outside_prior_cm2_positive_charts": [
+          129,
+          129,
+          125,
+          121
+        ],
+        "positive_frames_40": 6,
+        "same_split_cm2": [
+          8.090479041477916,
+          7.539448218896768,
+          6.490246959055912,
+          4.524821292847235
+        ],
+        "same_split_cm2_positive_charts": [
+          133,
+          133,
+          133,
+          133
+        ],
+        "without_largest_frame_40": 0.8727446659951261
+      },
+      "selected": {
+        "area_cm2": 6.477241832596811,
+        "cells": 25380,
+        "charts": 146,
+        "charts_with_cells": 132,
+        "distance_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "integration_bound_cm2": 0.005636979008263079,
+        "largest_frame_40": 2.09495387038483,
+        "outside_other_new_too_cm2": [
+          4.335603916403031,
+          3.578125955200023,
+          2.5956913194903812,
+          1.4222283818491426
+        ],
+        "outside_other_new_too_cm2_positive_charts": [
+          128,
+          127,
+          122,
+          115
+        ],
+        "outside_prior_cm2": [
+          4.439905113870361,
+          3.6831579029930253,
+          2.691366404563554,
+          1.4918584970832427
+        ],
+        "outside_prior_cm2_positive_charts": [
+          128,
+          127,
+          122,
+          115
+        ],
+        "positive_frames_40": 6,
+        "same_split_cm2": [
+          6.0327420482686875,
+          5.604834488330122,
+          4.792092144329198,
+          3.2742826478928113
+        ],
+        "same_split_cm2_positive_charts": [
+          132,
+          132,
+          132,
+          131
+        ],
+        "without_largest_frame_40": 0.500737449105551
+      }
+    },
+    "prior_passed": {
+      "conservative": {
+        "area_cm2": 11.297436010370813,
+        "cells": 44743,
+        "charts": 169,
+        "charts_with_cells": 150,
+        "distance_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "integration_bound_cm2": 0.0073994920875808745,
+        "largest_frame_40": 2.9156946318653607,
+        "outside_other_new_too_cm2": [
+          5.834504201004268,
+          4.616778440395031,
+          3.356695341404296,
+          1.8580256581638768
+        ],
+        "outside_other_new_too_cm2_positive_charts": [
+          143,
+          140,
+          137,
+          124
+        ],
+        "outside_prior_cm2": [
+          5.962836941199349,
+          4.744677870261295,
+          3.473044361359955,
+          1.9447111315183323
+        ],
+        "outside_prior_cm2_positive_charts": [
+          143,
+          140,
+          137,
+          125
+        ],
+        "positive_frames_40": 6,
+        "same_split_cm2": [
+          10.564805350978888,
+          9.857431016252066,
+          8.512781288919458,
+          6.012266491208713
+        ],
+        "same_split_cm2_positive_charts": [
+          150,
+          150,
+          150,
+          147
+        ],
+        "without_largest_frame_40": 0.44100070953893544
+      },
+      "extra": {
+        "area_cm2": 1.5503417798983528,
+        "cells": 6054,
+        "charts": 169,
+        "charts_with_cells": 131,
+        "distance_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "integration_bound_cm2": 0.002765322817928117,
+        "largest_frame_40": 0.3838622069340229,
+        "outside_other_new_too_cm2": [
+          0.8725235592273118,
+          0.647365787329217,
+          0.4694877387384412,
+          0.28649150761508346
+        ],
+        "outside_other_new_too_cm2_positive_charts": [
+          128,
+          125,
+          115,
+          99
+        ],
+        "outside_prior_cm2": [
+          0.8860403609187015,
+          0.6621564026004501,
+          0.4838719701706101,
+          0.2973920711576994
+        ],
+        "outside_prior_cm2_positive_charts": [
+          128,
+          125,
+          115,
+          99
+        ],
+        "positive_frames_40": 6,
+        "same_split_cm2": [
+          1.4616234368863343,
+          1.37619864391856,
+          1.2118196407311734,
+          0.9078909258126059
+        ],
+        "same_split_cm2_positive_charts": [
+          131,
+          131,
+          131,
+          131
+        ],
+        "without_largest_frame_40": 0.08562553180441823
+      },
+      "offer": {
+        "area_cm2": 17.54977046222404,
+        "cells": 69133,
+        "charts": 169,
+        "charts_with_cells": 154,
+        "distance_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "integration_bound_cm2": 0.009253889995218716,
+        "largest_frame_40": 4.477863585613603,
+        "outside_other_new_too_cm2": [
+          9.855988023209225,
+          7.581027269931505,
+          5.426449909688262,
+          3.1069002432811113
+        ],
+        "outside_other_new_too_cm2_positive_charts": [
+          146,
+          146,
+          142,
+          137
+        ],
+        "outside_prior_cm2": [
+          10.02868075001191,
+          7.758954743625964,
+          5.594393705723983,
+          3.2357287915575705
+        ],
+        "outside_prior_cm2_positive_charts": [
+          146,
+          146,
+          142,
+          137
+        ],
+        "positive_frames_40": 6,
+        "same_split_cm2": [
+          16.479544360828033,
+          15.444627503296964,
+          13.469267994947264,
+          9.779632794991354
+        ],
+        "same_split_cm2_positive_charts": [
+          154,
+          154,
+          154,
+          153
+        ],
+        "without_largest_frame_40": 0.9485863240746593
+      },
+      "selected": {
+        "area_cm2": 12.847777790269165,
+        "cells": 50797,
+        "charts": 169,
+        "charts_with_cells": 153,
+        "distance_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "integration_bound_cm2": 0.007899334999955748,
+        "largest_frame_40": 3.2995568387993788,
+        "outside_other_new_too_cm2": [
+          6.707027760231582,
+          5.26414422772425,
+          3.826183080142733,
+          2.1445171657789612
+        ],
+        "outside_other_new_too_cm2_positive_charts": [
+          145,
+          144,
+          139,
+          130
+        ],
+        "outside_prior_cm2": [
+          6.848877302118048,
+          5.406834272861749,
+          3.95691633153056,
+          2.242103202676032
+        ],
+        "outside_prior_cm2_positive_charts": [
+          145,
+          144,
+          139,
+          130
+        ],
+        "positive_frames_40": 6,
+        "same_split_cm2": [
+          12.026428787865248,
+          11.23362966017063,
+          9.724600929650652,
+          6.920157417021359
+        ],
+        "same_split_cm2_positive_charts": [
+          153,
+          153,
+          153,
+          151
+        ],
+        "without_largest_frame_40": 0.5266262413433536
+      }
+    }
+  },
+  "extra": {
+    "all": {
+      "conservative": {
+        "area_cm2": 1.3349661304796794,
+        "cells": 6905,
+        "charts": 32,
+        "charts_with_cells": 32,
+        "distance_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "integration_bound_cm2": 0.002971888274823821,
+        "largest_frame_40": 0.12443251286607594,
+        "outside_other_new_too_cm2": [
+          0.6061886272993501,
+          0.3614984068503556,
+          0.17308530398215616,
+          0.055369493939460765
+        ],
+        "outside_other_new_too_cm2_positive_charts": [
+          32,
+          32,
+          32,
+          28
+        ],
+        "outside_prior_cm2": [
+          0.6123361428994913,
+          0.3654252770154714,
+          0.1754582457667896,
+          0.057048869176252986
+        ],
+        "outside_prior_cm2_positive_charts": [
+          32,
+          32,
+          32,
+          28
+        ],
+        "positive_frames_40": 5,
+        "same_split_cm2": [
+          1.2349598985004524,
+          1.1372471553557346,
+          0.9495713677625393,
+          0.6385827648053201
+        ],
+        "same_split_cm2_positive_charts": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "without_largest_frame_40": 0.048652791116080216
+      },
+      "extra": {
+        "area_cm2": 0.5649503286000216,
+        "cells": 1551,
+        "charts": 32,
+        "charts_with_cells": 32,
+        "distance_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "integration_bound_cm2": 0.002002214198826145,
+        "largest_frame_40": 0.07713777923961687,
+        "outside_other_new_too_cm2": [
+          0.3088991249563298,
+          0.1973763301558525,
+          0.09526359629524064,
+          0.03386040999395737
+        ],
+        "outside_other_new_too_cm2_positive_charts": [
+          32,
+          32,
+          31,
+          31
+        ],
+        "outside_prior_cm2": [
+          0.3135649350379079,
+          0.20024061085315856,
+          0.09761982862180547,
+          0.0356020429248868
+        ],
+        "outside_prior_cm2_positive_charts": [
+          32,
+          32,
+          31,
+          31
+        ],
+        "positive_frames_40": 5,
+        "same_split_cm2": [
+          0.5271691389244353,
+          0.49089267104350776,
+          0.4223755500345427,
+          0.3000499539723176
+        ],
+        "same_split_cm2_positive_charts": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "without_largest_frame_40": 0.018125817055623772
+      },
+      "offer": {
+        "area_cm2": 5.370411860774864,
+        "cells": 17772,
+        "charts": 32,
+        "charts_with_cells": 32,
+        "distance_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "integration_bound_cm2": 0.006137007363433909,
+        "largest_frame_40": 1.069188758494682,
+        "outside_other_new_too_cm2": [
+          3.2182575132364977,
+          2.232148641227965,
+          1.1920161908986182,
+          0.4268277349749454
+        ],
+        "outside_other_new_too_cm2_positive_charts": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "outside_prior_cm2": [
+          3.2475358025744554,
+          2.258372393484201,
+          1.2126448714141065,
+          0.4412378697538783
+        ],
+        "outside_prior_cm2_positive_charts": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "positive_frames_40": 5,
+        "same_split_cm2": [
+          5.041856613842113,
+          4.723019314743442,
+          4.110780617831308,
+          3.0095981101000246
+        ],
+        "same_split_cm2_positive_charts": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "without_largest_frame_40": 0.12282743240393645
+      },
+      "selected": {
+        "area_cm2": 1.8999164590797009,
+        "cells": 8456,
+        "charts": 32,
+        "charts_with_cells": 32,
+        "distance_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "integration_bound_cm2": 0.003583431541974303,
+        "largest_frame_40": 0.20157029210569274,
+        "outside_other_new_too_cm2": [
+          0.91508775225568,
+          0.5588747370062082,
+          0.2683489002773968,
+          0.08922990393341815
+        ],
+        "outside_other_new_too_cm2_positive_charts": [
+          32,
+          32,
+          32,
+          31
+        ],
+        "outside_prior_cm2": [
+          0.9259010779373994,
+          0.5656658878686299,
+          0.2730780743885951,
+          0.0926509121011398
+        ],
+        "outside_prior_cm2_positive_charts": [
+          32,
+          32,
+          32,
+          31
+        ],
+        "positive_frames_40": 5,
+        "same_split_cm2": [
+          1.7621290374248881,
+          1.6281398263992422,
+          1.3719469177970822,
+          0.9386327187776368
+        ],
+        "same_split_cm2_positive_charts": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "without_largest_frame_40": 0.06677860817170403
+      }
+    },
+    "direct_passed": {
+      "conservative": {
+        "area_cm2": 0.6201371448036705,
+        "cells": 1670,
+        "charts": 23,
+        "charts_with_cells": 23,
+        "distance_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "integration_bound_cm2": 0.0020985806052266445,
+        "largest_frame_40": 0.07983173537845431,
+        "outside_other_new_too_cm2": [
+          0.2949433043498615,
+          0.19315726291716967,
+          0.09046294988737162,
+          0.017743182435269383
+        ],
+        "outside_other_new_too_cm2_positive_charts": [
+          23,
+          23,
+          23,
+          20
+        ],
+        "outside_prior_cm2": [
+          0.2967184798214394,
+          0.19510150628776315,
+          0.09254691887436965,
+          0.019270716706688822
+        ],
+        "outside_prior_cm2_positive_charts": [
+          23,
+          23,
+          23,
+          20
+        ],
+        "positive_frames_40": 4,
+        "same_split_cm2": [
+          0.5737774187338761,
+          0.5285037117971829,
+          0.44344400734369743,
+          0.2906072984202055
+        ],
+        "same_split_cm2_positive_charts": [
+          23,
+          23,
+          23,
+          23
+        ],
+        "without_largest_frame_40": 0.010631214508917297
+      },
+      "extra": {
+        "area_cm2": 0.3235962184509845,
+        "cells": 869,
+        "charts": 23,
+        "charts_with_cells": 23,
+        "distance_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "integration_bound_cm2": 0.0015184707646272242,
+        "largest_frame_40": 0.057322620120392284,
+        "outside_other_new_too_cm2": [
+          0.1955820068671257,
+          0.13088061927786063,
+          0.06602938872467691,
+          0.020867417904763437
+        ],
+        "outside_other_new_too_cm2_positive_charts": [
+          23,
+          23,
+          22,
+          22
+        ],
+        "outside_prior_cm2": [
+          0.19634689701194719,
+          0.1314996106115365,
+          0.06674655606498832,
+          0.02119366671525637
+        ],
+        "outside_prior_cm2_positive_charts": [
+          23,
+          23,
+          22,
+          22
+        ],
+        "positive_frames_40": 4,
+        "same_split_cm2": [
+          0.2999718440496675,
+          0.2772432893112372,
+          0.23451498910150095,
+          0.15968993238519427
+        ],
+        "same_split_cm2_positive_charts": [
+          23,
+          23,
+          23,
+          23
+        ],
+        "without_largest_frame_40": 0.00870676860428464
+      },
+      "offer": {
+        "area_cm2": 3.283924264195987,
+        "cells": 8793,
+        "charts": 23,
+        "charts_with_cells": 23,
+        "distance_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "integration_bound_cm2": 0.00484663813461936,
+        "largest_frame_40": 0.7838232190819919,
+        "outside_other_new_too_cm2": [
+          2.1190234664735663,
+          1.5323785089848745,
+          0.825366039208304,
+          0.27585087638498024
+        ],
+        "outside_other_new_too_cm2_positive_charts": [
+          23,
+          23,
+          23,
+          23
+        ],
+        "outside_prior_cm2": [
+          2.128389190974707,
+          1.543496481533995,
+          0.8371186392718615,
+          0.2841916771515133
+        ],
+        "outside_prior_cm2_positive_charts": [
+          23,
+          23,
+          23,
+          23
+        ],
+        "positive_frames_40": 4,
+        "same_split_cm2": [
+          3.0787614969958685,
+          2.880012506474958,
+          2.5028273267908885,
+          1.8078627416113398
+        ],
+        "same_split_cm2_positive_charts": [
+          23,
+          23,
+          23,
+          23
+        ],
+        "without_largest_frame_40": 0.04154282012631216
+      },
+      "selected": {
+        "area_cm2": 0.9437333632546551,
+        "cells": 2539,
+        "charts": 23,
+        "charts_with_cells": 23,
+        "distance_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "integration_bound_cm2": 0.002590327010178641,
+        "largest_frame_40": 0.13715435549884658,
+        "outside_other_new_too_cm2": [
+          0.4905253112169873,
+          0.3240378821950303,
+          0.1564923386120485,
+          0.038610600340032816
+        ],
+        "outside_other_new_too_cm2_positive_charts": [
+          23,
+          23,
+          23,
+          22
+        ],
+        "outside_prior_cm2": [
+          0.49306537683338664,
+          0.3266011168992997,
+          0.15929347493935794,
+          0.0404643834219452
+        ],
+        "outside_prior_cm2_positive_charts": [
+          23,
+          23,
+          23,
+          22
+        ],
+        "positive_frames_40": 4,
+        "same_split_cm2": [
+          0.8737492627835436,
+          0.8057470011084201,
+          0.6779589964451983,
+          0.45029723080539974
+        ],
+        "same_split_cm2_positive_charts": [
+          23,
+          23,
+          23,
+          23
+        ],
+        "without_largest_frame_40": 0.019337983113201923
+      }
+    },
+    "prior_passed": {
+      "conservative": {
+        "area_cm2": 0.8403894152427034,
+        "cells": 2293,
+        "charts": 29,
+        "charts_with_cells": 29,
+        "distance_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "integration_bound_cm2": 0.0024297057262657904,
+        "largest_frame_40": 0.09057297313750935,
+        "outside_other_new_too_cm2": [
+          0.39712456304556126,
+          0.2659003520143453,
+          0.13922576425358957,
+          0.049715558843801064
+        ],
+        "outside_other_new_too_cm2_positive_charts": [
+          29,
+          29,
+          29,
+          25
+        ],
+        "outside_prior_cm2": [
+          0.3998065696491555,
+          0.26799228763879374,
+          0.1413097332405876,
+          0.0512430931152205
+        ],
+        "outside_prior_cm2_positive_charts": [
+          29,
+          29,
+          29,
+          25
+        ],
+        "positive_frames_40": 5,
+        "same_split_cm2": [
+          0.7798764290915448,
+          0.7203060096375896,
+          0.6090612125732724,
+          0.40905758252605356
+        ],
+        "same_split_cm2_positive_charts": [
+          29,
+          29,
+          29,
+          29
+        ],
+        "without_largest_frame_40": 0.048652791116080216
+      },
+      "extra": {
+        "area_cm2": 0.40810884465979236,
+        "cells": 1100,
+        "charts": 29,
+        "charts_with_cells": 29,
+        "distance_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "integration_bound_cm2": 0.0017029107977248352,
+        "largest_frame_40": 0.06370773369415446,
+        "outside_other_new_too_cm2": [
+          0.23903542688911708,
+          0.16104746007316947,
+          0.08183355074977823,
+          0.030380158501620225
+        ],
+        "outside_other_new_too_cm2_positive_charts": [
+          29,
+          29,
+          28,
+          28
+        ],
+        "outside_prior_cm2": [
+          0.23991542284734962,
+          0.16166645140684535,
+          0.08255071809008965,
+          0.03095566570239454
+        ],
+        "outside_prior_cm2_positive_charts": [
+          29,
+          29,
+          28,
+          28
+        ],
+        "positive_frames_40": 5,
+        "same_split_cm2": [
+          0.3788322146234517,
+          0.35086513053749296,
+          0.2981931694452365,
+          0.20497891861192283
+        ],
+        "same_split_cm2_positive_charts": [
+          29,
+          29,
+          29,
+          29
+        ],
+        "without_largest_frame_40": 0.018125817055623772
+      },
+      "offer": {
+        "area_cm2": 4.140450034775281,
+        "cells": 11141,
+        "charts": 29,
+        "charts_with_cells": 29,
+        "distance_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "integration_bound_cm2": 0.00543073132346345,
+        "largest_frame_40": 0.9194877398173971,
+        "outside_other_new_too_cm2": [
+          2.6132659825972953,
+          1.8951780964639127,
+          1.0423151722213333,
+          0.38358973231990423
+        ],
+        "outside_other_new_too_cm2_positive_charts": [
+          29,
+          29,
+          29,
+          29
+        ],
+        "outside_prior_cm2": [
+          2.6257169607962316,
+          1.9081882001693362,
+          1.0551679897604778,
+          0.3931987694500931
+        ],
+        "outside_prior_cm2_positive_charts": [
+          29,
+          29,
+          29,
+          29
+        ],
+        "positive_frames_40": 5,
+        "same_split_cm2": [
+          3.886846259292269,
+          3.6406664730663865,
+          3.173130209285409,
+          2.3073277162974177
+        ],
+        "same_split_cm2_positive_charts": [
+          29,
+          29,
+          29,
+          29
+        ],
+        "without_largest_frame_40": 0.12282743240393645
+      },
+      "selected": {
+        "area_cm2": 1.2484982599024959,
+        "cells": 3393,
+        "charts": 29,
+        "charts_with_cells": 29,
+        "distance_um": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "integration_bound_cm2": 0.0029670482135038872,
+        "largest_frame_40": 0.1542807068316638,
+        "outside_other_new_too_cm2": [
+          0.6361599899346784,
+          0.42694781208751487,
+          0.22105931500336784,
+          0.0800957173454213
+        ],
+        "outside_other_new_too_cm2_positive_charts": [
+          29,
+          29,
+          29,
+          28
+        ],
+        "outside_prior_cm2": [
+          0.6397219924965052,
+          0.42965873904563917,
+          0.22386045133067728,
+          0.08219875881761506
+        ],
+        "outside_prior_cm2_positive_charts": [
+          29,
+          29,
+          29,
+          28
+        ],
+        "positive_frames_40": 5,
+        "same_split_cm2": [
+          1.1587086437149965,
+          1.0711711401750825,
+          0.9072543820185089,
+          0.6140365011379765
+        ],
+        "same_split_cm2_positive_charts": [
+          29,
+          29,
+          29,
+          29
+        ],
+        "without_largest_frame_40": 0.06677860817170406
+      }
+    }
+  }
+}

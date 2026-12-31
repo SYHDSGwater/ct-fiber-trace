@@ -1,0 +1,9 @@
+# Do the cuts also remove shallow penetrations?
+
+The historical predicate is an exact versioned rule for this comparison. It can classify an intersection as grazing if a vertex falls near the plane of the other triangle. While testing motion on the PHerc0814 limit case we found a nonempty residual under a different geometric question.
+
+Use a second test of the same face pairs. For triangles A and B, the origin is in the interior of their three-dimensional difference polytope exactly when their relative interiors meet transversely for nondegenerate faces. Check the distance of the origin to supporting planes on both face normals and all nonzero edge cross-products, in both signs. Keep the pair if every margin exceeds 1e-7 voxel. Here the calculation uses double precision. It is a numerical screen. Coplanarity, shared edges, point contacts, tiny separations, winding and CT fidelity are separate questions. Keep the historical predicate too. Use the union.
+
+Record the plan after checking one moved case, three smaller source cases and the dense source. This is an additional check on the same grids. For all 273 matched inputs and the 42 ordinary additional surfaces, obtain the same old list as before, measure the additional contacts and count which ones survive the previously written masks. A pure cut can only remove original faces. No new penetration is possible with all retained coordinates and the quad definition unchanged. Test the alternative union on contact-bearing cases and analyze both improvements and costs, using the established area and strip objectives. Keep the published comparator on the paired study and the internal simple baseline on additional exports separate. Do not retroactively modify their original results.
+
+The dense obstruction uses exact integers for the selected witnesses. It applies to mathematical penetration, independent of the tolerance of a particular screen.

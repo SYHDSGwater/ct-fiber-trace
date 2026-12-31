@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Surface and XY · Connected Cuts</title>
+<style>
+:root{--paper:#f6f5ef;--navy:#112e30;--sea:#006956;--edge:#cfd8cd;--quiet:#435e5b;--night:#0b1c21;--old:#ffb456;--new:#5bf3ce}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--navy);font:15px/1.45 system-ui,sans-serif}
+header{background:var(--navy);color:white}main,.inner{width:min(94%,1450px);margin:auto}
+.inner,.row,.controls,.bar,.group,.legend{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.inner{min-height:53px;justify-content:space-between;font-size:13px}.inner b{display:flex;gap:10px;align-items:center;font-size:17px;letter-spacing:-.04em}
+.inner small{color:#fad994;font-size:12px}.inner span{color:#bbd6ce}
+h1{font:clamp(26px,3.45vw,51px)/1.08 Georgia,serif;letter-spacing:-.03em;margin:0}h2{font-size:18px;margin:0;letter-spacing:-.03em}
+.row{justify-content:space-between}.title{margin:19px 0 8px}.title p,.quiet{margin:6px 0;color:var(--quiet)}
+button,input{font:inherit;accent-color:var(--sea)}button{border:1px solid #8fae9f;background:#fff;color:var(--navy);cursor:pointer;padding:8px 13px;border-radius:7px;font-size:14px;line-height:1.2;min-height:36px}
+button:hover{background:#e2f0e6}button.on{background:var(--sea);border-color:var(--sea);color:white}button:focus-visible,input:focus-visible,canvas:focus-visible,summary:focus-visible{outline:3px solid #467fe8;outline-offset:3px}
+.group{gap:3px;align-items:center}.group b{font-size:13px;font-weight:550;margin-right:4px}.controls{justify-content:space-between;margin:10px 0}
+#phase button,.depth button{border-radius:2px}.group button:first-of-type{border-radius:7px 2px 2px 7px}.group button:last-child{border-radius:2px 7px 7px 2px}
+#slices{display:flex;align-items:center;gap:8px;min-width:280px;flex:1;max-width:420px}#z{min-width:90px;width:100%}#zText{min-width:77px;font-weight:600}
+code,output,.numeral{font-family:ui-monospace,Consolas,monospace;font-variant-numeric:tabular-nums}
+.chart{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+article{min-width:0;background:white;border-radius:11px;border:1px solid var(--edge);overflow:hidden}
+article .row{padding:10px 16px}article .row p{font-size:13px;color:var(--quiet);margin:2px 0}
+article .code{font-weight:600;font-family:ui-monospace,monospace;font-size:13px}
+.window{background:var(--night);position:relative;overflow:hidden;display:flex;justify-content:center;align-items:center}
+.surface{aspect-ratio:16/11}.surface canvas{width:100%}.axial{border-top:1px solid #7a8a83}.axial canvas{width:min(100%,414px)}
+.wintag{position:absolute;left:9px;top:9px;pointer-events:none;color:white;background:#0b1c21d9;border-radius:3px;font-size:11px;padding:3px 8px;text-transform:uppercase;letter-spacing:.07em}
+canvas{display:block;max-width:100%;cursor:crosshair;touch-action:pan-y}
+.stat{font-size:14px;display:flex;justify-content:space-between;gap:4px;padding:9px 16px;flex-wrap:wrap;color:var(--quiet)}
+.stat strong{color:var(--navy)}
+.bar{margin:8px 0;background:#e2ece4;padding:10px 13px;border-radius:6px;justify-content:space-between;font-size:13px}
+.bar output{font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+#link{flex:1;min-width:350px;min-height:38px;display:flex;align-items:center;justify-content:center}
+@media(max-width:1020px){#link{min-width:260px;min-height:54px}.bar{display:grid;grid-template-columns:minmax(0,1fr) auto}#slices{grid-column:1/3;width:100%;max-width:none;min-width:0}#link{min-width:0;justify-content:flex-start}}
+@media(max-width:420px){#link{min-height:72px}}label{font-size:14px;cursor:pointer;display:inline-flex;align-items:center;gap:4px}
+#stats{display:flex;gap:22px}.number{font-weight:650;letter-spacing:-.035em;font-size:24px;line-height:1.25}.smallcaps{font-size:11px;letter-spacing:.06em;color:var(--quiet);text-transform:uppercase;font-weight:650}
+.legend{font-size:13px;padding:10px 0;justify-content:space-between}.legend i{display:inline-block;background:var(--sea);border-radius:50%;margin-right:5px;width:9px;height:9px}.legend i.b{background:#b66008}
+details{border-top:1px solid var(--edge);padding:12px 0 28px}summary{font-weight:600;cursor:pointer}details p{max-width:89ch}#source{overflow-wrap:anywhere;font-size:13px}
+#failure{background:#ffe9dd;padding:14px}#failure[hidden]{display:none}
+@media(max-width:800px){.inner{gap:4px;padding:9px 0}#scan{order:3;width:100%}.title{margin-top:16px}.number{font-size:21px}
+.title p{font-size:13px}.chart{gap:6px}.chart h2{font-size:15px}.chart .row{padding:8px;display:block}.chart .row p{font-size:11px}.stat{font-size:11px;padding:7px 8px}.wintag{left:4px;top:4px;font-size:9px;padding:2px 4px}
+.bar{gap:6px;font-size:12px}.group b{font-size:12px}.controls,.row{gap:8px}button{font-size:12px;padding:7px 10px}.legend{gap:6px}label{font-size:12px}.inner b{font-size:15px}.inner small{font-size:11px}}
+@media(max-width:475px){.chart .code{font-size:11px}.chart h2{font-size:14px}main,.inner{width:96%}#stats{gap:14px}.number{font-size:18px}.smallcaps{font-size:10px}.legend{font-size:12px}.group{gap:2px}h1{font-size:28px}}
+</style>
+</head>
+<body>
+<header><div class="inner">
+<b><svg width="33" height="29" viewBox="0 0 33 29" fill="none" stroke="#7be3c9" stroke-width="2"><path d="M1 8Q7 1 16 7T32 7M1 15Q7 8 16 14T32 14M1 22Q7 15 16 21T32 21"/></svg>Connected Cuts</b>
+<span id="scan"></span><small>Private CT · Keep local</small>
+</div></header>
+<main>
+<div class="row title"><div><h1 id="headline">Surface and cross-section</h1><p id="caption"></p></div>
+<div id="stats"><div><div class="smallcaps">Change in this window</div><div class="number" id="delta"></div></div><div><div class="smallcaps">Whole export</div><div class="number" id="pp"></div></div></div></div>
+<div class="controls">
+<div class="group" id="phase"><b>Stage</b><button data-phase="0">Cuts only</button><button data-phase="1">After cleanup</button></div>
+<div class="group depth"><b>Surface depth</b><button data-depth="-4">−4</button><button data-depth="0">0</button><button data-depth="4">+4</button></div>
+<label><input type="checkbox" id="original">Original on left</label>
+<label><input type="checkbox" id="curves" checked>Contours</label>
+<label><input type="checkbox" id="markers" checked>Site</label>
+</div>
+<div class="bar">
+<div id="slices"><b>XY</b><button id="prev" aria-label="Previous section">−</button><input type="range" id="z" aria-label="XY section"><button id="next" aria-label="Next section">+</button><output id="zText" for="z"></output></div>
+<output id="link" role="status">Point to a contour to locate the same position in both views.</output>
+<button id="reset">Reset view</button></div>
+<div id="failure" hidden></div>
+<div class="chart">
+<article><div class="row"><div><h2 id="left">Windcheck reference</h2><p id="leftSub">Published mask</p></div><div class="code" id="total0"></div></div>
+<div class="window surface"><canvas id="top0" aria-label="Reference CT surface"></canvas><div class="wintag">Surface</div></div>
+<div class="window axial"><canvas id="ax0" aria-label="XY section of reference"></canvas><div class="wintag">XY</div></div>
+<div class="stat"><span>Window area</span><strong id="a0"></strong></div>
+</article>
+<article><div class="row"><div><h2>Connected Cuts</h2><p id="rightSub">Updated mask</p></div><div class="code" id="total1"></div></div>
+<div class="window surface"><canvas id="top1" aria-label="Proposed CT surface"></canvas><div class="wintag">Surface</div></div>
+<div class="window axial"><canvas id="ax1" aria-label="XY section of alternative"></canvas><div class="wintag">XY</div></div>
+<div class="stat"><span>Window area</span><strong id="a1"></strong></div>
+</article></div>
+<div class="legend"><span><i class="b"></i>Left contour &nbsp; <i></i>Right contour</span><span id="explain"></span><span id="position"></span></div>
+<details><summary>How to inspect this patch</summary>
+<p>The same input triangles supply every intensity value on both surface panels. An omission removes a complete quad from view. Empty blue-black regions mark missing data, unavailable scan samples or removed geometry. Both panels use one fixed linear CT window. Zoom with the browser for details.</p>
+<p>The two XY panels use the same slice. A colored line follows the intersection of that plane with a retained triangle inside this chart window. Only contours for the displayed patch are shown. On the surface, a line fades where it leaves the XY frame. Point at a line to find its counterpart. Click to pin or clear a marker. Overlapping curves can represent different parts of the surface.</p>
+<p>The center box marks the selected quad. Its midpoint projects into XY at the center slice. Surface depth offsets are in voxels along each triangle's oriented normal. Moving through them changes the CT samples, with the same contours at depth zero as a fixed reference. The physical scale bar applies to XY. The original surface grid is not an isometric flattening.</p>
+<p>Area is the sum over complete eligible quads. The slide through CT is for visual review. Neither higher coverage nor a crossing test demonstrates sheet identity or readability. The 64 by 44 quad field was positioned using geometry before inspecting these images.</p>
+<p id="source"></p></details>
+</main>
+<script>
+"use strict";
+const D=__PAYLOAD__;
+const $=id=>document.getElementById(id), width=D.cols*D.ppq, height=D.rows*D.ppq;
+const colors=['#ffb454','#59f8d6'], canvas=[[$('top0'),$('ax0')],[$('top1'),$('ax1')]];
+const state={phase:D.phase,depth:0,hover:null,pin:false}, range=$('z'), center=D.slices.findIndex(s=>s.z===D.selected_z);
+const img=async src=>{const image=new Image();image.src=src;await image.decode();return image};
+const frame=(k)=>D.levels.find(x=>x.depth===k);
+const layers=()=>[$('original').checked?0:1+2*state.phase,2+2*state.phase];
+const section=()=>D.slices[+range.value];
+const pct=x=>(x*100).toFixed(3)+'%', integer=x=>x.toLocaleString('en-US');
+function change(v,unit,d=2){return (v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(d)+' '+unit}
+function label(k,field){
+  for(const b of document.querySelectorAll('[data-'+k+']')){
+    const on=+b.dataset[k]===state[field];b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);
+  }
+}
+function scene(){
+ const [a,b]=layers(),s=section();
+ label('depth','depth');label('phase','phase');
+ $('zText').value='z '+s.z;$('prev').disabled=+range.value===0;$('next').disabled=+range.value===D.slices.length-1;
+ $('delta').textContent=change(D.local[b].mm2-D.local[a].mm2,'mm²');
+ $('pp').textContent=change(100*(D.totals[b]-D.totals[a]),'pp',3);
+ $('left').textContent=a?'Windcheck reference':'Original input';
+ $('leftSub').textContent=a?('Published cut'+(state.phase?' and cleanup':'')):'Before cuts or cleanup';
+ $('rightSub').textContent='Alternative cut'+(state.phase?' and cleanup':'');
+ $('top0').setAttribute('aria-label',$('left').textContent+' CT surface');
+ $('explain').textContent=state.depth===0?'Lines refer to the original surface at zero depth.':'Offsets change the sampled CT only. Curves stay at depth zero.';
+ $('position').textContent='Site at row '+(D.v0+D.point[1])+' · column '+(D.u0+D.point[0]);
+ [a,b].forEach((k,i)=>{
+   $('total'+i).textContent=pct(D.totals[k])+' kept';
+   $('a'+i).textContent=D.local[k].mm2.toFixed(2)+' mm² · '+integer(D.local[k].quads)+' quads';
+   render(i,k);
+ });
+ const h=state.hover;
+ if(!h){
+    $('link').textContent='Point to a contour to locate the same position in both views.';
+ }else{
+    const xy=[D.origin[0]+h.xy[0]-.5,D.origin[1]+h.xy[1]-.5];
+    $('link').textContent=(state.pin?'Pinned · ':'')+'XY '+xy.map(x=>x.toFixed(1)).join(', ')+' · grid '+(h.uv[1]/D.ppq+D.v0).toFixed(2)+', '+(h.uv[0]/D.ppq+D.u0).toFixed(2);
+ }
+}
+function line(ctx,xy,size,color,fade){
+  ctx.save();ctx.lineWidth=size;ctx.strokeStyle=color;ctx.globalAlpha=fade;ctx.beginPath();
+  ctx.moveTo(xy[0],xy[1]);ctx.lineTo(xy[2],xy[3]);ctx.stroke();ctx.restore();
+}
+function marker(ctx,x,y,r,square=false,shade='#fff'){
+  ctx.beginPath();if(square)ctx.rect(x-r,y-r,2*r,2*r);else ctx.arc(x,y,r,0,Math.PI*2);
+  ctx.strokeStyle='#0a2126';ctx.lineWidth=5;ctx.stroke();
+  ctx.strokeStyle=shade;ctx.lineWidth=2;ctx.stroke();
+}
+function render(n,k){
+ const [top,ax]=canvas[n],c=top.getContext('2d'),a=ax.getContext('2d');
+ const depth=frame(state.depth),s=section(),bit=1<<k;
+ c.clearRect(0,0,width,height);c.drawImage(depth.pixels,0,0);
+ for(let j=0;j<D.rows;j++)for(let i=0;i<D.cols;i++)if(!(D.flags[j][i]&bit)){
+   c.clearRect(i*D.ppq,j*D.ppq,D.ppq,D.ppq);
+ }
+ a.drawImage(s.pixels,0,0);
+ if($('curves').checked){
+   for(const seg of s.lines){
+     if(!(seg[0]&bit))continue;
+     const xy=seg.slice(1,5),uv=seg.slice(5,9);
+     const within=xy.every(z=>z>=0&&z<=D.size);
+     for(const [ctx,p,weight,opacity]of[[a,xy,1.8,1.],[c,uv,3,within?1.:.42]]){
+       line(ctx,p,weight+2,'#071c21',.72*opacity);
+       line(ctx,p,weight,colors[n],opacity);
+     }
+   }
+ }
+ if($('markers').checked){
+   const [x,y]=D.point;
+   marker(c,(x+.5)*D.ppq,(y+.5)*D.ppq,D.ppq*.66,true);
+   if(s.z===D.selected_z)marker(a,D.center[0]-D.origin[0]+.5,D.center[1]-D.origin[1]+.5,8);
+ }
+ a.fillStyle='#081d20cf';a.fillRect(12,D.size-37,500/D.pitch+90,25);
+ a.fillStyle='#fff';a.fillRect(21,D.size-26,500/D.pitch,3);a.font='bold 15px system-ui';a.fillText('500 µm',30+500/D.pitch,D.size-19);
+ const h=state.hover;
+ if(h){
+   marker(c,...h.uv,11,false,'#ffef6e');
+   if(h.xy.every(x=>x>=0&&x<D.size))marker(a,...h.xy,7,false,'#ffef6e');
+ }
+}
+function hit(e,index,isAxial){
+ const elem=canvas[index][isAxial],r=elem.getBoundingClientRect();
+ const xx=(e.clientX-r.left)*elem.width/r.width,yy=(e.clientY-r.top)*elem.height/r.height;
+ const k=layers()[index],w=1<<k;
+ let best=null,dist=(Math.max(12,Math.min(r.width*.085,25))*elem.width/r.width)**2;
+ if(!$('curves').checked)return null;
+ for(const seg of section().lines){
+   if(!(seg[0]&w))continue;
+   const start=isAxial?1:5;
+   const px=seg[start],py=seg[start+1],dx=seg[start+2]-px,dy=seg[start+3]-py;
+   const t=Math.max(0,Math.min(1,((xx-px)*dx+(yy-py)*dy)/(dx*dx+dy*dy||1)));
+   const offset=(xx-(px+dx*t))**2+(yy-(py+dy*t))**2;
+   if(offset>=dist)continue;
+   const sample=i=>[seg[i]*(1-t)+seg[i+2]*t,seg[i+1]*(1-t)+seg[i+3]*t];
+   const xy=sample(1);
+   if(xy.some(x=>x<0||x>D.size))continue;
+   dist=offset;best={xy,uv:sample(5)};
+ }
+ return best;
+}
+function resetLink(){state.pin=false;state.hover=null;scene()}
+function setup(){
+ range.min=0;range.max=D.slices.length-1;range.step=1;range.value=center;
+ $('scan').textContent=D.scan+' · '+D.stamp+' · '+D.pitch+' µm';
+ $('headline').textContent=D.study;
+ $('caption').textContent='64 × 44 quads · Matched CT samples and '+D.slices.length+' cross-sections';
+ $('source').textContent=D.segment+' · '+D.method+'. CT display range '+D.linear.map(x=>x.toFixed(1)).join(' to ')+'. '+D.n_tiles+' source chunks. '+D.levels[1].outside+' unavailable surface samples at depth zero. See the accompanying source.json for provenance.';
+ for(const b of document.querySelectorAll('[data-phase]')) b.onclick=()=>{state.phase=+b.dataset.phase;resetLink()};
+ for(const b of document.querySelectorAll('[data-depth]')) b.onclick=()=>{state.depth=+b.dataset.depth;scene()};
+ for(const id of ['original','curves','markers'])$(id).onchange=resetLink;
+ range.oninput=resetLink;
+ $('prev').onclick=()=>{range.stepDown();resetLink()};
+ $('next').onclick=()=>{range.stepUp();resetLink()};
+ $('reset').onclick=()=>{range.value=center;state.phase=D.phase;state.depth=0;$('original').checked=false;$('markers').checked=$('curves').checked=true;resetLink()};
+ window.addEventListener('keydown',e=>{if(e.key==='Escape')resetLink()});
+ let repaint=0;function soon(){if(repaint)return;repaint=requestAnimationFrame(()=>{repaint=0;scene()})}
+ canvas.forEach((pair,i)=>pair.forEach((el,k)=>{
+   el.width=k?D.size:width;el.height=k?D.size:height;
+   el.onpointermove=e=>{if(!state.pin&&e.pointerType!=='touch'){
+      const cursor=hit(e,i,k);if(cursor||state.hover){state.hover=cursor;soon()}
+   }};
+   el.onpointerleave=()=>{if(!state.pin&&state.hover){state.hover=null;soon()}};
+   el.onclick=e=>{if(state.pin){resetLink();return}state.hover=hit(e,i,k);state.pin=!!state.hover;scene()};
+ }));
+ scene();
+}
+Promise.all([...D.levels,...D.slices].map(async p=>{p.pixels=await img(p.view)})).then(setup).catch(err=>{
+ const out=$('failure');out.textContent='This local file could not be decoded. '+String(err);out.hidden=false;
+});
+</script>
+</body></html>

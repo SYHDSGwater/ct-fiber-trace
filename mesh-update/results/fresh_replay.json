@@ -1,0 +1,162 @@
+{
+  "cap": {
+    "baseline_pairs": 15,
+    "changed_support": 0,
+    "checked_roundtrips": 48,
+    "corrected": 29,
+    "delta_quads": 0,
+    "different_input_quad_totals": 0,
+    "kept": 5872381,
+    "max_shift": 0.21335446285374626,
+    "mean_shift": 4.7507702730458825e-06,
+    "n": 48,
+    "new_close_pairs": 0,
+    "positions_different": 97779,
+    "remaining_intersections": 0,
+    "sites": 5993520,
+    "windows_corrected": 27,
+    "windows_kept": 5872381
+  },
+  "free": {
+    "baseline_pairs": 15,
+    "changed_support": 0,
+    "checked_roundtrips": 48,
+    "corrected": 30,
+    "delta_quads": 0,
+    "different_input_quad_totals": 0,
+    "kept": 5958403,
+    "max_shift": 0.34341557447510807,
+    "mean_shift": 4.7841422802091965e-06,
+    "n": 48,
+    "new_close_pairs": 0,
+    "positions_different": 96548,
+    "remaining_intersections": 0,
+    "sites": 5993520,
+    "windows_corrected": 27,
+    "windows_kept": 5958403
+  },
+  "index": {
+    "max_plane_shift": 0.0003703987418697755,
+    "max_truth_shift": 0.0,
+    "moved_cell_assignment": 2,
+    "total": 1009014,
+    "unchanged_groups": true
+  },
+  "positions": {
+    "far_fibers": {
+      "band": {
+        "fraction_6_pct": 85.0,
+        "mean_cap24": 3.4257299150454275
+      },
+      "capped": {
+        "fraction_6_pct": 85.0,
+        "mean_cap24": 3.4257299150454275
+      },
+      "checked": {
+        "fraction_6_pct": 85.0,
+        "mean_cap24": 3.4257299150454275
+      },
+      "groups": 2,
+      "max_mean_delta": 8.70144769171688e-06,
+      "max_six_point_delta": 0.0,
+      "original": {
+        "fraction_6_pct": 77.5,
+        "mean_cap24": 3.272339640148567
+      },
+      "sites": 20,
+      "windows": 3
+    },
+    "far_patches": {
+      "band": {
+        "fraction_6_pct": 93.38369963369964,
+        "mean_cap24": 2.561409296270081
+      },
+      "capped": {
+        "fraction_6_pct": 93.25778388278388,
+        "mean_cap24": 2.56600268908609
+      },
+      "checked": {
+        "fraction_6_pct": 93.38369963369964,
+        "mean_cap24": 2.5609095081327506
+      },
+      "groups": 21,
+      "max_mean_delta": 9.148441399986496e-07,
+      "max_six_point_delta": 0.0,
+      "original": {
+        "fraction_6_pct": 89.68635531135531,
+        "mean_cap24": 3.0258700001247587
+      },
+      "sites": 4368,
+      "windows": 14
+    },
+    "near_fibers": {
+      "band": {
+        "fraction_6_pct": 82.63157894736842,
+        "mean_cap24": 3.6100718169667925
+      },
+      "capped": {
+        "fraction_6_pct": 82.10526315789474,
+        "mean_cap24": 3.660805436019247
+      },
+      "checked": {
+        "fraction_6_pct": 82.63157894736842,
+        "mean_cap24": 3.630050987645302
+      },
+      "groups": 2,
+      "max_mean_delta": 4.8951486979476044e-06,
+      "max_six_point_delta": 0.0,
+      "original": {
+        "fraction_6_pct": 84.73684210526315,
+        "mean_cap24": 4.017093870898615
+      },
+      "sites": 95,
+      "windows": 3
+    },
+    "near_lines": {
+      "band": {
+        "fraction_6_pct": 81.60823594880357,
+        "mean_cap24": 3.695400571174975
+      },
+      "capped": {
+        "fraction_6_pct": 81.47309007075285,
+        "mean_cap24": 3.7109305741758676
+      },
+      "checked": {
+        "fraction_6_pct": 81.59631131250497,
+        "mean_cap24": 3.697136761574457
+      },
+      "groups": 21,
+      "max_mean_delta": 1.1365666279239406e-06,
+      "max_six_point_delta": 0.0,
+      "original": {
+        "fraction_6_pct": 73.40806105413785,
+        "mean_cap24": 4.4846513433412065
+      },
+      "sites": 12579,
+      "windows": 4
+    },
+    "near_patches": {
+      "band": {
+        "fraction_6_pct": 89.81713426853707,
+        "mean_cap24": 2.8396878451073895
+      },
+      "capped": {
+        "fraction_6_pct": 89.84218436873748,
+        "mean_cap24": 2.840763901045988
+      },
+      "checked": {
+        "fraction_6_pct": 89.84218436873748,
+        "mean_cap24": 2.8387933155794918
+      },
+      "groups": 19,
+      "max_mean_delta": 2.3620061293527783e-06,
+      "max_six_point_delta": 0.0,
+      "original": {
+        "fraction_6_pct": 86.68587174348697,
+        "mean_cap24": 3.019796218576758
+      },
+      "sites": 3992,
+      "windows": 7
+    }
+  }
+}

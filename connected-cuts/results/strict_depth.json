@@ -1,0 +1,398 @@
+{
+  "bench": {
+    "affected": 132,
+    "area": {
+      "changed_cells": 61598,
+      "different_masks": 115,
+      "edge_min_core": {
+        "base": 0.9806911753587747,
+        "candidate": 0.993024513511389,
+        "previous": 0.9930363598428111,
+        "vs_previous": [
+          23,
+          168,
+          82
+        ],
+        "vs_reference": [
+          76,
+          149,
+          48
+        ]
+      },
+      "existing_failures": 105,
+      "fail_count": 3,
+      "largest_retained": {
+        "base": 0.993604126537585,
+        "candidate": 0.9939117285880824,
+        "previous": 0.9939217681230286,
+        "vs_previous": [
+          21,
+          164,
+          88
+        ],
+        "vs_reference": [
+          69,
+          149,
+          55
+        ]
+      },
+      "min_core": {
+        "base": 0.9819349394588581,
+        "candidate": 0.995067046832703,
+        "previous": 0.9950488576132719,
+        "vs_previous": [
+          20,
+          166,
+          87
+        ],
+        "vs_reference": [
+          72,
+          149,
+          52
+        ]
+      },
+      "newly_failed": 0,
+      "newly_passing": 0,
+      "original_passes": 271,
+      "passes": 271,
+      "remaining_coplanar": 642,
+      "remaining_grazes": 1908,
+      "remaining_pairs": 6200,
+      "remaining_transverse_and_depth": 0,
+      "removed": 222607,
+      "retained": {
+        "base": 0.9945749281625234,
+        "candidate": 0.9946547261377036,
+        "previous": 0.9946934620585085,
+        "vs_previous": [
+          7,
+          164,
+          102
+        ],
+        "vs_reference": [
+          82,
+          149,
+          42
+        ]
+      },
+      "trim3": {
+        "base": 0.9048361291162882,
+        "candidate": 0.905510172600879,
+        "previous": 0.9055819106079261,
+        "vs_previous": [
+          35,
+          171,
+          67
+        ],
+        "vs_reference": [
+          88,
+          148,
+          37
+        ]
+      }
+    },
+    "formerly_empty": 0,
+    "n": 273,
+    "ref": {
+      "existing_failures": 107,
+      "original_passes": 267,
+      "remaining_pairs": 6160
+    },
+    "seconds": 428.67738078100956,
+    "strip": {
+      "changed_cells": 74844,
+      "different_masks": 114,
+      "edge_min_core": {
+        "base": 0.9806911753587747,
+        "candidate": 0.9929134774649377,
+        "previous": 0.9929155089976637,
+        "vs_previous": [
+          27,
+          169,
+          77
+        ],
+        "vs_reference": [
+          30,
+          122,
+          121
+        ]
+      },
+      "existing_failures": 106,
+      "fail_count": 3,
+      "largest_retained": {
+        "base": 0.993604126537585,
+        "candidate": 0.993831258412988,
+        "previous": 0.9938241566337191,
+        "vs_previous": [
+          23,
+          165,
+          85
+        ],
+        "vs_reference": [
+          23,
+          122,
+          128
+        ]
+      },
+      "min_core": {
+        "base": 0.9819349394588581,
+        "candidate": 0.9949572919769335,
+        "previous": 0.9949254803574243,
+        "vs_previous": [
+          23,
+          167,
+          83
+        ],
+        "vs_reference": [
+          25,
+          122,
+          126
+        ]
+      },
+      "newly_failed": 0,
+      "newly_passing": 0,
+      "original_passes": 271,
+      "passes": 271,
+      "remaining_coplanar": 633,
+      "remaining_grazes": 1853,
+      "remaining_pairs": 5800,
+      "remaining_transverse_and_depth": 0,
+      "removed": 222423,
+      "retained": {
+        "base": 0.9945749281625234,
+        "candidate": 0.9946332395481902,
+        "previous": 0.9946715504579794,
+        "vs_previous": [
+          10,
+          165,
+          98
+        ],
+        "vs_reference": [
+          44,
+          122,
+          107
+        ]
+      },
+      "trim3": {
+        "base": 0.9048361291162882,
+        "candidate": 0.9062322914170098,
+        "previous": 0.9063858844885371,
+        "vs_previous": [
+          36,
+          175,
+          62
+        ],
+        "vs_reference": [
+          148,
+          120,
+          5
+        ]
+      }
+    },
+    "total_depth_faces": 5469447,
+    "total_historical": 1636306,
+    "total_historical_only": 0,
+    "total_strict_only": 27613,
+    "total_triangle_records": 5186297,
+    "total_union": 1663919,
+    "unique_rechecks": 411
+  },
+  "extra": {
+    "affected": 31,
+    "area": {
+      "changed_cells": 22556,
+      "different_masks": 29,
+      "edge_min_core": {
+        "base": 0.9605633413687504,
+        "candidate": 0.968268140513941,
+        "previous": 0.9683891654035024,
+        "vs_previous": [
+          3,
+          15,
+          24
+        ],
+        "vs_reference": [
+          24,
+          12,
+          6
+        ]
+      },
+      "existing_failures": 29,
+      "fail_count": 9,
+      "largest_retained": {
+        "base": 0.9934472109114382,
+        "candidate": 0.9935151235994858,
+        "previous": 0.9935421492503121,
+        "vs_previous": [
+          6,
+          13,
+          23
+        ],
+        "vs_reference": [
+          27,
+          11,
+          4
+        ]
+      },
+      "min_core": {
+        "base": 0.9627522935869214,
+        "candidate": 0.9740869826622555,
+        "previous": 0.9746900907883859,
+        "vs_previous": [
+          5,
+          15,
+          22
+        ],
+        "vs_reference": [
+          26,
+          12,
+          4
+        ]
+      },
+      "newly_failed": 0,
+      "newly_passing": 0,
+      "original_passes": 40,
+      "passes": 40,
+      "remaining_coplanar": 18425,
+      "remaining_grazes": 92987,
+      "remaining_pairs": 13997,
+      "remaining_transverse_and_depth": 0,
+      "removed": 109372,
+      "retained": {
+        "base": 0.9939509751892743,
+        "candidate": 0.9940594479902062,
+        "previous": 0.9940896940344449,
+        "vs_previous": [
+          1,
+          13,
+          28
+        ],
+        "vs_reference": [
+          31,
+          11,
+          0
+        ]
+      },
+      "trim3": {
+        "base": 0.678761927694102,
+        "candidate": 0.6790436388347667,
+        "previous": 0.6790839619294736,
+        "vs_previous": [
+          7,
+          13,
+          22
+        ],
+        "vs_reference": [
+          23,
+          11,
+          8
+        ]
+      }
+    },
+    "formerly_empty": 0,
+    "n": 42,
+    "ref": {
+      "existing_failures": 30,
+      "original_passes": 39,
+      "remaining_pairs": 13832
+    },
+    "seconds": 185.19099084000663,
+    "strip": {
+      "changed_cells": 27792,
+      "different_masks": 29,
+      "edge_min_core": {
+        "base": 0.9605633413687504,
+        "candidate": 0.9686132527717216,
+        "previous": 0.9687226464291593,
+        "vs_previous": [
+          7,
+          15,
+          20
+        ],
+        "vs_reference": [
+          12,
+          12,
+          18
+        ]
+      },
+      "existing_failures": 29,
+      "fail_count": 9,
+      "largest_retained": {
+        "base": 0.9934472109114382,
+        "candidate": 0.9933803421749863,
+        "previous": 0.9933841033995007,
+        "vs_previous": [
+          7,
+          13,
+          22
+        ],
+        "vs_reference": [
+          11,
+          11,
+          20
+        ]
+      },
+      "min_core": {
+        "base": 0.9627522935869214,
+        "candidate": 0.9744302945122625,
+        "previous": 0.9751885563430701,
+        "vs_previous": [
+          7,
+          15,
+          20
+        ],
+        "vs_reference": [
+          12,
+          12,
+          18
+        ]
+      },
+      "newly_failed": 0,
+      "newly_passing": 0,
+      "original_passes": 40,
+      "passes": 40,
+      "remaining_coplanar": 18420,
+      "remaining_grazes": 93372,
+      "remaining_pairs": 13824,
+      "remaining_transverse_and_depth": 0,
+      "removed": 109462,
+      "retained": {
+        "base": 0.9939509751892743,
+        "candidate": 0.9940114240161931,
+        "previous": 0.9940390770299696,
+        "vs_previous": [
+          3,
+          13,
+          26
+        ],
+        "vs_reference": [
+          29,
+          11,
+          2
+        ]
+      },
+      "trim3": {
+        "base": 0.678761927694102,
+        "candidate": 0.6804310425554106,
+        "previous": 0.6805032018063962,
+        "vs_previous": [
+          7,
+          13,
+          22
+        ],
+        "vs_reference": [
+          30,
+          11,
+          1
+        ]
+      }
+    },
+    "total_depth_faces": 2366687,
+    "total_historical": 750979,
+    "total_historical_only": 0,
+    "total_strict_only": 21234,
+    "total_triangle_records": 2240874,
+    "total_union": 772213,
+    "unique_rechecks": 73
+  }
+}

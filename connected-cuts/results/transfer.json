@@ -1,0 +1,747 @@
+{
+  "audit": {
+    "differences": [
+      0,
+      0,
+      11,
+      24,
+      62,
+      103,
+      246
+    ],
+    "exact": 2,
+    "frozen_pass": 1,
+    "historical_pass": 1,
+    "matches_core": 7,
+    "n": 7,
+    "peak_absolute_pp": {
+      "min_core": 7.628761393272033,
+      "retained": 0.07609896921835224,
+      "trim3": 0.01215016815322989
+    },
+    "total_seconds": 884.7381485070036
+  },
+  "decisions": {
+    "exact_optimal": 7696,
+    "greedy_feasible": 1374,
+    "lp_improved": 37
+  },
+  "dirty": {
+    "area": {
+      "largest_retained": {
+        "best_pp": 0.06818765227171175,
+        "beyond_a_tenth_pp": [
+          0,
+          1
+        ],
+        "candidate": 0.9935065304346901,
+        "count": [
+          25,
+          4,
+          3
+        ],
+        "delta_pp": 0.008275360764344443,
+        "reference": 0.9934237768270465,
+        "worst_pp": -0.17477200613154054
+      },
+      "min_core": {
+        "best_pp": 31.064407595129396,
+        "beyond_a_tenth_pp": [
+          3,
+          1
+        ],
+        "candidate": 0.9667807441597562,
+        "count": [
+          24,
+          5,
+          3
+        ],
+        "delta_pp": 1.6049293808350455,
+        "reference": 0.9507314503514057,
+        "worst_pp": -0.10753316893435949
+      },
+      "passes": 30,
+      "regressions": 0,
+      "rescued": 1,
+      "retained": {
+        "best_pp": 0.11059741039537441,
+        "beyond_a_tenth_pp": [
+          1,
+          0
+        ],
+        "candidate": 0.994057095247849,
+        "count": [
+          28,
+          4,
+          0
+        ],
+        "delta_pp": 0.012240139500143334,
+        "reference": 0.9939346938528476,
+        "worst_pp": -2.220446049250313e-14
+      },
+      "trim3": {
+        "best_pp": 0.25786350055052587,
+        "beyond_a_tenth_pp": [
+          5,
+          0
+        ],
+        "candidate": 0.6776544999870721,
+        "count": [
+          23,
+          4,
+          5
+        ],
+        "delta_pp": 0.030543895037309816,
+        "reference": 0.6773490610366989,
+        "worst_pp": -0.014150318415406815
+      }
+    },
+    "frozen_core_pass": 29,
+    "frozen_fallback": 0,
+    "inputs_with_contacts": 32,
+    "n": 32,
+    "simple": {
+      "largest_retained": {
+        "best_pp": 0.006319952730093892,
+        "beyond_a_tenth_pp": [
+          0,
+          0
+        ],
+        "candidate": 0.9934110684554721,
+        "count": [
+          5,
+          1,
+          26
+        ],
+        "delta_pp": -0.0012708371574472843,
+        "reference": 0.9934237768270465,
+        "worst_pp": -0.01760381211305395
+      },
+      "min_core": {
+        "best_pp": 0.9903138035299852,
+        "beyond_a_tenth_pp": [
+          2,
+          0
+        ],
+        "candidate": 0.9511123853328343,
+        "count": [
+          5,
+          2,
+          25
+        ],
+        "delta_pp": 0.03809349814285156,
+        "reference": 0.9507314503514057,
+        "worst_pp": -0.051670543683679515
+      },
+      "passes": 29,
+      "regressions": 0,
+      "rescued": 0,
+      "retained": {
+        "best_pp": -1.1102230246251565e-14,
+        "beyond_a_tenth_pp": [
+          0,
+          0
+        ],
+        "candidate": 0.9939176112872925,
+        "count": [
+          0,
+          1,
+          31
+        ],
+        "delta_pp": -0.0017082565555169226,
+        "reference": 0.9939346938528476,
+        "worst_pp": -0.020883753699252328
+      },
+      "trim3": {
+        "best_pp": 0.051910842973623694,
+        "beyond_a_tenth_pp": [
+          0,
+          0
+        ],
+        "candidate": 0.6773306895449565,
+        "count": [
+          16,
+          1,
+          15
+        ],
+        "delta_pp": -0.00183714917424417,
+        "reference": 0.6773490610366989,
+        "worst_pp": -0.03701975005462321
+      }
+    },
+    "strip": {
+      "largest_retained": {
+        "best_pp": 0.014298972644477548,
+        "beyond_a_tenth_pp": [
+          0,
+          0
+        ],
+        "candidate": 0.9933476128687774,
+        "count": [
+          11,
+          1,
+          20
+        ],
+        "delta_pp": -0.007616395826916863,
+        "reference": 0.9934237768270465,
+        "worst_pp": -0.09798669726611697
+      },
+      "min_core": {
+        "best_pp": 31.064407595129396,
+        "beyond_a_tenth_pp": [
+          4,
+          0
+        ],
+        "candidate": 0.9674349802002796,
+        "count": [
+          13,
+          2,
+          17
+        ],
+        "delta_pp": 1.6703529848873881,
+        "reference": 0.9507314503514057,
+        "worst_pp": -0.09293339734032235
+      },
+      "passes": 30,
+      "regressions": 0,
+      "rescued": 1,
+      "retained": {
+        "best_pp": 0.0934596416478306,
+        "beyond_a_tenth_pp": [
+          0,
+          0
+        ],
+        "candidate": 0.9940061990610545,
+        "count": [
+          27,
+          1,
+          4
+        ],
+        "delta_pp": 0.007150520820693268,
+        "reference": 0.9939346938528476,
+        "worst_pp": -0.023401237586062607
+      },
+      "trim3": {
+        "best_pp": 1.1623801559316416,
+        "beyond_a_tenth_pp": [
+          18,
+          0
+        ],
+        "candidate": 0.6790815678001703,
+        "count": [
+          31,
+          1,
+          0
+        ],
+        "delta_pp": 0.17325067634714086,
+        "reference": 0.6773490610366989,
+        "worst_pp": -4.107825191113079e-13
+      }
+    },
+    "timings": {
+      "maximum": 244.3055001440007,
+      "median": 141.86760718499954,
+      "total": 4302.924182562992
+    },
+    "union_area": {
+      "largest_retained": {
+        "best_pp": 0.056808994123380696,
+        "beyond_a_tenth_pp": [
+          0,
+          0
+        ],
+        "candidate": 0.9934793557216277,
+        "count": [
+          23,
+          3,
+          6
+        ],
+        "delta_pp": 0.005557889458094904,
+        "reference": 0.9934237768270465,
+        "worst_pp": -0.0348594067179131
+      },
+      "min_core": {
+        "best_pp": 31.064407595129396,
+        "beyond_a_tenth_pp": [
+          3,
+          1
+        ],
+        "candidate": 0.9659891647442103,
+        "count": [
+          22,
+          4,
+          6
+        ],
+        "delta_pp": 1.5257714392804493,
+        "reference": 0.9507314503514057,
+        "worst_pp": -2.5968926451225727
+      },
+      "passes": 30,
+      "regressions": 0,
+      "rescued": 1,
+      "retained": {
+        "best_pp": 0.09216596618968342,
+        "beyond_a_tenth_pp": [
+          0,
+          0
+        ],
+        "candidate": 0.994026682379025,
+        "count": [
+          28,
+          3,
+          1
+        ],
+        "delta_pp": 0.00919885261775913,
+        "reference": 0.9939346938528476,
+        "worst_pp": -0.0020817631983138796
+      },
+      "trim3": {
+        "best_pp": 0.21995480708659754,
+        "beyond_a_tenth_pp": [
+          3,
+          0
+        ],
+        "candidate": 0.6776139544869658,
+        "count": [
+          20,
+          3,
+          9
+        ],
+        "delta_pp": 0.02648934502668258,
+        "reference": 0.6773490610366989,
+        "worst_pp": -0.034401590283494876
+      }
+    },
+    "union_strip": {
+      "largest_retained": {
+        "best_pp": 0.011606951568110535,
+        "beyond_a_tenth_pp": [
+          0,
+          1
+        ],
+        "candidate": 0.9933438308989149,
+        "count": [
+          7,
+          1,
+          24
+        ],
+        "delta_pp": -0.007994592813171308,
+        "reference": 0.9934237768270465,
+        "worst_pp": -0.10272885042321711
+      },
+      "min_core": {
+        "best_pp": 31.064407595129396,
+        "beyond_a_tenth_pp": [
+          3,
+          1
+        ],
+        "candidate": 0.9664397615473446,
+        "count": [
+          10,
+          2,
+          20
+        ],
+        "delta_pp": 1.570831119593882,
+        "reference": 0.9507314503514057,
+        "worst_pp": -0.7111635483825096
+      },
+      "passes": 30,
+      "regressions": 0,
+      "rescued": 1,
+      "retained": {
+        "best_pp": 0.07355638402148923,
+        "beyond_a_tenth_pp": [
+          0,
+          0
+        ],
+        "candidate": 0.9939783935247691,
+        "count": [
+          21,
+          1,
+          10
+        ],
+        "delta_pp": 0.00436996719215479,
+        "reference": 0.9939346938528476,
+        "worst_pp": -0.01155214247253733
+      },
+      "trim3": {
+        "best_pp": 0.6918612422153414,
+        "beyond_a_tenth_pp": [
+          17,
+          0
+        ],
+        "candidate": 0.6790090105488039,
+        "count": [
+          30,
+          1,
+          1
+        ],
+        "delta_pp": 0.1659949512104957,
+        "reference": 0.6773490610366989,
+        "worst_pp": -0.011669997356222872
+      }
+    }
+  },
+  "extra": {
+    "area": {
+      "largest_retained": {
+        "best_pp": 0.06818765227171175,
+        "beyond_a_tenth_pp": [
+          0,
+          1
+        ],
+        "candidate": 0.9935421492503121,
+        "count": [
+          25,
+          14,
+          3
+        ],
+        "delta_pp": 0.00822996768960892,
+        "reference": 0.9934598495734159,
+        "worst_pp": -0.17477200613154054
+      },
+      "min_core": {
+        "best_pp": 31.064407595129396,
+        "beyond_a_tenth_pp": [
+          3,
+          1
+        ],
+        "candidate": 0.9746900907883859,
+        "count": [
+          24,
+          15,
+          3
+        ],
+        "delta_pp": 1.2228033377790823,
+        "reference": 0.9624620574105949,
+        "worst_pp": -0.10753316893435949
+      },
+      "passes": 40,
+      "regressions": 0,
+      "rescued": 1,
+      "retained": {
+        "best_pp": 0.11059741039537441,
+        "beyond_a_tenth_pp": [
+          1,
+          0
+        ],
+        "candidate": 0.9940896940344449,
+        "count": [
+          28,
+          14,
+          0
+        ],
+        "delta_pp": 0.012172998310420605,
+        "reference": 0.9939679640513405,
+        "worst_pp": -4.440892098500626e-14
+      },
+      "trim3": {
+        "best_pp": 0.25786350055052587,
+        "beyond_a_tenth_pp": [
+          5,
+          0
+        ],
+        "candidate": 0.6790839619294736,
+        "count": [
+          23,
+          14,
+          5
+        ],
+        "delta_pp": 0.030376351730180436,
+        "reference": 0.6787801984121719,
+        "worst_pp": -0.014150318415406815
+      }
+    },
+    "frozen_core_pass": 39,
+    "frozen_fallback": 0,
+    "inputs_with_contacts": 32,
+    "n": 42,
+    "simple": {
+      "largest_retained": {
+        "best_pp": 0.006319952730093892,
+        "beyond_a_tenth_pp": [
+          0,
+          0
+        ],
+        "candidate": 0.9934472109114382,
+        "count": [
+          5,
+          11,
+          26
+        ],
+        "delta_pp": -0.0012638661977867438,
+        "reference": 0.9934598495734159,
+        "worst_pp": -0.01760381211305395
+      },
+      "min_core": {
+        "best_pp": 0.9903138035299852,
+        "beyond_a_tenth_pp": [
+          2,
+          0
+        ],
+        "candidate": 0.9627522935869214,
+        "count": [
+          5,
+          12,
+          25
+        ],
+        "delta_pp": 0.029023617632648806,
+        "reference": 0.9624620574105949,
+        "worst_pp": -0.051670543683679515
+      },
+      "passes": 39,
+      "regressions": 0,
+      "rescued": 0,
+      "retained": {
+        "best_pp": 4.440892098500626e-14,
+        "beyond_a_tenth_pp": [
+          0,
+          0
+        ],
+        "candidate": 0.9939509751892743,
+        "count": [
+          0,
+          11,
+          31
+        ],
+        "delta_pp": -0.0016988862066341932,
+        "reference": 0.9939679640513405,
+        "worst_pp": -0.020883753699252328
+      },
+      "trim3": {
+        "best_pp": 0.051910842973623694,
+        "beyond_a_tenth_pp": [
+          0,
+          0
+        ],
+        "candidate": 0.678761927694102,
+        "count": [
+          16,
+          11,
+          15
+        ],
+        "delta_pp": -0.0018270718069683485,
+        "reference": 0.6787801984121719,
+        "worst_pp": -0.03701975005462321
+      }
+    },
+    "strip": {
+      "largest_retained": {
+        "best_pp": 0.014298972644477548,
+        "beyond_a_tenth_pp": [
+          0,
+          0
+        ],
+        "candidate": 0.9933841033995007,
+        "count": [
+          11,
+          11,
+          20
+        ],
+        "delta_pp": -0.007574617391531165,
+        "reference": 0.9934598495734159,
+        "worst_pp": -0.09798669726611697
+      },
+      "min_core": {
+        "best_pp": 31.064407595129396,
+        "beyond_a_tenth_pp": [
+          4,
+          0
+        ],
+        "candidate": 0.9751885563430701,
+        "count": [
+          13,
+          12,
+          17
+        ],
+        "delta_pp": 1.2726498932475339,
+        "reference": 0.9624620574105949,
+        "worst_pp": -0.09293339734032235
+      },
+      "passes": 40,
+      "regressions": 0,
+      "rescued": 1,
+      "retained": {
+        "best_pp": 0.0934596416478306,
+        "beyond_a_tenth_pp": [
+          0,
+          0
+        ],
+        "candidate": 0.9940390770299696,
+        "count": [
+          27,
+          11,
+          4
+        ],
+        "delta_pp": 0.007111297862896698,
+        "reference": 0.9939679640513405,
+        "worst_pp": -0.023401237586062607
+      },
+      "trim3": {
+        "best_pp": 1.1623801559316416,
+        "beyond_a_tenth_pp": [
+          18,
+          0
+        ],
+        "candidate": 0.6805032018063962,
+        "count": [
+          31,
+          11,
+          0
+        ],
+        "delta_pp": 0.17230033942246026,
+        "reference": 0.6787801984121719,
+        "worst_pp": -1.0103029524088925e-12
+      }
+    },
+    "timings": {
+      "maximum": 244.3055001440007,
+      "median": 138.48880062849912,
+      "total": 4302.9250218269935
+    },
+    "union_area": {
+      "largest_retained": {
+        "best_pp": 0.056808994123380696,
+        "beyond_a_tenth_pp": [
+          0,
+          0
+        ],
+        "candidate": 0.9935151235994858,
+        "count": [
+          23,
+          13,
+          6
+        ],
+        "delta_pp": 0.005527402606980198,
+        "reference": 0.9934598495734159,
+        "worst_pp": -0.0348594067179131
+      },
+      "min_core": {
+        "best_pp": 31.064407595129396,
+        "beyond_a_tenth_pp": [
+          3,
+          1
+        ],
+        "candidate": 0.9740869826622555,
+        "count": [
+          22,
+          14,
+          6
+        ],
+        "delta_pp": 1.1624925251660567,
+        "reference": 0.9624620574105949,
+        "worst_pp": -2.5968926451225727
+      },
+      "passes": 40,
+      "regressions": 0,
+      "rescued": 1,
+      "retained": {
+        "best_pp": 0.09216596618968342,
+        "beyond_a_tenth_pp": [
+          0,
+          0
+        ],
+        "candidate": 0.9940594479902062,
+        "count": [
+          28,
+          13,
+          1
+        ],
+        "delta_pp": 0.009148393886563012,
+        "reference": 0.9939679640513405,
+        "worst_pp": -0.0020817631983138796
+      },
+      "trim3": {
+        "best_pp": 0.21995480708659754,
+        "beyond_a_tenth_pp": [
+          3,
+          0
+        ],
+        "candidate": 0.6790436388347667,
+        "count": [
+          20,
+          13,
+          9
+        ],
+        "delta_pp": 0.026344042259500274,
+        "reference": 0.6787801984121719,
+        "worst_pp": -0.034401590283494876
+      }
+    },
+    "union_strip": {
+      "largest_retained": {
+        "best_pp": 0.011606951568110535,
+        "beyond_a_tenth_pp": [
+          0,
+          1
+        ],
+        "candidate": 0.9933803421749863,
+        "count": [
+          7,
+          11,
+          24
+        ],
+        "delta_pp": -0.007950739842964629,
+        "reference": 0.9934598495734159,
+        "worst_pp": -0.10272885042321711
+      },
+      "min_core": {
+        "best_pp": 31.064407595129396,
+        "beyond_a_tenth_pp": [
+          3,
+          1
+        ],
+        "candidate": 0.9744302945122625,
+        "count": [
+          10,
+          12,
+          20
+        ],
+        "delta_pp": 1.1968237101667674,
+        "reference": 0.9624620574105949,
+        "worst_pp": -0.7111635483825096
+      },
+      "passes": 40,
+      "regressions": 0,
+      "rescued": 1,
+      "retained": {
+        "best_pp": 0.07355638402148923,
+        "beyond_a_tenth_pp": [
+          0,
+          0
+        ],
+        "candidate": 0.9940114240161931,
+        "count": [
+          21,
+          11,
+          10
+        ],
+        "delta_pp": 0.004345996485258247,
+        "reference": 0.9939679640513405,
+        "worst_pp": -0.01155214247253733
+      },
+      "trim3": {
+        "best_pp": 0.6918612422153414,
+        "beyond_a_tenth_pp": [
+          17,
+          0
+        ],
+        "candidate": 0.6804310425554106,
+        "count": [
+          30,
+          11,
+          1
+        ],
+        "delta_pp": 0.16508441432387647,
+        "reference": 0.6787801984121719,
+        "worst_pp": -0.011669997356222872
+      }
+    }
+  },
+  "policy": [
+    "26296e23cb4d08e4"
+  ],
+  "scipy": [
+    "1.18.1"
+  ]
+}

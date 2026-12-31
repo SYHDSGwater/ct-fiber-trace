@@ -1,0 +1,1223 @@
+{
+  "comparison": {
+    "cases": 25,
+    "early_same_input": 2,
+    "fresh": {
+      "clean": {
+        "higher": 13,
+        "lower": 10,
+        "max_abs_pp": 0.007933597229825562
+      },
+      "gate_differs": 0,
+      "pass": 23,
+      "retained": {
+        "higher": 23,
+        "lower": 2,
+        "max_abs_pp": 0.0013717498610565926
+      },
+      "seconds": 3701.901153895
+    },
+    "late_same_input": 2,
+    "mask_different": 25,
+    "same_version": {
+      "clean": {
+        "higher": 11,
+        "lower": 9,
+        "max_abs_pp": 0.006794617352012811
+      },
+      "gate_differs": 0,
+      "pass": 23,
+      "retained": {
+        "higher": 21,
+        "lower": 1,
+        "max_abs_pp": 0.0011996030507277489
+      },
+      "seconds": 3856.7123275219974
+    },
+    "total_sites_different": 906
+  },
+  "geometry": {
+    "arms": {
+      "early_again": {
+        "input_contacts": 0,
+        "input_pairs": 0,
+        "mean_reported_area_error": 0.024137152,
+        "new_core_misses": 4,
+        "omitted_triangles": 19273,
+        "pairs": 16984,
+        "post_pairs": 0,
+        "removed": 3057,
+        "renewed_contacts": 25,
+        "with_omissions": 25
+      },
+      "early_ref": {
+        "input_contacts": 0,
+        "input_pairs": 0,
+        "mean_reported_area_error": 0.024113848,
+        "new_core_misses": 4,
+        "omitted_triangles": 19323,
+        "pairs": 16919,
+        "post_pairs": 0,
+        "removed": 3086,
+        "renewed_contacts": 25,
+        "with_omissions": 25
+      },
+      "early_strip": {
+        "input_contacts": 0,
+        "input_pairs": 0,
+        "mean_reported_area_error": 0.024919812,
+        "new_core_misses": 3,
+        "omitted_triangles": 14916,
+        "pairs": 22450,
+        "post_pairs": 0,
+        "removed": 2900,
+        "renewed_contacts": 25,
+        "with_omissions": 25
+      },
+      "late_again": {
+        "input_contacts": 0,
+        "input_pairs": 0,
+        "mean_reported_area_error": 0.0313189,
+        "new_core_misses": 3,
+        "omitted_triangles": 2403,
+        "pairs": 28100,
+        "post_pairs": 0,
+        "removed": 6742,
+        "renewed_contacts": 25,
+        "with_omissions": 23
+      },
+      "late_ref": {
+        "input_contacts": 0,
+        "input_pairs": 0,
+        "mean_reported_area_error": 0.031324228,
+        "new_core_misses": 3,
+        "omitted_triangles": 2409,
+        "pairs": 28106,
+        "post_pairs": 0,
+        "removed": 6752,
+        "renewed_contacts": 25,
+        "with_omissions": 23
+      },
+      "late_strip": {
+        "input_contacts": 0,
+        "input_pairs": 0,
+        "mean_reported_area_error": 0.03114072,
+        "new_core_misses": 4,
+        "omitted_triangles": 2339,
+        "pairs": 30026,
+        "post_pairs": 0,
+        "removed": 6757,
+        "renewed_contacts": 25,
+        "with_omissions": 20
+      }
+    },
+    "complete": 25,
+    "failed": {
+      "early_again": 0,
+      "early_ref": 0,
+      "early_strip": 0,
+      "late_again": 0,
+      "late_ref": 0,
+      "late_strip": 0
+    },
+    "n": 25,
+    "paired": {
+      "early_again_vs_early_ref": {
+        "flat_pairs": {
+          "delta": 65.0,
+          "higher": 8,
+          "lower": 3,
+          "pooled_relative_change": 0.0038418346237958367,
+          "tied": 14
+        },
+        "joint": {
+          "gain_125_no_main_loss_or_higher_area_error": 4,
+          "new_core_miss": 0,
+          "raw_gain_and_125_loss": 2,
+          "recovered_core": 0
+        },
+        "missing": {
+          "delta": -50.0,
+          "higher": 2,
+          "lower": 7,
+          "pooled_relative_change": -0.002587589918749633,
+          "tied": 16
+        },
+        "post_area": {
+          "delta": -61444.941419065,
+          "higher": 9,
+          "lower": 7,
+          "pooled_relative_change": -3.4511918024504595e-06,
+          "tied": 9
+        },
+        "post_main": {
+          "delta": -13492.451893031597,
+          "higher": 9,
+          "lower": 7,
+          "pooled_relative_change": -7.594710794700532e-07,
+          "tied": 9
+        },
+        "post_quads": {
+          "delta": -126.0,
+          "higher": 9,
+          "lower": 8,
+          "pooled_relative_change": -4.200482635496883e-06,
+          "tied": 8
+        },
+        "quads_1.05": {
+          "delta": -4530.0,
+          "higher": 6,
+          "lower": 10,
+          "pooled_relative_change": -0.00018606122917719237,
+          "tied": 9
+        },
+        "quads_1.25": {
+          "delta": -384.0,
+          "higher": 7,
+          "lower": 10,
+          "pooled_relative_change": -1.2936815883768382e-05,
+          "tied": 8
+        },
+        "stretch_area_error": {
+          "delta": 0.0005826000000000026,
+          "higher": 9,
+          "lower": 4,
+          "pooled_relative_change": 0.0009664156463125018,
+          "tied": 12
+        }
+      },
+      "early_strip_vs_early_again": {
+        "flat_pairs": {
+          "delta": 5466.0,
+          "higher": 10,
+          "lower": 15,
+          "pooled_relative_change": 0.32183231276495516,
+          "tied": 0
+        },
+        "joint": {
+          "gain_125_no_main_loss_or_higher_area_error": 0,
+          "new_core_miss": 0,
+          "raw_gain_and_125_loss": 1,
+          "recovered_core": 1
+        },
+        "missing": {
+          "delta": -4357.0,
+          "higher": 9,
+          "lower": 16,
+          "pooled_relative_change": -0.22606755564779746,
+          "tied": 0
+        },
+        "post_area": {
+          "delta": 55123401.58352351,
+          "higher": 25,
+          "lower": 0,
+          "pooled_relative_change": 0.0030961391422881235,
+          "tied": 0
+        },
+        "post_main": {
+          "delta": 57537216.96654427,
+          "higher": 25,
+          "lower": 0,
+          "pooled_relative_change": 0.0032386912186768146,
+          "tied": 0
+        },
+        "post_quads": {
+          "delta": 91126.0,
+          "higher": 23,
+          "lower": 2,
+          "pooled_relative_change": 0.0030378951466452087,
+          "tied": 0
+        },
+        "quads_1.05": {
+          "delta": -124667.0,
+          "higher": 3,
+          "lower": 22,
+          "pooled_relative_change": -0.005121415426171394,
+          "tied": 0
+        },
+        "quads_1.25": {
+          "delta": 77708.0,
+          "higher": 24,
+          "lower": 1,
+          "pooled_relative_change": 0.0026179872243921043,
+          "tied": 0
+        },
+        "stretch_area_error": {
+          "delta": 0.019566499999999987,
+          "higher": 25,
+          "lower": 0,
+          "pooled_relative_change": 0.03242553222517697,
+          "tied": 0
+        }
+      },
+      "early_strip_vs_early_ref": {
+        "flat_pairs": {
+          "delta": 5531.0,
+          "higher": 11,
+          "lower": 14,
+          "pooled_relative_change": 0.32691057391098766,
+          "tied": 0
+        },
+        "joint": {
+          "gain_125_no_main_loss_or_higher_area_error": 0,
+          "new_core_miss": 0,
+          "raw_gain_and_125_loss": 1,
+          "recovered_core": 1
+        },
+        "missing": {
+          "delta": -4407.0,
+          "higher": 9,
+          "lower": 16,
+          "pooled_relative_change": -0.22807017543859653,
+          "tied": 0
+        },
+        "post_area": {
+          "delta": 55061956.64210445,
+          "higher": 25,
+          "lower": 0,
+          "pooled_relative_change": 0.00309267726511564,
+          "tied": 0
+        },
+        "post_main": {
+          "delta": 57523724.51465124,
+          "higher": 25,
+          "lower": 0,
+          "pooled_relative_change": 0.003237929287905006,
+          "tied": 0
+        },
+        "post_quads": {
+          "delta": 91000.0,
+          "higher": 23,
+          "lower": 2,
+          "pooled_relative_change": 0.0030336819033840445,
+          "tied": 0
+        },
+        "quads_1.05": {
+          "delta": -129197.0,
+          "higher": 2,
+          "lower": 23,
+          "pooled_relative_change": -0.005306523758499271,
+          "tied": 0
+        },
+        "quads_1.25": {
+          "delta": 77324.0,
+          "higher": 24,
+          "lower": 1,
+          "pooled_relative_change": 0.0026050165400897107,
+          "tied": 0
+        },
+        "stretch_area_error": {
+          "delta": 0.02014909999999999,
+          "higher": 25,
+          "lower": 0,
+          "pooled_relative_change": 0.033423284413172105,
+          "tied": 0
+        }
+      },
+      "late_again_vs_late_ref": {
+        "flat_pairs": {
+          "delta": -6.0,
+          "higher": 8,
+          "lower": 7,
+          "pooled_relative_change": -0.00021347754927769635,
+          "tied": 10
+        },
+        "joint": {
+          "gain_125_no_main_loss_or_higher_area_error": 4,
+          "new_core_miss": 0,
+          "raw_gain_and_125_loss": 3,
+          "recovered_core": 0
+        },
+        "missing": {
+          "delta": -6.0,
+          "higher": 0,
+          "lower": 1,
+          "pooled_relative_change": -0.00249066002490661,
+          "tied": 24
+        },
+        "post_area": {
+          "delta": 31061.268848896027,
+          "higher": 8,
+          "lower": 7,
+          "pooled_relative_change": 1.7202484008382868e-06,
+          "tied": 10
+        },
+        "post_main": {
+          "delta": -153773.09258180857,
+          "higher": 7,
+          "lower": 9,
+          "pooled_relative_change": -8.529294224013384e-06,
+          "tied": 9
+        },
+        "post_quads": {
+          "delta": 477.0,
+          "higher": 8,
+          "lower": 8,
+          "pooled_relative_change": 1.5645859608559576e-05,
+          "tied": 9
+        },
+        "quads_1.05": {
+          "delta": 1269.0,
+          "higher": 8,
+          "lower": 8,
+          "pooled_relative_change": 5.3898386633166595e-05,
+          "tied": 9
+        },
+        "quads_1.25": {
+          "delta": 512.0,
+          "higher": 7,
+          "lower": 8,
+          "pooled_relative_change": 1.7093431561754358e-05,
+          "tied": 10
+        },
+        "stretch_area_error": {
+          "delta": -0.00013319999999999652,
+          "higher": 5,
+          "lower": 9,
+          "pooled_relative_change": -0.00017009198119755098,
+          "tied": 11
+        }
+      },
+      "late_strip_vs_late_again": {
+        "flat_pairs": {
+          "delta": 1926.0,
+          "higher": 16,
+          "lower": 9,
+          "pooled_relative_change": 0.06854092526690381,
+          "tied": 0
+        },
+        "joint": {
+          "gain_125_no_main_loss_or_higher_area_error": 8,
+          "new_core_miss": 1,
+          "raw_gain_and_125_loss": 4,
+          "recovered_core": 0
+        },
+        "missing": {
+          "delta": -64.0,
+          "higher": 7,
+          "lower": 14,
+          "pooled_relative_change": -0.02663337494798168,
+          "tied": 4
+        },
+        "post_area": {
+          "delta": 7864470.171673059,
+          "higher": 23,
+          "lower": 2,
+          "pooled_relative_change": 0.00043555268234363176,
+          "tied": 0
+        },
+        "post_main": {
+          "delta": 9032504.419516683,
+          "higher": 23,
+          "lower": 2,
+          "pooled_relative_change": 0.0005010079695342284,
+          "tied": 0
+        },
+        "post_quads": {
+          "delta": 8461.0,
+          "higher": 20,
+          "lower": 5,
+          "pooled_relative_change": 0.0002775210628680469,
+          "tied": 0
+        },
+        "quads_1.05": {
+          "delta": 30443.0,
+          "higher": 16,
+          "lower": 9,
+          "pooled_relative_change": 0.0012929394413123685,
+          "tied": 0
+        },
+        "quads_1.25": {
+          "delta": 21462.0,
+          "higher": 20,
+          "lower": 5,
+          "pooled_relative_change": 0.0007165096824288675,
+          "tied": 0
+        },
+        "stretch_area_error": {
+          "delta": -0.004454500000000004,
+          "higher": 13,
+          "lower": 12,
+          "pooled_relative_change": -0.005689216415646681,
+          "tied": 0
+        }
+      },
+      "late_strip_vs_late_ref": {
+        "flat_pairs": {
+          "delta": 1920.0,
+          "higher": 16,
+          "lower": 9,
+          "pooled_relative_change": 0.06831281576887505,
+          "tied": 0
+        },
+        "joint": {
+          "gain_125_no_main_loss_or_higher_area_error": 9,
+          "new_core_miss": 1,
+          "raw_gain_and_125_loss": 4,
+          "recovered_core": 0
+        },
+        "missing": {
+          "delta": -70.0,
+          "higher": 7,
+          "lower": 14,
+          "pooled_relative_change": -0.02905770029057697,
+          "tied": 4
+        },
+        "post_area": {
+          "delta": 7895531.4405219555,
+          "higher": 23,
+          "lower": 2,
+          "pooled_relative_change": 0.0004372736800033472,
+          "tied": 0
+        },
+        "post_main": {
+          "delta": 8878731.326934874,
+          "higher": 23,
+          "lower": 2,
+          "pooled_relative_change": 0.0004924744020657901,
+          "tied": 0
+        },
+        "post_quads": {
+          "delta": 8938.0,
+          "higher": 20,
+          "lower": 5,
+          "pooled_relative_change": 0.00029317126453221043,
+          "tied": 0
+        },
+        "quads_1.05": {
+          "delta": 31712.0,
+          "higher": 16,
+          "lower": 9,
+          "pooled_relative_change": 0.0013469075152954257,
+          "tied": 0
+        },
+        "quads_1.25": {
+          "delta": 21974.0,
+          "higher": 20,
+          "lower": 5,
+          "pooled_relative_change": 0.0007336153615997709,
+          "tied": 0
+        },
+        "stretch_area_error": {
+          "delta": -0.0045877,
+          "higher": 12,
+          "lower": 12,
+          "pooled_relative_change": -0.005858340706752618,
+          "tied": 1
+        }
+      }
+    }
+  },
+  "trace": {
+    "eligible_steps": 2999506,
+    "explicit_frame": 99,
+    "n": 25,
+    "radius_um": {
+      "20": {
+        "changes": {
+          "early_again_vs_early_ref": {
+            "explicit_net_mm": -0.0037555730031490382,
+            "exports": [
+              7,
+              12,
+              6
+            ],
+            "fibers": [
+              124,
+              395,
+              126
+            ],
+            "gained_mm": 9.866720242512597,
+            "gained_steps": 516,
+            "longest_run_per_fiber": [
+              7,
+              633,
+              5
+            ],
+            "lost_mm": 9.70395846655517,
+            "lost_steps": 507,
+            "max_added_mm_per_fiber": 0.19201452520464227,
+            "max_lost_mm_per_fiber": 0.21115414302285354,
+            "net_longest_mm": 0.25720868693193916,
+            "net_mm": 0.1627617759574278,
+            "other_net_mm": 0.13220564981270583,
+            "shape_tag_net_mm": 0.03431169914785369
+          },
+          "early_strip_vs_early_again": {
+            "explicit_net_mm": 4.340016798053108,
+            "exports": [
+              20,
+              0,
+              5
+            ],
+            "fibers": [
+              333,
+              11,
+              301
+            ],
+            "gained_mm": 551.3620881421565,
+            "gained_steps": 28820,
+            "longest_run_per_fiber": [
+              166,
+              322,
+              157
+            ],
+            "lost_mm": 533.7797887163028,
+            "lost_steps": 27900,
+            "max_added_mm_per_fiber": 1.9507465273525086,
+            "max_lost_mm_per_fiber": 1.6113034724186872,
+            "net_longest_mm": 0.5827904821156212,
+            "net_mm": 17.58229942585365,
+            "other_net_mm": -1.415398966045559,
+            "shape_tag_net_mm": 14.657681593846354
+          },
+          "early_strip_vs_early_ref": {
+            "explicit_net_mm": 4.3362612250499595,
+            "exports": [
+              21,
+              0,
+              4
+            ],
+            "fibers": [
+              338,
+              11,
+              296
+            ],
+            "gained_mm": 551.8656485846269,
+            "gained_steps": 28847,
+            "longest_run_per_fiber": [
+              166,
+              321,
+              158
+            ],
+            "lost_mm": 534.120587382816,
+            "lost_steps": 27918,
+            "max_added_mm_per_fiber": 1.9507465273525086,
+            "max_lost_mm_per_fiber": 1.6113034724186872,
+            "net_longest_mm": 0.8399991690475599,
+            "net_mm": 17.745061201810927,
+            "other_net_mm": -1.2831933162328533,
+            "shape_tag_net_mm": 14.691993292994209
+          },
+          "late_again_vs_late_ref": {
+            "explicit_net_mm": -0.09375541266107484,
+            "exports": [
+              6,
+              11,
+              8
+            ],
+            "fibers": [
+              137,
+              385,
+              123
+            ],
+            "gained_mm": 8.850012915158864,
+            "gained_steps": 462,
+            "longest_run_per_fiber": [
+              7,
+              637,
+              1
+            ],
+            "lost_mm": 8.263583036295575,
+            "lost_steps": 433,
+            "max_added_mm_per_fiber": 0.17275119616842857,
+            "max_lost_mm_per_fiber": 0.134397547564,
+            "net_longest_mm": 0.405868503527653,
+            "net_mm": 0.5864298788632887,
+            "other_net_mm": 0.21094829587984168,
+            "shape_tag_net_mm": 0.4692369956446137
+          },
+          "late_strip_vs_late_again": {
+            "explicit_net_mm": -0.3320093335707593,
+            "exports": [
+              17,
+              0,
+              8
+            ],
+            "fibers": [
+              335,
+              16,
+              294
+            ],
+            "gained_mm": 406.61546086847574,
+            "gained_steps": 21275,
+            "longest_run_per_fiber": [
+              125,
+              384,
+              136
+            ],
+            "lost_mm": 403.06630098521674,
+            "lost_steps": 21063,
+            "max_added_mm_per_fiber": 0.9809112642038199,
+            "max_lost_mm_per_fiber": 0.960086577448572,
+            "net_longest_mm": -0.34544394101584225,
+            "net_mm": 3.5491598832589943,
+            "other_net_mm": -0.11325406945852046,
+            "shape_tag_net_mm": 3.994423286288347
+          },
+          "late_strip_vs_late_ref": {
+            "explicit_net_mm": -0.42576474623183413,
+            "exports": [
+              15,
+              0,
+              10
+            ],
+            "fibers": [
+              335,
+              16,
+              294
+            ],
+            "gained_mm": 405.5028508215003,
+            "gained_steps": 21217,
+            "longest_run_per_fiber": [
+              126,
+              386,
+              133
+            ],
+            "lost_mm": 401.36726105937805,
+            "lost_steps": 20976,
+            "max_added_mm_per_fiber": 0.9809112642038199,
+            "max_lost_mm_per_fiber": 0.960086577448572,
+            "net_longest_mm": 0.06042456251181102,
+            "net_mm": 4.135589762122265,
+            "other_net_mm": 0.09769422642132122,
+            "shape_tag_net_mm": 4.463660281932961
+          }
+        },
+        "totals": {
+          "early_again": {
+            "at_least_one_mm": 319,
+            "explicit_mm": 1362.1394353325097,
+            "exports": 25,
+            "fibers": 636,
+            "length_mm": 15947.938282527477,
+            "longest_sum_mm": 674.9219896281771,
+            "steps": 834242,
+            "sum_with_repeats_mm": 15957.836734345276
+          },
+          "early_ref": {
+            "at_least_one_mm": 318,
+            "explicit_mm": 1362.143190905513,
+            "exports": 25,
+            "fibers": 636,
+            "length_mm": 15947.77552075152,
+            "longest_sum_mm": 674.6647809412451,
+            "steps": 834233,
+            "sum_with_repeats_mm": 15957.731185819643
+          },
+          "early_strip": {
+            "at_least_one_mm": 326,
+            "explicit_mm": 1366.479452130563,
+            "exports": 25,
+            "fibers": 636,
+            "length_mm": 15965.520581953331,
+            "longest_sum_mm": 675.5047801102927,
+            "steps": 835162,
+            "sum_with_repeats_mm": 15978.542237080339
+          },
+          "late_again": {
+            "at_least_one_mm": 326,
+            "explicit_mm": 1367.0774067520442,
+            "exports": 25,
+            "fibers": 636,
+            "length_mm": 16021.929083227467,
+            "longest_sum_mm": 676.2356305059523,
+            "steps": 838106,
+            "sum_with_repeats_mm": 16036.57087152579
+          },
+          "late_ref": {
+            "at_least_one_mm": 325,
+            "explicit_mm": 1367.1711621647055,
+            "exports": 25,
+            "fibers": 636,
+            "length_mm": 16021.342653348602,
+            "longest_sum_mm": 675.8297620024247,
+            "steps": 838077,
+            "sum_with_repeats_mm": 16035.946043778958
+          },
+          "late_strip": {
+            "at_least_one_mm": 323,
+            "explicit_mm": 1366.7453974184734,
+            "exports": 25,
+            "fibers": 636,
+            "length_mm": 16025.478243110727,
+            "longest_sum_mm": 675.8901865649366,
+            "steps": 838318,
+            "sum_with_repeats_mm": 16040.33451673383
+          }
+        }
+      },
+      "40": {
+        "changes": {
+          "early_again_vs_early_ref": {
+            "explicit_net_mm": 0.09377783316116256,
+            "exports": [
+              6,
+              13,
+              6
+            ],
+            "fibers": [
+              131,
+              392,
+              122
+            ],
+            "gained_mm": 10.11771601941892,
+            "gained_steps": 530,
+            "longest_run_per_fiber": [
+              1,
+              635,
+              9
+            ],
+            "lost_mm": 9.761845187139318,
+            "lost_steps": 512,
+            "max_added_mm_per_fiber": 0.13434752985925297,
+            "max_lost_mm_per_fiber": 0.14353594883285406,
+            "net_longest_mm": -0.15347985119672286,
+            "net_mm": 0.35587083227960115,
+            "other_net_mm": -0.11513528572959694,
+            "shape_tag_net_mm": 0.37722828484797355
+          },
+          "early_strip_vs_early_again": {
+            "explicit_net_mm": -0.28385007099878024,
+            "exports": [
+              19,
+              0,
+              6
+            ],
+            "fibers": [
+              318,
+              10,
+              317
+            ],
+            "gained_mm": 532.0838177369462,
+            "gained_steps": 27807,
+            "longest_run_per_fiber": [
+              147,
+              330,
+              168
+            ],
+            "lost_mm": 522.068173961788,
+            "lost_steps": 27283,
+            "max_added_mm_per_fiber": 1.8379085064805258,
+            "max_lost_mm_per_fiber": 1.3434016236077004,
+            "net_longest_mm": -12.86525238080513,
+            "net_mm": 10.015643775158196,
+            "other_net_mm": 1.9710568797988335,
+            "shape_tag_net_mm": 8.328436966357579
+          },
+          "early_strip_vs_early_ref": {
+            "explicit_net_mm": -0.19007223783761765,
+            "exports": [
+              18,
+              0,
+              7
+            ],
+            "fibers": [
+              325,
+              10,
+              310
+            ],
+            "gained_mm": 533.0129639937294,
+            "gained_steps": 27856,
+            "longest_run_per_fiber": [
+              145,
+              328,
+              172
+            ],
+            "lost_mm": 522.6414493862915,
+            "lost_steps": 27314,
+            "max_added_mm_per_fiber": 1.8571084962058375,
+            "max_lost_mm_per_fiber": 1.3434016236077004,
+            "net_longest_mm": -13.018732232001858,
+            "net_mm": 10.371514607437916,
+            "other_net_mm": 1.8559215940692366,
+            "shape_tag_net_mm": 8.705665251205552
+          },
+          "late_again_vs_late_ref": {
+            "explicit_net_mm": 0.019210211319765223,
+            "exports": [
+              5,
+              11,
+              9
+            ],
+            "fibers": [
+              128,
+              397,
+              120
+            ],
+            "gained_mm": 7.639154754652716,
+            "gained_steps": 400,
+            "longest_run_per_fiber": [
+              4,
+              629,
+              12
+            ],
+            "lost_mm": 8.059610782115689,
+            "lost_steps": 422,
+            "max_added_mm_per_fiber": 0.1343889351043108,
+            "max_lost_mm_per_fiber": 0.24959289742551483,
+            "net_longest_mm": -0.5108245855550925,
+            "net_mm": -0.42045602746297295,
+            "other_net_mm": -0.05655438558865262,
+            "shape_tag_net_mm": -0.38311185319400465
+          },
+          "late_strip_vs_late_again": {
+            "explicit_net_mm": 0.7239357155097841,
+            "exports": [
+              14,
+              0,
+              11
+            ],
+            "fibers": [
+              322,
+              12,
+              311
+            ],
+            "gained_mm": 382.8412800609304,
+            "gained_steps": 20021,
+            "longest_run_per_fiber": [
+              132,
+              394,
+              119
+            ],
+            "lost_mm": 384.0318403261566,
+            "lost_steps": 20079,
+            "max_added_mm_per_fiber": 1.1215359608331272,
+            "max_lost_mm_per_fiber": 0.9996704000427417,
+            "net_longest_mm": 5.7296975556425025,
+            "net_mm": -1.1905602652262246,
+            "other_net_mm": -3.8502133037147157,
+            "shape_tag_net_mm": 1.9357173229781848
+          },
+          "late_strip_vs_late_ref": {
+            "explicit_net_mm": 0.7431459268295494,
+            "exports": [
+              14,
+              0,
+              11
+            ],
+            "fibers": [
+              328,
+              17,
+              300
+            ],
+            "gained_mm": 381.09781965228854,
+            "gained_steps": 19929,
+            "longest_run_per_fiber": [
+              128,
+              398,
+              119
+            ],
+            "lost_mm": 382.7088359449777,
+            "lost_steps": 20009,
+            "max_added_mm_per_fiber": 1.1215370146753485,
+            "max_lost_mm_per_fiber": 0.999668212082237,
+            "net_longest_mm": 5.218872970087409,
+            "net_mm": -1.6110162926891576,
+            "other_net_mm": -3.906767689303368,
+            "shape_tag_net_mm": 1.55260546978418
+          }
+        },
+        "totals": {
+          "early_again": {
+            "at_least_one_mm": 631,
+            "explicit_mm": 2672.5843231349822,
+            "exports": 25,
+            "fibers": 637,
+            "length_mm": 32198.30596346456,
+            "longest_sum_mm": 1779.8252398560587,
+            "steps": 1683869,
+            "sum_with_repeats_mm": 32409.002696219028
+          },
+          "early_ref": {
+            "at_least_one_mm": 631,
+            "explicit_mm": 2672.49054530182,
+            "exports": 25,
+            "fibers": 637,
+            "length_mm": 32197.950092632287,
+            "longest_sum_mm": 1779.9787197072556,
+            "steps": 1683851,
+            "sum_with_repeats_mm": 32408.666008722044
+          },
+          "early_strip": {
+            "at_least_one_mm": 631,
+            "explicit_mm": 2672.3004730639827,
+            "exports": 25,
+            "fibers": 637,
+            "length_mm": 32208.321607239726,
+            "longest_sum_mm": 1766.9599874752535,
+            "steps": 1684393,
+            "sum_with_repeats_mm": 32434.076430697372
+          },
+          "late_again": {
+            "at_least_one_mm": 631,
+            "explicit_mm": 2677.1680238403374,
+            "exports": 25,
+            "fibers": 637,
+            "length_mm": 32307.596304074057,
+            "longest_sum_mm": 1779.969599773212,
+            "steps": 1689567,
+            "sum_with_repeats_mm": 32541.459065844938
+          },
+          "late_ref": {
+            "at_least_one_mm": 631,
+            "explicit_mm": 2677.148813629018,
+            "exports": 25,
+            "fibers": 637,
+            "length_mm": 32308.01676010152,
+            "longest_sum_mm": 1780.4804243587676,
+            "steps": 1689589,
+            "sum_with_repeats_mm": 32542.09873105779
+          },
+          "late_strip": {
+            "at_least_one_mm": 631,
+            "explicit_mm": 2677.8919595558477,
+            "exports": 25,
+            "fibers": 637,
+            "length_mm": 32306.405743808828,
+            "longest_sum_mm": 1785.6992973288545,
+            "steps": 1689509,
+            "sum_with_repeats_mm": 32542.927755402725
+          }
+        }
+      },
+      "80": {
+        "changes": {
+          "early_again_vs_early_ref": {
+            "explicit_net_mm": 0.07694822298156578,
+            "exports": [
+              6,
+              13,
+              6
+            ],
+            "fibers": [
+              123,
+              417,
+              105
+            ],
+            "gained_mm": 8.077113363872675,
+            "gained_steps": 422,
+            "longest_run_per_fiber": [
+              6,
+              637,
+              2
+            ],
+            "lost_mm": 7.612434661306027,
+            "lost_steps": 398,
+            "max_added_mm_per_fiber": 0.15353928896581057,
+            "max_lost_mm_per_fiber": 0.249540082395004,
+            "net_longest_mm": 4.406294898738069,
+            "net_mm": 0.4646787025666477,
+            "other_net_mm": -0.12671108061159247,
+            "shape_tag_net_mm": 0.5144415601968066
+          },
+          "early_strip_vs_early_again": {
+            "explicit_net_mm": 1.338914672317911,
+            "exports": [
+              24,
+              0,
+              1
+            ],
+            "fibers": [
+              333,
+              16,
+              296
+            ],
+            "gained_mm": 365.5670855703703,
+            "gained_steps": 19101,
+            "longest_run_per_fiber": [
+              148,
+              365,
+              132
+            ],
+            "lost_mm": 346.765550219822,
+            "lost_steps": 18105,
+            "max_added_mm_per_fiber": 1.8635715104534174,
+            "max_lost_mm_per_fiber": 2.149914157354753,
+            "net_longest_mm": 2.8989978771801224,
+            "net_mm": 18.801535350548306,
+            "other_net_mm": 8.636500986432997,
+            "shape_tag_net_mm": 8.826119691796361
+          },
+          "early_strip_vs_early_ref": {
+            "explicit_net_mm": 1.4158628952994767,
+            "exports": [
+              24,
+              0,
+              1
+            ],
+            "fibers": [
+              334,
+              16,
+              295
+            ],
+            "gained_mm": 366.04213203122197,
+            "gained_steps": 19126,
+            "longest_run_per_fiber": [
+              149,
+              363,
+              133
+            ],
+            "lost_mm": 346.7759179781069,
+            "lost_steps": 18106,
+            "max_added_mm_per_fiber": 1.8635715104534174,
+            "max_lost_mm_per_fiber": 2.149914157354753,
+            "net_longest_mm": 7.3052927759181925,
+            "net_mm": 19.26621405311505,
+            "other_net_mm": 8.509789905821405,
+            "shape_tag_net_mm": 9.340561251993167
+          },
+          "late_again_vs_late_ref": {
+            "explicit_net_mm": 0.3647696103034741,
+            "exports": [
+              6,
+              11,
+              8
+            ],
+            "fibers": [
+              97,
+              432,
+              116
+            ],
+            "gained_mm": 5.7132182284753394,
+            "gained_steps": 300,
+            "longest_run_per_fiber": [
+              4,
+              634,
+              7
+            ],
+            "lost_mm": 5.978901027585716,
+            "lost_steps": 312,
+            "max_added_mm_per_fiber": 0.1151792442907681,
+            "max_lost_mm_per_fiber": 0.21120733635191574,
+            "net_longest_mm": -2.738232087164228,
+            "net_mm": -0.26568279911037695,
+            "other_net_mm": 0.023214226221454737,
+            "shape_tag_net_mm": -0.6536666356353781
+          },
+          "late_strip_vs_late_again": {
+            "explicit_net_mm": -0.03147642040745632,
+            "exports": [
+              14,
+              0,
+              11
+            ],
+            "fibers": [
+              305,
+              15,
+              325
+            ],
+            "gained_mm": 253.73389769093347,
+            "gained_steps": 13255,
+            "longest_run_per_fiber": [
+              115,
+              410,
+              120
+            ],
+            "lost_mm": 261.9449282516352,
+            "lost_steps": 13688,
+            "max_added_mm_per_fiber": 0.672006636449456,
+            "max_lost_mm_per_fiber": 1.6367564471127698,
+            "net_longest_mm": 0.44365747695282154,
+            "net_mm": -8.211030560701715,
+            "other_net_mm": -0.06065527148790875,
+            "shape_tag_net_mm": -8.118898868806179
+          },
+          "late_strip_vs_late_ref": {
+            "explicit_net_mm": 0.3332931898960178,
+            "exports": [
+              13,
+              0,
+              12
+            ],
+            "fibers": [
+              307,
+              20,
+              318
+            ],
+            "gained_mm": 253.12298837132147,
+            "gained_steps": 13224,
+            "longest_run_per_fiber": [
+              113,
+              409,
+              123
+            ],
+            "lost_mm": 261.59970173113356,
+            "lost_steps": 13669,
+            "max_added_mm_per_fiber": 0.672006636449456,
+            "max_lost_mm_per_fiber": 1.6367564471127698,
+            "net_longest_mm": -2.294574610211406,
+            "net_mm": -8.476713359812095,
+            "other_net_mm": -0.03744104526645401,
+            "shape_tag_net_mm": -8.772565504441557
+          }
+        },
+        "totals": {
+          "early_again": {
+            "at_least_one_mm": 635,
+            "explicit_mm": 3801.918445157031,
+            "exports": 25,
+            "fibers": 637,
+            "length_mm": 48482.99084813069,
+            "longest_sum_mm": 4656.5547574101665,
+            "steps": 2535082,
+            "sum_with_repeats_mm": 52399.98782420429
+          },
+          "early_ref": {
+            "at_least_one_mm": 635,
+            "explicit_mm": 3801.8414969340497,
+            "exports": 25,
+            "fibers": 637,
+            "length_mm": 48482.52616942812,
+            "longest_sum_mm": 4652.148462511428,
+            "steps": 2535058,
+            "sum_with_repeats_mm": 52399.83022115884
+          },
+          "early_strip": {
+            "at_least_one_mm": 635,
+            "explicit_mm": 3803.257359829349,
+            "exports": 25,
+            "fibers": 637,
+            "length_mm": 48501.79238348124,
+            "longest_sum_mm": 4659.453755287345,
+            "steps": 2536078,
+            "sum_with_repeats_mm": 52459.062924272774
+          },
+          "late_again": {
+            "at_least_one_mm": 635,
+            "explicit_mm": 3809.505798679596,
+            "exports": 25,
+            "fibers": 637,
+            "length_mm": 48578.08045308568,
+            "longest_sum_mm": 4657.159502575577,
+            "steps": 2540069,
+            "sum_with_repeats_mm": 52567.76097565514
+          },
+          "late_ref": {
+            "at_least_one_mm": 635,
+            "explicit_mm": 3809.1410290692925,
+            "exports": 25,
+            "fibers": 637,
+            "length_mm": 48578.34613588479,
+            "longest_sum_mm": 4659.897734662742,
+            "steps": 2540081,
+            "sum_with_repeats_mm": 52568.290768242405
+          },
+          "late_strip": {
+            "at_least_one_mm": 635,
+            "explicit_mm": 3809.4743222591883,
+            "exports": 25,
+            "fibers": 637,
+            "length_mm": 48569.86942252497,
+            "longest_sum_mm": 4657.60316005253,
+            "steps": 2539636,
+            "sum_with_repeats_mm": 52568.79696741054
+          }
+        }
+      }
+    },
+    "shape_tag": 387,
+    "total_length_mm": 57373.46788074731,
+    "traces": 645
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "bench": {
+    "area": {
+      "differing_vertex_positions": 0,
+      "equal": 273,
+      "largest_difference": 0
+    },
+    "core_flags_equal": true,
+    "maximum_absolute_differences": {
+      "min_core": 0.0,
+      "retained": 1.7763568394002505e-15,
+      "trim0": 7.238654120556021e-14,
+      "trim1": 7.216449660063518e-14,
+      "trim2": 7.172040739078511e-14,
+      "trim3": 7.216449660063518e-14,
+      "trim4": 7.127631818093505e-14,
+      "trim6": 7.049916206369744e-14
+    },
+    "n": 273,
+    "strip": {
+      "differing_vertex_positions": 0,
+      "equal": 273,
+      "largest_difference": 0
+    }
+  },
+  "extra": {
+    "area": {
+      "differing_vertex_positions": 0,
+      "equal": 42,
+      "largest_difference": 0
+    },
+    "core_flags_equal": true,
+    "maximum_absolute_differences": {
+      "min_core": 0.0,
+      "retained": 1.9984014443252818e-15,
+      "trim0": 6.827871601444713e-14,
+      "trim1": 6.783462680459706e-14,
+      "trim2": 6.750155989720952e-14,
+      "trim3": 6.716849298982197e-14,
+      "trim4": 6.694644838489694e-14,
+      "trim6": 6.616929226765933e-14
+    },
+    "n": 42,
+    "strip": {
+      "differing_vertex_positions": 0,
+      "equal": 42,
+      "largest_difference": 0
+    }
+  }
+}

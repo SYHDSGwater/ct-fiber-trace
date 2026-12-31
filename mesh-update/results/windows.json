@@ -1,0 +1,1112 @@
+{
+  "far_cap": {
+    "baseline": {
+      "by_diagonal": [
+        4,
+        0
+      ],
+      "degenerate": 0,
+      "intersections": 4,
+      "nonlocal_close": 0,
+      "normal_above_limit": 0,
+      "normal_ge90": 0,
+      "outside_area_limit": 0,
+      "triangles": 7680000,
+      "worst_angle": 1.9090959104164224e-06
+    },
+    "below99": 2,
+    "full_fallback": 0,
+    "grids": 2,
+    "guard_before_repair": {
+      "added_close": 0,
+      "added_intersections": 0,
+      "by_diagonal": [
+        4,
+        0
+      ],
+      "degenerate": 0,
+      "intersections": 4,
+      "nonlocal_close": 0,
+      "normal_above_limit": 0,
+      "normal_ge90": 0,
+      "outside_area_limit": 0,
+      "triangles": 7680000,
+      "worst_angle": 59.494111534942945
+    },
+    "intact_vertices": 414,
+    "mean_motion_retained": 0.9637067517873211,
+    "min_proposal_fraction": 0.9474502322788052,
+    "native_historical_pairs": 0,
+    "original_quads": 1915661,
+    "output": {
+      "added_close": 0,
+      "added_intersections": 0,
+      "by_diagonal": [
+        0,
+        0
+      ],
+      "degenerate": 0,
+      "intersections": 0,
+      "nonlocal_close": 0,
+      "normal_above_limit": 0,
+      "normal_ge90": 0,
+      "outside_area_limit": 0,
+      "triangles": 7680000,
+      "worst_angle": 59.494111534942945
+    },
+    "output_support": {
+      "added": 0,
+      "lost": 0,
+      "quads": 1915661
+    },
+    "proposal": {
+      "added_close": 0,
+      "added_intersections": 2,
+      "by_diagonal": [
+        4,
+        2
+      ],
+      "degenerate": 0,
+      "intersections": 6,
+      "nonlocal_close": 0,
+      "normal_above_limit": 425,
+      "normal_ge90": 1,
+      "outside_area_limit": 0,
+      "triangles": 7680000,
+      "worst_angle": 92.63064930157546
+    },
+    "proposal_coordinates_kept": 1827286,
+    "proposal_fraction": 0.9493173985189434,
+    "proposal_support": {
+      "added": 510,
+      "lost": 1386,
+      "quads": 1914785
+    },
+    "separation": {
+      "largest_additional_move": 0.18678788218116732,
+      "moved": 8,
+      "status_counts": {
+        "applied": 1,
+        "unneeded": 1
+      }
+    },
+    "sites": 1924842
+  },
+  "far_free": {
+    "baseline": {
+      "by_diagonal": [
+        4,
+        0
+      ],
+      "degenerate": 0,
+      "intersections": 4,
+      "nonlocal_close": 0,
+      "normal_above_limit": 0,
+      "normal_ge90": 0,
+      "outside_area_limit": 0,
+      "triangles": 7680000,
+      "worst_angle": 1.9090959104164224e-06
+    },
+    "below99": 0,
+    "full_fallback": 0,
+    "grids": 2,
+    "guard_before_repair": {
+      "added_close": 0,
+      "added_intersections": 0,
+      "by_diagonal": [
+        4,
+        0
+      ],
+      "degenerate": 0,
+      "intersections": 4,
+      "nonlocal_close": 0,
+      "normal_above_limit": 0,
+      "normal_ge90": 0,
+      "outside_area_limit": 0,
+      "triangles": 7680000,
+      "worst_angle": 59.71082467076023
+    },
+    "intact_vertices": 662,
+    "mean_motion_retained": 0.994531106928722,
+    "min_proposal_fraction": 0.9946083886365739,
+    "native_historical_pairs": 0,
+    "original_quads": 1915661,
+    "output": {
+      "added_close": 0,
+      "added_intersections": 0,
+      "by_diagonal": [
+        0,
+        0
+      ],
+      "degenerate": 0,
+      "intersections": 0,
+      "nonlocal_close": 0,
+      "normal_above_limit": 0,
+      "normal_ge90": 0,
+      "outside_area_limit": 0,
+      "triangles": 7680000,
+      "worst_angle": 59.71082467076023
+    },
+    "output_support": {
+      "added": 0,
+      "lost": 0,
+      "quads": 1915661
+    },
+    "proposal": {
+      "added_close": 0,
+      "added_intersections": 2,
+      "by_diagonal": [
+        4,
+        2
+      ],
+      "degenerate": 0,
+      "intersections": 6,
+      "nonlocal_close": 0,
+      "normal_above_limit": 990,
+      "normal_ge90": 48,
+      "outside_area_limit": 0,
+      "triangles": 7680000,
+      "worst_angle": 108.713342259228
+    },
+    "proposal_coordinates_kept": 1915766,
+    "proposal_fraction": 0.9952848077920162,
+    "proposal_support": {
+      "added": 510,
+      "lost": 1386,
+      "quads": 1914785
+    },
+    "separation": {
+      "largest_additional_move": 0.18678788218116732,
+      "moved": 8,
+      "status_counts": {
+        "applied": 1,
+        "unneeded": 1
+      }
+    },
+    "sites": 1924842
+  },
+  "fresh_cap": {
+    "baseline": {
+      "by_diagonal": [
+        13,
+        2
+      ],
+      "degenerate": 0,
+      "intersections": 15,
+      "nonlocal_close": 4586,
+      "normal_above_limit": 0,
+      "normal_ge90": 0,
+      "outside_area_limit": 0,
+      "triangles": 23592960,
+      "worst_angle": 1.9090959104164224e-06
+    },
+    "below99": 35,
+    "full_fallback": 0,
+    "grids": 48,
+    "guard_before_repair": {
+      "added_close": 0,
+      "added_intersections": 0,
+      "by_diagonal": [
+        13,
+        2
+      ],
+      "degenerate": 0,
+      "intersections": 15,
+      "nonlocal_close": 4540,
+      "normal_above_limit": 0,
+      "normal_ge90": 0,
+      "outside_area_limit": 0,
+      "triangles": 23592960,
+      "worst_angle": 59.935351497182886
+    },
+    "intact_vertices": 2486,
+    "mean_motion_retained": 0.9802157120487992,
+    "min_proposal_fraction": 0.9305089496656389,
+    "native_historical_pairs": 0,
+    "original_quads": 5878706,
+    "output": {
+      "added_close": 0,
+      "added_intersections": 0,
+      "by_diagonal": [
+        0,
+        0
+      ],
+      "degenerate": 0,
+      "intersections": 0,
+      "nonlocal_close": 4540,
+      "normal_above_limit": 0,
+      "normal_ge90": 0,
+      "outside_area_limit": 0,
+      "triangles": 23592960,
+      "worst_angle": 59.935351497182886
+    },
+    "output_support": {
+      "added": 0,
+      "lost": 0,
+      "quads": 5878706
+    },
+    "proposal": {
+      "added_close": 305,
+      "added_intersections": 5,
+      "by_diagonal": [
+        9,
+        1
+      ],
+      "degenerate": 0,
+      "intersections": 10,
+      "nonlocal_close": 4637,
+      "normal_above_limit": 1439,
+      "normal_ge90": 149,
+      "outside_area_limit": 0,
+      "triangles": 23592960,
+      "worst_angle": 153.84050862176113
+    },
+    "proposal_coordinates_kept": 5872381,
+    "proposal_fraction": 0.9797883380717842,
+    "proposal_support": {
+      "added": 1542,
+      "lost": 4326,
+      "quads": 5875922
+    },
+    "separation": {
+      "largest_additional_move": 0.9979406625030172,
+      "moved": 27,
+      "status_counts": {
+        "applied": 3,
+        "unneeded": 45
+      }
+    },
+    "sites": 5993520
+  },
+  "fresh_free": {
+    "baseline": {
+      "by_diagonal": [
+        13,
+        2
+      ],
+      "degenerate": 0,
+      "intersections": 15,
+      "nonlocal_close": 4586,
+      "normal_above_limit": 0,
+      "normal_ge90": 0,
+      "outside_area_limit": 0,
+      "triangles": 23592960,
+      "worst_angle": 1.9090959104164224e-06
+    },
+    "below99": 6,
+    "full_fallback": 0,
+    "grids": 48,
+    "guard_before_repair": {
+      "added_close": 0,
+      "added_intersections": 0,
+      "by_diagonal": [
+        13,
+        2
+      ],
+      "degenerate": 0,
+      "intersections": 15,
+      "nonlocal_close": 4537,
+      "normal_above_limit": 0,
+      "normal_ge90": 0,
+      "outside_area_limit": 0,
+      "triangles": 23592960,
+      "worst_angle": 59.98703725366366
+    },
+    "intact_vertices": 3221,
+    "mean_motion_retained": 0.9930926397815346,
+    "min_proposal_fraction": 0.9455732190766027,
+    "native_historical_pairs": 0,
+    "original_quads": 5878706,
+    "output": {
+      "added_close": 0,
+      "added_intersections": 0,
+      "by_diagonal": [
+        0,
+        0
+      ],
+      "degenerate": 0,
+      "intersections": 0,
+      "nonlocal_close": 4537,
+      "normal_above_limit": 0,
+      "normal_ge90": 0,
+      "outside_area_limit": 0,
+      "triangles": 23592960,
+      "worst_angle": 59.98703725366366
+    },
+    "output_support": {
+      "added": 0,
+      "lost": 0,
+      "quads": 5878706
+    },
+    "proposal": {
+      "added_close": 305,
+      "added_intersections": 6,
+      "by_diagonal": [
+        8,
+        1
+      ],
+      "degenerate": 0,
+      "intersections": 9,
+      "nonlocal_close": 4637,
+      "normal_above_limit": 2480,
+      "normal_ge90": 338,
+      "outside_area_limit": 22,
+      "triangles": 23592960,
+      "worst_angle": 162.02671544193922
+    },
+    "proposal_coordinates_kept": 5958403,
+    "proposal_fraction": 0.994140838772541,
+    "proposal_support": {
+      "added": 1542,
+      "lost": 4326,
+      "quads": 5875922
+    },
+    "separation": {
+      "largest_additional_move": 0.9772062392431065,
+      "moved": 27,
+      "status_counts": {
+        "applied": 3,
+        "unneeded": 45
+      }
+    },
+    "sites": 5993520
+  },
+  "joined_cap": {
+    "baseline": {
+      "by_diagonal": [
+        0,
+        0
+      ],
+      "degenerate": 0,
+      "intersections": 0,
+      "nonlocal_close": 0,
+      "normal_above_limit": 0,
+      "normal_ge90": 0,
+      "outside_area_limit": 0,
+      "triangles": 1769472,
+      "worst_angle": 1.7075472925031877e-06
+    },
+    "below99": 2,
+    "full_fallback": 0,
+    "grids": 2,
+    "guard_before_repair": {
+      "added_close": 0,
+      "added_intersections": 0,
+      "by_diagonal": [
+        0,
+        0
+      ],
+      "degenerate": 0,
+      "intersections": 0,
+      "nonlocal_close": 0,
+      "normal_above_limit": 0,
+      "normal_ge90": 0,
+      "outside_area_limit": 0,
+      "triangles": 1769472,
+      "worst_angle": 55.06071283193598
+    },
+    "intact_vertices": 36,
+    "mean_motion_retained": 0.9876349542859109,
+    "min_proposal_fraction": 0.970147526757304,
+    "native_historical_pairs": 0,
+    "original_quads": 440453,
+    "output": {
+      "added_close": 0,
+      "added_intersections": 0,
+      "by_diagonal": [
+        0,
+        0
+      ],
+      "degenerate": 0,
+      "intersections": 0,
+      "nonlocal_close": 0,
+      "normal_above_limit": 0,
+      "normal_ge90": 0,
+      "outside_area_limit": 0,
+      "triangles": 1769472,
+      "worst_angle": 55.06071283193598
+    },
+    "output_support": {
+      "added": 0,
+      "lost": 0,
+      "quads": 440453
+    },
+    "proposal": {
+      "added_close": 1,
+      "added_intersections": 0,
+      "by_diagonal": [
+        0,
+        0
+      ],
+      "degenerate": 0,
+      "intersections": 0,
+      "nonlocal_close": 1,
+      "normal_above_limit": 0,
+      "normal_ge90": 0,
+      "outside_area_limit": 0,
+      "triangles": 1769472,
+      "worst_angle": 55.06071283193598
+    },
+    "proposal_coordinates_kept": 438863,
+    "proposal_fraction": 0.9765314523486349,
+    "proposal_support": {
+      "added": 109,
+      "lost": 674,
+      "quads": 439888
+    },
+    "separation": {
+      "largest_additional_move": 0.0,
+      "moved": 0,
+      "status_counts": {
+        "unneeded": 2
+      }
+    },
+    "sites": 449410
+  },
+  "joined_free": {
+    "baseline": {
+      "by_diagonal": [
+        0,
+        0
+      ],
+      "degenerate": 0,
+      "intersections": 0,
+      "nonlocal_close": 0,
+      "normal_above_limit": 0,
+      "normal_ge90": 0,
+      "outside_area_limit": 0,
+      "triangles": 1769472,
+      "worst_angle": 1.7075472925031877e-06
+    },
+    "below99": 0,
+    "full_fallback": 0,
+    "grids": 2,
+    "guard_before_repair": {
+      "added_close": 0,
+      "added_intersections": 0,
+      "by_diagonal": [
+        0,
+        0
+      ],
+      "degenerate": 0,
+      "intersections": 0,
+      "nonlocal_close": 0,
+      "normal_above_limit": 0,
+      "normal_ge90": 0,
+      "outside_area_limit": 0,
+      "triangles": 1769472,
+      "worst_angle": 55.06071283193598
+    },
+    "intact_vertices": 36,
+    "mean_motion_retained": 0.9990092830316929,
+    "min_proposal_fraction": 0.9961994615162102,
+    "native_historical_pairs": 0,
+    "original_quads": 440453,
+    "output": {
+      "added_close": 0,
+      "added_intersections": 0,
+      "by_diagonal": [
+        0,
+        0
+      ],
+      "degenerate": 0,
+      "intersections": 0,
+      "nonlocal_close": 0,
+      "normal_above_limit": 0,
+      "normal_ge90": 0,
+      "outside_area_limit": 0,
+      "triangles": 1769472,
+      "worst_angle": 55.06071283193598
+    },
+    "output_support": {
+      "added": 0,
+      "lost": 0,
+      "quads": 440453
+    },
+    "proposal": {
+      "added_close": 1,
+      "added_intersections": 0,
+      "by_diagonal": [
+        0,
+        0
+      ],
+      "degenerate": 0,
+      "intersections": 0,
+      "nonlocal_close": 1,
+      "normal_above_limit": 0,
+      "normal_ge90": 0,
+      "outside_area_limit": 0,
+      "triangles": 1769472,
+      "worst_angle": 55.06071283193598
+    },
+    "proposal_coordinates_kept": 448030,
+    "proposal_fraction": 0.996929307314034,
+    "proposal_support": {
+      "added": 109,
+      "lost": 674,
+      "quads": 439888
+    },
+    "separation": {
+      "largest_additional_move": 0.0,
+      "moved": 0,
+      "status_counts": {
+        "unneeded": 2
+      }
+    },
+    "sites": 449410
+  },
+  "near_cap": {
+    "baseline": {
+      "by_diagonal": [
+        0,
+        0
+      ],
+      "degenerate": 0,
+      "intersections": 0,
+      "nonlocal_close": 0,
+      "normal_above_limit": 0,
+      "normal_ge90": 0,
+      "outside_area_limit": 0,
+      "triangles": 9984000,
+      "worst_angle": 1.9090959104164224e-06
+    },
+    "below99": 2,
+    "full_fallback": 0,
+    "grids": 2,
+    "guard_before_repair": {
+      "added_close": 0,
+      "added_intersections": 0,
+      "by_diagonal": [
+        0,
+        0
+      ],
+      "degenerate": 0,
+      "intersections": 0,
+      "nonlocal_close": 0,
+      "normal_above_limit": 0,
+      "normal_ge90": 0,
+      "outside_area_limit": 0,
+      "triangles": 9984000,
+      "worst_angle": 58.63746166803129
+    },
+    "intact_vertices": 244,
+    "mean_motion_retained": 0.9818016484984362,
+    "min_proposal_fraction": 0.9635750389222203,
+    "native_historical_pairs": 0,
+    "original_quads": 2484996,
+    "output": {
+      "added_close": 0,
+      "added_intersections": 0,
+      "by_diagonal": [
+        0,
+        0
+      ],
+      "degenerate": 0,
+      "intersections": 0,
+      "nonlocal_close": 0,
+      "normal_above_limit": 0,
+      "normal_ge90": 0,
+      "outside_area_limit": 0,
+      "triangles": 9984000,
+      "worst_angle": 58.63746166803129
+    },
+    "output_support": {
+      "added": 0,
+      "lost": 0,
+      "quads": 2484996
+    },
+    "proposal": {
+      "added_close": 0,
+      "added_intersections": 0,
+      "by_diagonal": [
+        0,
+        0
+      ],
+      "degenerate": 0,
+      "intersections": 0,
+      "nonlocal_close": 0,
+      "normal_above_limit": 7,
+      "normal_ge90": 0,
+      "outside_area_limit": 0,
+      "triangles": 9984000,
+      "worst_angle": 64.26470056009701
+    },
+    "proposal_coordinates_kept": 2410826,
+    "proposal_fraction": 0.9638900950046019,
+    "proposal_support": {
+      "added": 676,
+      "lost": 3039,
+      "quads": 2482633
+    },
+    "separation": {
+      "largest_additional_move": 0.0,
+      "moved": 0,
+      "status_counts": {
+        "unneeded": 2
+      }
+    },
+    "sites": 2501142
+  },
+  "near_free": {
+    "baseline": {
+      "by_diagonal": [
+        0,
+        0
+      ],
+      "degenerate": 0,
+      "intersections": 0,
+      "nonlocal_close": 0,
+      "normal_above_limit": 0,
+      "normal_ge90": 0,
+      "outside_area_limit": 0,
+      "triangles": 9984000,
+      "worst_angle": 1.9090959104164224e-06
+    },
+    "below99": 0,
+    "full_fallback": 0,
+    "grids": 2,
+    "guard_before_repair": {
+      "added_close": 0,
+      "added_intersections": 0,
+      "by_diagonal": [
+        0,
+        0
+      ],
+      "degenerate": 0,
+      "intersections": 0,
+      "nonlocal_close": 0,
+      "normal_above_limit": 0,
+      "normal_ge90": 0,
+      "outside_area_limit": 0,
+      "triangles": 9984000,
+      "worst_angle": 58.63746166803129
+    },
+    "intact_vertices": 244,
+    "mean_motion_retained": 0.9990989379532,
+    "min_proposal_fraction": 0.9974603601075029,
+    "native_historical_pairs": 0,
+    "original_quads": 2484996,
+    "output": {
+      "added_close": 0,
+      "added_intersections": 0,
+      "by_diagonal": [
+        0,
+        0
+      ],
+      "degenerate": 0,
+      "intersections": 0,
+      "nonlocal_close": 0,
+      "normal_above_limit": 0,
+      "normal_ge90": 0,
+      "outside_area_limit": 0,
+      "triangles": 9984000,
+      "worst_angle": 58.63746166803129
+    },
+    "output_support": {
+      "added": 0,
+      "lost": 0,
+      "quads": 2484996
+    },
+    "proposal": {
+      "added_close": 0,
+      "added_intersections": 0,
+      "by_diagonal": [
+        0,
+        0
+      ],
+      "degenerate": 0,
+      "intersections": 0,
+      "nonlocal_close": 0,
+      "normal_above_limit": 7,
+      "normal_ge90": 0,
+      "outside_area_limit": 0,
+      "triangles": 9984000,
+      "worst_angle": 64.26470056009701
+    },
+    "proposal_coordinates_kept": 2495111,
+    "proposal_fraction": 0.9975887014811634,
+    "proposal_support": {
+      "added": 676,
+      "lost": 3039,
+      "quads": 2482633
+    },
+    "separation": {
+      "largest_additional_move": 0.0,
+      "moved": 0,
+      "status_counts": {
+        "unneeded": 2
+      }
+    },
+    "sites": 2501142
+  },
+  "regular_cap": {
+    "baseline": {
+      "by_diagonal": [
+        75,
+        71
+      ],
+      "degenerate": 0,
+      "intersections": 146,
+      "nonlocal_close": 4331,
+      "normal_above_limit": 0,
+      "normal_ge90": 0,
+      "outside_area_limit": 0,
+      "triangles": 23592960,
+      "worst_angle": 1.9090959104164224e-06
+    },
+    "below99": 36,
+    "full_fallback": 0,
+    "grids": 48,
+    "guard_before_repair": {
+      "added_close": 0,
+      "added_intersections": 0,
+      "by_diagonal": [
+        75,
+        71
+      ],
+      "degenerate": 0,
+      "intersections": 146,
+      "nonlocal_close": 4271,
+      "normal_above_limit": 0,
+      "normal_ge90": 0,
+      "outside_area_limit": 0,
+      "triangles": 23592960,
+      "worst_angle": 59.6824408723636
+    },
+    "intact_vertices": 2238,
+    "mean_motion_retained": 0.9769730672655089,
+    "min_proposal_fraction": 0.9066912265246466,
+    "native_historical_pairs": 0,
+    "original_quads": 5882223,
+    "output": {
+      "added_close": 0,
+      "added_intersections": 0,
+      "by_diagonal": [
+        0,
+        0
+      ],
+      "degenerate": 0,
+      "intersections": 0,
+      "nonlocal_close": 4269,
+      "normal_above_limit": 0,
+      "normal_ge90": 0,
+      "outside_area_limit": 0,
+      "triangles": 23592960,
+      "worst_angle": 59.69892394893151
+    },
+    "output_support": {
+      "added": 0,
+      "lost": 0,
+      "quads": 5882223
+    },
+    "proposal": {
+      "added_close": 232,
+      "added_intersections": 31,
+      "by_diagonal": [
+        39,
+        46
+      ],
+      "degenerate": 0,
+      "intersections": 85,
+      "nonlocal_close": 4370,
+      "normal_above_limit": 1801,
+      "normal_ge90": 170,
+      "outside_area_limit": 50,
+      "triangles": 23592960,
+      "worst_angle": 161.91892232163718
+    },
+    "proposal_coordinates_kept": 5837339,
+    "proposal_fraction": 0.973941690358921,
+    "proposal_support": {
+      "added": 1437,
+      "lost": 4025,
+      "quads": 5879635
+    },
+    "separation": {
+      "largest_additional_move": 0.805775360742765,
+      "moved": 116,
+      "status_counts": {
+        "applied": 2,
+        "unneeded": 46
+      }
+    },
+    "sites": 5993520
+  },
+  "regular_free": {
+    "baseline": {
+      "by_diagonal": [
+        75,
+        71
+      ],
+      "degenerate": 0,
+      "intersections": 146,
+      "nonlocal_close": 4331,
+      "normal_above_limit": 0,
+      "normal_ge90": 0,
+      "outside_area_limit": 0,
+      "triangles": 23592960,
+      "worst_angle": 1.9090959104164224e-06
+    },
+    "below99": 9,
+    "full_fallback": 0,
+    "grids": 48,
+    "guard_before_repair": {
+      "added_close": 0,
+      "added_intersections": 0,
+      "by_diagonal": [
+        75,
+        71
+      ],
+      "degenerate": 0,
+      "intersections": 146,
+      "nonlocal_close": 4271,
+      "normal_above_limit": 0,
+      "normal_ge90": 0,
+      "outside_area_limit": 0,
+      "triangles": 23592960,
+      "worst_angle": 59.896806814868675
+    },
+    "intact_vertices": 3529,
+    "mean_motion_retained": 0.9904188312369496,
+    "min_proposal_fraction": 0.9304929323669563,
+    "native_historical_pairs": 0,
+    "original_quads": 5882223,
+    "output": {
+      "added_close": 0,
+      "added_intersections": 0,
+      "by_diagonal": [
+        0,
+        0
+      ],
+      "degenerate": 0,
+      "intersections": 0,
+      "nonlocal_close": 4269,
+      "normal_above_limit": 0,
+      "normal_ge90": 0,
+      "outside_area_limit": 0,
+      "triangles": 23592960,
+      "worst_angle": 59.896806814868675
+    },
+    "output_support": {
+      "added": 0,
+      "lost": 0,
+      "quads": 5882223
+    },
+    "proposal": {
+      "added_close": 232,
+      "added_intersections": 45,
+      "by_diagonal": [
+        47,
+        45
+      ],
+      "degenerate": 0,
+      "intersections": 92,
+      "nonlocal_close": 4363,
+      "normal_above_limit": 3769,
+      "normal_ge90": 560,
+      "outside_area_limit": 217,
+      "triangles": 23592960,
+      "worst_angle": 166.10328073113064
+    },
+    "proposal_coordinates_kept": 5941773,
+    "proposal_fraction": 0.9913661754695071,
+    "proposal_support": {
+      "added": 1437,
+      "lost": 4025,
+      "quads": 5879635
+    },
+    "separation": {
+      "largest_additional_move": 0.8126602198278818,
+      "moved": 122,
+      "status_counts": {
+        "applied": 2,
+        "unneeded": 46
+      }
+    },
+    "sites": 5993520
+  },
+  "targeted_cap": {
+    "baseline": {
+      "by_diagonal": [
+        0,
+        0
+      ],
+      "degenerate": 0,
+      "intersections": 0,
+      "nonlocal_close": 0,
+      "normal_above_limit": 0,
+      "normal_ge90": 0,
+      "outside_area_limit": 0,
+      "triangles": 2949120,
+      "worst_angle": 1.7075472925031877e-06
+    },
+    "below99": 6,
+    "full_fallback": 0,
+    "grids": 6,
+    "guard_before_repair": {
+      "added_close": 0,
+      "added_intersections": 0,
+      "by_diagonal": [
+        0,
+        0
+      ],
+      "degenerate": 0,
+      "intersections": 0,
+      "nonlocal_close": 0,
+      "normal_above_limit": 0,
+      "normal_ge90": 0,
+      "outside_area_limit": 0,
+      "triangles": 2949120,
+      "worst_angle": 59.68643082871429
+    },
+    "intact_vertices": 1279,
+    "mean_motion_retained": 0.9225317571965735,
+    "min_proposal_fraction": 0.9057542145517159,
+    "native_historical_pairs": 0,
+    "original_quads": 734364,
+    "output": {
+      "added_close": 0,
+      "added_intersections": 0,
+      "by_diagonal": [
+        0,
+        0
+      ],
+      "degenerate": 0,
+      "intersections": 0,
+      "nonlocal_close": 0,
+      "normal_above_limit": 0,
+      "normal_ge90": 0,
+      "outside_area_limit": 0,
+      "triangles": 2949120,
+      "worst_angle": 59.68643082871429
+    },
+    "output_support": {
+      "added": 0,
+      "lost": 0,
+      "quads": 734364
+    },
+    "proposal": {
+      "added_close": 0,
+      "added_intersections": 0,
+      "by_diagonal": [
+        0,
+        0
+      ],
+      "degenerate": 0,
+      "intersections": 0,
+      "nonlocal_close": 0,
+      "normal_above_limit": 1888,
+      "normal_ge90": 52,
+      "outside_area_limit": 0,
+      "triangles": 2949120,
+      "worst_angle": 100.13005748122096
+    },
+    "proposal_coordinates_kept": 697695,
+    "proposal_fraction": 0.9312657670283907,
+    "proposal_support": {
+      "added": 295,
+      "lost": 867,
+      "quads": 733792
+    },
+    "separation": {
+      "largest_additional_move": 0.0,
+      "moved": 0,
+      "status_counts": {
+        "unneeded": 6
+      }
+    },
+    "sites": 749190
+  },
+  "targeted_free": {
+    "baseline": {
+      "by_diagonal": [
+        0,
+        0
+      ],
+      "degenerate": 0,
+      "intersections": 0,
+      "nonlocal_close": 0,
+      "normal_above_limit": 0,
+      "normal_ge90": 0,
+      "outside_area_limit": 0,
+      "triangles": 2949120,
+      "worst_angle": 1.7075472925031877e-06
+    },
+    "below99": 5,
+    "full_fallback": 0,
+    "grids": 6,
+    "guard_before_repair": {
+      "added_close": 0,
+      "added_intersections": 0,
+      "by_diagonal": [
+        0,
+        0
+      ],
+      "degenerate": 0,
+      "intersections": 0,
+      "nonlocal_close": 0,
+      "normal_above_limit": 0,
+      "normal_ge90": 0,
+      "outside_area_limit": 0,
+      "triangles": 2949120,
+      "worst_angle": 59.88954860157124
+    },
+    "intact_vertices": 3357,
+    "mean_motion_retained": 0.940205360987697,
+    "min_proposal_fraction": 0.9433628318584071,
+    "native_historical_pairs": 0,
+    "original_quads": 734364,
+    "output": {
+      "added_close": 0,
+      "added_intersections": 0,
+      "by_diagonal": [
+        0,
+        0
+      ],
+      "degenerate": 0,
+      "intersections": 0,
+      "nonlocal_close": 0,
+      "normal_above_limit": 0,
+      "normal_ge90": 0,
+      "outside_area_limit": 0,
+      "triangles": 2949120,
+      "worst_angle": 59.88954860157124
+    },
+    "output_support": {
+      "added": 0,
+      "lost": 0,
+      "quads": 734364
+    },
+    "proposal": {
+      "added_close": 0,
+      "added_intersections": 0,
+      "by_diagonal": [
+        0,
+        0
+      ],
+      "degenerate": 0,
+      "intersections": 0,
+      "nonlocal_close": 0,
+      "normal_above_limit": 4005,
+      "normal_ge90": 64,
+      "outside_area_limit": 1,
+      "triangles": 2949120,
+      "worst_angle": 100.13005748122096
+    },
+    "proposal_coordinates_kept": 722193,
+    "proposal_fraction": 0.963965082288872,
+    "proposal_support": {
+      "added": 295,
+      "lost": 867,
+      "quads": 733792
+    },
+    "separation": {
+      "largest_additional_move": 0.0,
+      "moved": 0,
+      "status_counts": {
+        "unneeded": 6
+      }
+    },
+    "sites": 749190
+  }
+}

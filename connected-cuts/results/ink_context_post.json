@@ -1,0 +1,3419 @@
+{
+  "0139_bench": {
+    "charts": 26,
+    "classes": {
+      "ink": {
+        "n": 47348,
+        "thresholds": {
+          "20": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                14338,
+                14338,
+                14338,
+                14176
+              ],
+              "initial_margin": [
+                14338,
+                14338,
+                14338,
+                14176
+              ],
+              "margin": [
+                14338,
+                14338,
+                14338,
+                14176
+              ],
+              "strict": [
+                14338,
+                14338,
+                14338,
+                14176
+              ]
+            }
+          },
+          "40": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                20907,
+                20907,
+                20907,
+                20718
+              ],
+              "initial_margin": [
+                20907,
+                20907,
+                20907,
+                20718
+              ],
+              "margin": [
+                20907,
+                20907,
+                20907,
+                20718
+              ],
+              "strict": [
+                20907,
+                20907,
+                20907,
+                20718
+              ]
+            }
+          },
+          "80": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                22955,
+                22955,
+                22955,
+                22766
+              ],
+              "initial_margin": [
+                22955,
+                22955,
+                22955,
+                22766
+              ],
+              "margin": [
+                22955,
+                22955,
+                22955,
+                22766
+              ],
+              "strict": [
+                22955,
+                22955,
+                22955,
+                22766
+              ]
+            }
+          }
+        }
+      },
+      "no_ink": {
+        "n": 120955,
+        "thresholds": {
+          "20": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                30890,
+                30890,
+                30890,
+                30890
+              ],
+              "initial_margin": [
+                30890,
+                30890,
+                30890,
+                30890
+              ],
+              "margin": [
+                30890,
+                30890,
+                30890,
+                30890
+              ],
+              "strict": [
+                30890,
+                30890,
+                30890,
+                30890
+              ]
+            }
+          },
+          "40": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                43369,
+                43369,
+                43369,
+                43369
+              ],
+              "initial_margin": [
+                43369,
+                43369,
+                43369,
+                43369
+              ],
+              "margin": [
+                43369,
+                43369,
+                43369,
+                43369
+              ],
+              "strict": [
+                43369,
+                43369,
+                43369,
+                43369
+              ]
+            }
+          },
+          "80": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                48710,
+                48710,
+                48710,
+                48710
+              ],
+              "initial_margin": [
+                48710,
+                48710,
+                48710,
+                48710
+              ],
+              "margin": [
+                48710,
+                48710,
+                48710,
+                48710
+              ],
+              "strict": [
+                48710,
+                48710,
+                48710,
+                48710
+              ]
+            }
+          }
+        }
+      }
+    },
+    "context_radius": [
+      0,
+      2,
+      4,
+      8
+    ],
+    "ink_views40_radius4": {
+      "gains_including_repeats": 0,
+      "losses_including_repeats": 0,
+      "with_gain": 0,
+      "with_loss": 0
+    }
+  },
+  "0500a_bench": {
+    "charts": 19,
+    "classes": {
+      "ink": {
+        "n": 1063,
+        "thresholds": {
+          "20": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                9,
+                9,
+                9,
+                9
+              ],
+              "initial_margin": [
+                9,
+                9,
+                9,
+                9
+              ],
+              "margin": [
+                9,
+                9,
+                9,
+                9
+              ],
+              "strict": [
+                9,
+                9,
+                9,
+                9
+              ]
+            }
+          },
+          "40": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                733,
+                733,
+                731,
+                648
+              ],
+              "initial_margin": [
+                733,
+                733,
+                731,
+                648
+              ],
+              "margin": [
+                733,
+                733,
+                731,
+                648
+              ],
+              "strict": [
+                733,
+                733,
+                731,
+                648
+              ]
+            }
+          },
+          "80": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                1063,
+                1063,
+                1063,
+                899
+              ],
+              "initial_margin": [
+                1063,
+                1063,
+                1063,
+                899
+              ],
+              "margin": [
+                1063,
+                1063,
+                1063,
+                899
+              ],
+              "strict": [
+                1063,
+                1063,
+                1063,
+                899
+              ]
+            }
+          }
+        }
+      },
+      "no_ink": {
+        "n": 2303,
+        "thresholds": {
+          "20": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                897,
+                897,
+                888,
+                888
+              ],
+              "initial_margin": [
+                897,
+                897,
+                888,
+                888
+              ],
+              "margin": [
+                897,
+                897,
+                888,
+                888
+              ],
+              "strict": [
+                897,
+                897,
+                888,
+                888
+              ]
+            }
+          },
+          "40": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                1690,
+                1684,
+                1657,
+                1635
+              ],
+              "initial_margin": [
+                1690,
+                1684,
+                1657,
+                1635
+              ],
+              "margin": [
+                1690,
+                1684,
+                1657,
+                1635
+              ],
+              "strict": [
+                1690,
+                1684,
+                1657,
+                1635
+              ]
+            }
+          },
+          "80": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                2249,
+                2249,
+                2249,
+                2103
+              ],
+              "initial_margin": [
+                2249,
+                2249,
+                2249,
+                2103
+              ],
+              "margin": [
+                2249,
+                2249,
+                2249,
+                2103
+              ],
+              "strict": [
+                2249,
+                2249,
+                2249,
+                2103
+              ]
+            }
+          }
+        }
+      }
+    },
+    "context_radius": [
+      0,
+      2,
+      4,
+      8
+    ],
+    "ink_views40_radius4": {
+      "gains_including_repeats": 0,
+      "losses_including_repeats": 0,
+      "with_gain": 0,
+      "with_loss": 0
+    }
+  },
+  "0814_bench": {
+    "charts": 11,
+    "classes": {
+      "ink": {
+        "n": 2541,
+        "thresholds": {
+          "20": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                461,
+                461,
+                458,
+                453
+              ],
+              "initial_margin": [
+                461,
+                461,
+                458,
+                453
+              ],
+              "margin": [
+                461,
+                461,
+                458,
+                453
+              ],
+              "strict": [
+                461,
+                461,
+                458,
+                453
+              ]
+            }
+          },
+          "40": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                587,
+                587,
+                585,
+                581
+              ],
+              "initial_margin": [
+                587,
+                587,
+                585,
+                581
+              ],
+              "margin": [
+                587,
+                587,
+                585,
+                581
+              ],
+              "strict": [
+                587,
+                587,
+                585,
+                581
+              ]
+            }
+          },
+          "80": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                600,
+                600,
+                600,
+                596
+              ],
+              "initial_margin": [
+                600,
+                600,
+                600,
+                596
+              ],
+              "margin": [
+                600,
+                600,
+                600,
+                596
+              ],
+              "strict": [
+                600,
+                600,
+                600,
+                596
+              ]
+            }
+          }
+        }
+      },
+      "no_ink": {
+        "n": 5826,
+        "thresholds": {
+          "20": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                586,
+                586,
+                584,
+                527
+              ],
+              "initial_margin": [
+                586,
+                586,
+                584,
+                527
+              ],
+              "margin": [
+                586,
+                586,
+                584,
+                527
+              ],
+              "strict": [
+                586,
+                586,
+                584,
+                527
+              ]
+            }
+          },
+          "40": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                898,
+                898,
+                898,
+                819
+              ],
+              "initial_margin": [
+                898,
+                898,
+                898,
+                819
+              ],
+              "margin": [
+                898,
+                898,
+                898,
+                819
+              ],
+              "strict": [
+                898,
+                898,
+                898,
+                819
+              ]
+            }
+          },
+          "80": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                1051,
+                1051,
+                1051,
+                819
+              ],
+              "initial_margin": [
+                1051,
+                1051,
+                1051,
+                819
+              ],
+              "margin": [
+                1051,
+                1051,
+                1051,
+                819
+              ],
+              "strict": [
+                1051,
+                1051,
+                1051,
+                819
+              ]
+            }
+          }
+        }
+      }
+    },
+    "context_radius": [
+      0,
+      2,
+      4,
+      8
+    ],
+    "ink_views40_radius4": {
+      "gains_including_repeats": 0,
+      "losses_including_repeats": 0,
+      "with_gain": 0,
+      "with_loss": 0
+    }
+  },
+  "1667_bench": {
+    "charts": 20,
+    "classes": {
+      "air": {
+        "n": 8860,
+        "thresholds": {
+          "20": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                2044,
+                2044,
+                2044,
+                2044
+              ],
+              "initial_margin": [
+                2044,
+                2044,
+                2044,
+                2044
+              ],
+              "margin": [
+                2044,
+                2044,
+                2044,
+                2044
+              ],
+              "strict": [
+                2044,
+                2044,
+                2044,
+                2044
+              ]
+            }
+          },
+          "40": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                3868,
+                3868,
+                3868,
+                3854
+              ],
+              "initial_margin": [
+                3868,
+                3868,
+                3868,
+                3854
+              ],
+              "margin": [
+                3868,
+                3868,
+                3868,
+                3854
+              ],
+              "strict": [
+                3868,
+                3868,
+                3868,
+                3854
+              ]
+            }
+          },
+          "80": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                6988,
+                6988,
+                6988,
+                6988
+              ],
+              "initial_margin": [
+                6988,
+                6988,
+                6988,
+                6988
+              ],
+              "margin": [
+                6988,
+                6988,
+                6988,
+                6988
+              ],
+              "strict": [
+                6988,
+                6988,
+                6988,
+                6988
+              ]
+            }
+          }
+        }
+      },
+      "ink": {
+        "n": 432450,
+        "thresholds": {
+          "20": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  13,
+                  24,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  57,
+                  13,
+                  24,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                283315,
+                283029,
+                282732,
+                281957
+              ],
+              "initial_margin": [
+                283315,
+                283016,
+                282708,
+                281957
+              ],
+              "margin": [
+                283372,
+                283029,
+                282732,
+                281957
+              ],
+              "strict": [
+                283315,
+                283016,
+                282708,
+                281957
+              ]
+            }
+          },
+          "40": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  8,
+                  0,
+                  12
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  8,
+                  0,
+                  12
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                400910,
+                400869,
+                400857,
+                400600
+              ],
+              "initial_margin": [
+                400910,
+                400861,
+                400857,
+                400588
+              ],
+              "margin": [
+                400910,
+                400869,
+                400857,
+                400600
+              ],
+              "strict": [
+                400910,
+                400861,
+                400857,
+                400588
+              ]
+            }
+          },
+          "80": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                432045,
+                432045,
+                432045,
+                432045
+              ],
+              "initial_margin": [
+                432045,
+                432045,
+                432045,
+                432045
+              ],
+              "margin": [
+                432045,
+                432045,
+                432045,
+                432045
+              ],
+              "strict": [
+                432045,
+                432045,
+                432045,
+                432045
+              ]
+            }
+          }
+        }
+      },
+      "no_ink": {
+        "n": 587619,
+        "thresholds": {
+          "20": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  1,
+                  5,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  51,
+                  1,
+                  5,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                377091,
+                376666,
+                376477,
+                375623
+              ],
+              "initial_margin": [
+                377091,
+                376665,
+                376472,
+                375623
+              ],
+              "margin": [
+                377142,
+                376666,
+                376477,
+                375623
+              ],
+              "strict": [
+                377091,
+                376665,
+                376472,
+                375623
+              ]
+            }
+          },
+          "40": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  40,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  24,
+                  40,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                535200,
+                534843,
+                534726,
+                533967
+              ],
+              "initial_margin": [
+                535200,
+                534803,
+                534726,
+                533967
+              ],
+              "margin": [
+                535224,
+                534843,
+                534726,
+                533967
+              ],
+              "strict": [
+                535200,
+                534803,
+                534726,
+                533967
+              ]
+            }
+          },
+          "80": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                585430,
+                585430,
+                585430,
+                584990
+              ],
+              "initial_margin": [
+                585430,
+                585430,
+                585430,
+                584990
+              ],
+              "margin": [
+                585430,
+                585430,
+                585430,
+                584990
+              ],
+              "strict": [
+                585430,
+                585430,
+                585430,
+                584990
+              ]
+            }
+          }
+        }
+      },
+      "verso": {
+        "n": 8393,
+        "thresholds": {
+          "20": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  16,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  16,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                899,
+                899,
+                899,
+                880
+              ],
+              "initial_margin": [
+                899,
+                899,
+                883,
+                880
+              ],
+              "margin": [
+                899,
+                899,
+                899,
+                880
+              ],
+              "strict": [
+                899,
+                899,
+                883,
+                880
+              ]
+            }
+          },
+          "40": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                2527,
+                2527,
+                2527,
+                2508
+              ],
+              "initial_margin": [
+                2527,
+                2527,
+                2527,
+                2508
+              ],
+              "margin": [
+                2527,
+                2527,
+                2527,
+                2508
+              ],
+              "strict": [
+                2527,
+                2527,
+                2527,
+                2508
+              ]
+            }
+          },
+          "80": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                6366,
+                6366,
+                6366,
+                6363
+              ],
+              "initial_margin": [
+                6366,
+                6366,
+                6366,
+                6363
+              ],
+              "margin": [
+                6366,
+                6366,
+                6366,
+                6363
+              ],
+              "strict": [
+                6366,
+                6366,
+                6366,
+                6363
+              ]
+            }
+          }
+        }
+      },
+      "verso_fibre": {
+        "n": 18240,
+        "thresholds": {
+          "20": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                4102,
+                4102,
+                4094,
+                4094
+              ],
+              "initial_margin": [
+                4102,
+                4102,
+                4094,
+                4094
+              ],
+              "margin": [
+                4102,
+                4102,
+                4094,
+                4094
+              ],
+              "strict": [
+                4102,
+                4102,
+                4094,
+                4094
+              ]
+            }
+          },
+          "40": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                7083,
+                7081,
+                7081,
+                7081
+              ],
+              "initial_margin": [
+                7083,
+                7081,
+                7081,
+                7081
+              ],
+              "margin": [
+                7083,
+                7081,
+                7081,
+                7081
+              ],
+              "strict": [
+                7083,
+                7081,
+                7081,
+                7081
+              ]
+            }
+          },
+          "80": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                12487,
+                12487,
+                12487,
+                12451
+              ],
+              "initial_margin": [
+                12487,
+                12487,
+                12487,
+                12451
+              ],
+              "margin": [
+                12487,
+                12487,
+                12487,
+                12451
+              ],
+              "strict": [
+                12487,
+                12487,
+                12487,
+                12451
+              ]
+            }
+          }
+        }
+      }
+    },
+    "context_radius": [
+      0,
+      2,
+      4,
+      8
+    ],
+    "ink_views40_radius4": {
+      "gains_including_repeats": 282,
+      "losses_including_repeats": 0,
+      "with_gain": 1,
+      "with_loss": 0
+    }
+  },
+  "paris4_bench": {
+    "charts": 46,
+    "classes": {
+      "ink": {
+        "n": 8638,
+        "thresholds": {
+          "20": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                4529,
+                4487,
+                4437,
+                4385
+              ],
+              "initial_margin": [
+                4529,
+                4487,
+                4437,
+                4385
+              ],
+              "margin": [
+                4529,
+                4487,
+                4437,
+                4385
+              ],
+              "strict": [
+                4529,
+                4487,
+                4437,
+                4385
+              ]
+            }
+          },
+          "40": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                7084,
+                7068,
+                7068,
+                7067
+              ],
+              "initial_margin": [
+                7084,
+                7068,
+                7068,
+                7067
+              ],
+              "margin": [
+                7084,
+                7068,
+                7068,
+                7067
+              ],
+              "strict": [
+                7084,
+                7068,
+                7068,
+                7067
+              ]
+            }
+          },
+          "80": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                8510,
+                8510,
+                8510,
+                8510
+              ],
+              "initial_margin": [
+                8510,
+                8510,
+                8510,
+                8510
+              ],
+              "margin": [
+                8510,
+                8510,
+                8510,
+                8510
+              ],
+              "strict": [
+                8510,
+                8510,
+                8510,
+                8510
+              ]
+            }
+          }
+        }
+      },
+      "no_ink": {
+        "n": 34422,
+        "thresholds": {
+          "20": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                18716,
+                18689,
+                18648,
+                18548
+              ],
+              "initial_margin": [
+                18716,
+                18689,
+                18648,
+                18548
+              ],
+              "margin": [
+                18716,
+                18689,
+                18648,
+                18548
+              ],
+              "strict": [
+                18716,
+                18689,
+                18648,
+                18548
+              ]
+            }
+          },
+          "40": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                29115,
+                29084,
+                29072,
+                28981
+              ],
+              "initial_margin": [
+                29115,
+                29084,
+                29072,
+                28981
+              ],
+              "margin": [
+                29115,
+                29084,
+                29072,
+                28981
+              ],
+              "strict": [
+                29115,
+                29084,
+                29072,
+                28981
+              ]
+            }
+          },
+          "80": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                34047,
+                34016,
+                34014,
+                33974
+              ],
+              "initial_margin": [
+                34047,
+                34016,
+                34014,
+                33974
+              ],
+              "margin": [
+                34047,
+                34016,
+                34014,
+                33974
+              ],
+              "strict": [
+                34047,
+                34016,
+                34014,
+                33974
+              ]
+            }
+          }
+        }
+      }
+    },
+    "context_radius": [
+      0,
+      2,
+      4,
+      8
+    ],
+    "ink_views40_radius4": {
+      "gains_including_repeats": 0,
+      "losses_including_repeats": 0,
+      "with_gain": 0,
+      "with_loss": 0
+    }
+  },
+  "paris4_extra": {
+    "charts": 26,
+    "classes": {
+      "ink": {
+        "n": 8638,
+        "thresholds": {
+          "20": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                2017,
+                2017,
+                2017,
+                2017
+              ],
+              "initial_margin": [
+                2017,
+                2017,
+                2017,
+                2017
+              ],
+              "margin": [
+                2017,
+                2017,
+                2017,
+                2017
+              ],
+              "strict": [
+                2017,
+                2017,
+                2017,
+                2017
+              ]
+            }
+          },
+          "40": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                3968,
+                3968,
+                3968,
+                3968
+              ],
+              "initial_margin": [
+                3968,
+                3968,
+                3968,
+                3968
+              ],
+              "margin": [
+                3968,
+                3968,
+                3968,
+                3968
+              ],
+              "strict": [
+                3968,
+                3968,
+                3968,
+                3968
+              ]
+            }
+          },
+          "80": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                5455,
+                5455,
+                5455,
+                5455
+              ],
+              "initial_margin": [
+                5455,
+                5455,
+                5455,
+                5455
+              ],
+              "margin": [
+                5455,
+                5455,
+                5455,
+                5455
+              ],
+              "strict": [
+                5455,
+                5455,
+                5455,
+                5455
+              ]
+            }
+          }
+        }
+      },
+      "no_ink": {
+        "n": 34422,
+        "thresholds": {
+          "20": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                13840,
+                13823,
+                13821,
+                13762
+              ],
+              "initial_margin": [
+                13840,
+                13823,
+                13821,
+                13762
+              ],
+              "margin": [
+                13840,
+                13823,
+                13821,
+                13762
+              ],
+              "strict": [
+                13840,
+                13823,
+                13821,
+                13762
+              ]
+            }
+          },
+          "40": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                22653,
+                22634,
+                22630,
+                22508
+              ],
+              "initial_margin": [
+                22653,
+                22634,
+                22630,
+                22508
+              ],
+              "margin": [
+                22653,
+                22634,
+                22630,
+                22508
+              ],
+              "strict": [
+                22653,
+                22634,
+                22630,
+                22508
+              ]
+            }
+          },
+          "80": {
+            "pairs": {
+              "anchor_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "initial_margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "margin_vs_strict": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "anchor": [
+                28715,
+                28691,
+                28685,
+                28521
+              ],
+              "initial_margin": [
+                28715,
+                28691,
+                28685,
+                28521
+              ],
+              "margin": [
+                28715,
+                28691,
+                28685,
+                28521
+              ],
+              "strict": [
+                28715,
+                28691,
+                28685,
+                28521
+              ]
+            }
+          }
+        }
+      }
+    },
+    "context_radius": [
+      0,
+      2,
+      4,
+      8
+    ],
+    "ink_views40_radius4": {
+      "gains_including_repeats": 0,
+      "losses_including_repeats": 0,
+      "with_gain": 0,
+      "with_loss": 0
+    }
+  }
+}

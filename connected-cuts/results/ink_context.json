@@ -1,0 +1,6224 @@
+{
+  "0139_bench": {
+    "charts": 38,
+    "classes": {
+      "ink": {
+        "n": 47348,
+        "thresholds": {
+          "20": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                27560,
+                27560,
+                27560,
+                27031
+              ],
+              "early_strip": [
+                27560,
+                27560,
+                27560,
+                27031
+              ],
+              "late_prior": [
+                27560,
+                27560,
+                27560,
+                27031
+              ],
+              "late_strip": [
+                27560,
+                27560,
+                27560,
+                27031
+              ],
+              "original": [
+                27779,
+                27560,
+                27560,
+                27235
+              ],
+              "prior": [
+                27779,
+                27560,
+                27560,
+                27235
+              ],
+              "strip": [
+                27779,
+                27560,
+                27560,
+                27235
+              ]
+            }
+          },
+          "40": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                42234,
+                42234,
+                42234,
+                41389
+              ],
+              "early_strip": [
+                42234,
+                42234,
+                42234,
+                41389
+              ],
+              "late_prior": [
+                42234,
+                42234,
+                42234,
+                41389
+              ],
+              "late_strip": [
+                42234,
+                42234,
+                42234,
+                41389
+              ],
+              "original": [
+                42272,
+                42234,
+                42234,
+                41811
+              ],
+              "prior": [
+                42272,
+                42234,
+                42234,
+                41811
+              ],
+              "strip": [
+                42272,
+                42234,
+                42234,
+                41811
+              ]
+            }
+          },
+          "80": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                47348,
+                47348,
+                47348,
+                46465
+              ],
+              "early_strip": [
+                47348,
+                47348,
+                47348,
+                46465
+              ],
+              "late_prior": [
+                47348,
+                47348,
+                47348,
+                46465
+              ],
+              "late_strip": [
+                47348,
+                47348,
+                47348,
+                46465
+              ],
+              "original": [
+                47348,
+                47348,
+                47348,
+                46925
+              ],
+              "prior": [
+                47348,
+                47348,
+                47348,
+                46925
+              ],
+              "strip": [
+                47348,
+                47348,
+                47348,
+                46925
+              ]
+            }
+          }
+        }
+      },
+      "no_ink": {
+        "n": 120955,
+        "thresholds": {
+          "20": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                78516,
+                77803,
+                76496,
+                74772
+              ],
+              "early_strip": [
+                78516,
+                77803,
+                76496,
+                74772
+              ],
+              "late_prior": [
+                78516,
+                77803,
+                76496,
+                74772
+              ],
+              "late_strip": [
+                78516,
+                77803,
+                76496,
+                74772
+              ],
+              "original": [
+                78856,
+                78516,
+                78223,
+                75633
+              ],
+              "prior": [
+                78856,
+                78516,
+                78223,
+                75633
+              ],
+              "strip": [
+                78856,
+                78516,
+                78223,
+                75633
+              ]
+            }
+          },
+          "40": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                111169,
+                110924,
+                108691,
+                106315
+              ],
+              "early_strip": [
+                111169,
+                110924,
+                108691,
+                106315
+              ],
+              "late_prior": [
+                111169,
+                110924,
+                108691,
+                106315
+              ],
+              "late_strip": [
+                111169,
+                110924,
+                108691,
+                106315
+              ],
+              "original": [
+                111211,
+                111169,
+                111098,
+                107301
+              ],
+              "prior": [
+                111211,
+                111169,
+                111098,
+                107301
+              ],
+              "strip": [
+                111211,
+                111169,
+                111098,
+                107301
+              ]
+            }
+          },
+          "80": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                120903,
+                120903,
+                118779,
+                115992
+              ],
+              "early_strip": [
+                120903,
+                120903,
+                118779,
+                115992
+              ],
+              "late_prior": [
+                120903,
+                120903,
+                118779,
+                115992
+              ],
+              "late_strip": [
+                120903,
+                120903,
+                118779,
+                115992
+              ],
+              "original": [
+                120903,
+                120903,
+                120903,
+                117161
+              ],
+              "prior": [
+                120903,
+                120903,
+                120903,
+                117161
+              ],
+              "strip": [
+                120903,
+                120903,
+                120903,
+                117161
+              ]
+            }
+          }
+        }
+      }
+    },
+    "context_radius": [
+      0,
+      2,
+      4,
+      8
+    ],
+    "ink_views40_radius4": {
+      "gains_including_repeats": 0,
+      "losses_including_repeats": 0,
+      "with_gain": 0,
+      "with_loss": 0
+    }
+  },
+  "0500a_bench": {
+    "charts": 36,
+    "classes": {
+      "ink": {
+        "n": 1063,
+        "thresholds": {
+          "20": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                10,
+                10,
+                10,
+                10
+              ],
+              "early_strip": [
+                10,
+                10,
+                10,
+                10
+              ],
+              "late_prior": [
+                10,
+                10,
+                10,
+                10
+              ],
+              "late_strip": [
+                10,
+                10,
+                10,
+                10
+              ],
+              "original": [
+                140,
+                10,
+                10,
+                10
+              ],
+              "prior": [
+                140,
+                10,
+                10,
+                10
+              ],
+              "strip": [
+                140,
+                10,
+                10,
+                10
+              ]
+            }
+          },
+          "40": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                736,
+                736,
+                736,
+                684
+              ],
+              "early_strip": [
+                736,
+                736,
+                736,
+                684
+              ],
+              "late_prior": [
+                736,
+                736,
+                736,
+                684
+              ],
+              "late_strip": [
+                736,
+                736,
+                736,
+                684
+              ],
+              "original": [
+                800,
+                736,
+                736,
+                684
+              ],
+              "prior": [
+                800,
+                736,
+                736,
+                684
+              ],
+              "strip": [
+                800,
+                736,
+                736,
+                684
+              ]
+            }
+          },
+          "80": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                1063,
+                1063,
+                1063,
+                984
+              ],
+              "early_strip": [
+                1063,
+                1063,
+                1063,
+                984
+              ],
+              "late_prior": [
+                1063,
+                1063,
+                1063,
+                984
+              ],
+              "late_strip": [
+                1063,
+                1063,
+                1063,
+                984
+              ],
+              "original": [
+                1063,
+                1063,
+                1063,
+                984
+              ],
+              "prior": [
+                1063,
+                1063,
+                1063,
+                984
+              ],
+              "strip": [
+                1063,
+                1063,
+                1063,
+                984
+              ]
+            }
+          }
+        }
+      },
+      "no_ink": {
+        "n": 2303,
+        "thresholds": {
+          "20": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                896,
+                896,
+                884,
+                884
+              ],
+              "early_strip": [
+                896,
+                896,
+                884,
+                884
+              ],
+              "late_prior": [
+                896,
+                896,
+                884,
+                884
+              ],
+              "late_strip": [
+                896,
+                896,
+                884,
+                884
+              ],
+              "original": [
+                928,
+                896,
+                896,
+                884
+              ],
+              "prior": [
+                928,
+                896,
+                896,
+                884
+              ],
+              "strip": [
+                928,
+                896,
+                896,
+                884
+              ]
+            }
+          },
+          "40": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                1695,
+                1686,
+                1666,
+                1654
+              ],
+              "early_strip": [
+                1695,
+                1686,
+                1666,
+                1654
+              ],
+              "late_prior": [
+                1695,
+                1686,
+                1666,
+                1654
+              ],
+              "late_strip": [
+                1695,
+                1686,
+                1666,
+                1654
+              ],
+              "original": [
+                1744,
+                1695,
+                1695,
+                1659
+              ],
+              "prior": [
+                1744,
+                1695,
+                1695,
+                1659
+              ],
+              "strip": [
+                1744,
+                1695,
+                1695,
+                1659
+              ]
+            }
+          },
+          "80": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                2249,
+                2249,
+                2249,
+                2103
+              ],
+              "early_strip": [
+                2249,
+                2249,
+                2249,
+                2103
+              ],
+              "late_prior": [
+                2249,
+                2249,
+                2249,
+                2103
+              ],
+              "late_strip": [
+                2249,
+                2249,
+                2249,
+                2103
+              ],
+              "original": [
+                2251,
+                2249,
+                2249,
+                2240
+              ],
+              "prior": [
+                2251,
+                2249,
+                2249,
+                2240
+              ],
+              "strip": [
+                2251,
+                2249,
+                2249,
+                2240
+              ]
+            }
+          }
+        }
+      }
+    },
+    "context_radius": [
+      0,
+      2,
+      4,
+      8
+    ],
+    "ink_views40_radius4": {
+      "gains_including_repeats": 0,
+      "losses_including_repeats": 0,
+      "with_gain": 0,
+      "with_loss": 0
+    }
+  },
+  "0500b_extra": {
+    "charts": 7,
+    "classes": {
+      "ink": {
+        "n": 1063,
+        "thresholds": {
+          "20": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                493,
+                493,
+                493,
+                493
+              ],
+              "early_strip": [
+                493,
+                493,
+                493,
+                493
+              ],
+              "late_prior": [
+                493,
+                493,
+                493,
+                493
+              ],
+              "late_strip": [
+                493,
+                493,
+                493,
+                493
+              ],
+              "original": [
+                493,
+                493,
+                493,
+                493
+              ],
+              "prior": [
+                493,
+                493,
+                493,
+                493
+              ],
+              "strip": [
+                493,
+                493,
+                493,
+                493
+              ]
+            }
+          },
+          "40": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                1033,
+                1033,
+                1033,
+                1033
+              ],
+              "early_strip": [
+                1033,
+                1033,
+                1033,
+                1033
+              ],
+              "late_prior": [
+                1033,
+                1033,
+                1033,
+                1033
+              ],
+              "late_strip": [
+                1033,
+                1033,
+                1033,
+                1033
+              ],
+              "original": [
+                1033,
+                1033,
+                1033,
+                1033
+              ],
+              "prior": [
+                1033,
+                1033,
+                1033,
+                1033
+              ],
+              "strip": [
+                1033,
+                1033,
+                1033,
+                1033
+              ]
+            }
+          },
+          "80": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                1063,
+                1063,
+                1063,
+                1063
+              ],
+              "early_strip": [
+                1063,
+                1063,
+                1063,
+                1063
+              ],
+              "late_prior": [
+                1063,
+                1063,
+                1063,
+                1063
+              ],
+              "late_strip": [
+                1063,
+                1063,
+                1063,
+                1063
+              ],
+              "original": [
+                1063,
+                1063,
+                1063,
+                1063
+              ],
+              "prior": [
+                1063,
+                1063,
+                1063,
+                1063
+              ],
+              "strip": [
+                1063,
+                1063,
+                1063,
+                1063
+              ]
+            }
+          }
+        }
+      },
+      "no_ink": {
+        "n": 2303,
+        "thresholds": {
+          "20": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                800,
+                800,
+                800,
+                800
+              ],
+              "early_strip": [
+                800,
+                800,
+                800,
+                800
+              ],
+              "late_prior": [
+                800,
+                800,
+                800,
+                800
+              ],
+              "late_strip": [
+                800,
+                800,
+                800,
+                800
+              ],
+              "original": [
+                800,
+                800,
+                800,
+                800
+              ],
+              "prior": [
+                800,
+                800,
+                800,
+                800
+              ],
+              "strip": [
+                800,
+                800,
+                800,
+                800
+              ]
+            }
+          },
+          "40": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                1715,
+                1715,
+                1715,
+                1715
+              ],
+              "early_strip": [
+                1715,
+                1715,
+                1715,
+                1715
+              ],
+              "late_prior": [
+                1715,
+                1715,
+                1715,
+                1715
+              ],
+              "late_strip": [
+                1715,
+                1715,
+                1715,
+                1715
+              ],
+              "original": [
+                1715,
+                1715,
+                1715,
+                1715
+              ],
+              "prior": [
+                1715,
+                1715,
+                1715,
+                1715
+              ],
+              "strip": [
+                1715,
+                1715,
+                1715,
+                1715
+              ]
+            }
+          },
+          "80": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                2191,
+                2191,
+                2191,
+                2191
+              ],
+              "early_strip": [
+                2191,
+                2191,
+                2191,
+                2191
+              ],
+              "late_prior": [
+                2191,
+                2191,
+                2191,
+                2191
+              ],
+              "late_strip": [
+                2191,
+                2191,
+                2191,
+                2191
+              ],
+              "original": [
+                2191,
+                2191,
+                2191,
+                2191
+              ],
+              "prior": [
+                2191,
+                2191,
+                2191,
+                2191
+              ],
+              "strip": [
+                2191,
+                2191,
+                2191,
+                2191
+              ]
+            }
+          }
+        }
+      }
+    },
+    "context_radius": [
+      0,
+      2,
+      4,
+      8
+    ],
+    "ink_views40_radius4": {
+      "gains_including_repeats": 0,
+      "losses_including_repeats": 0,
+      "with_gain": 0,
+      "with_loss": 0
+    }
+  },
+  "0814_bench": {
+    "charts": 13,
+    "classes": {
+      "ink": {
+        "n": 2541,
+        "thresholds": {
+          "20": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                473,
+                473,
+                459,
+                459
+              ],
+              "early_strip": [
+                473,
+                473,
+                459,
+                459
+              ],
+              "late_prior": [
+                473,
+                473,
+                459,
+                459
+              ],
+              "late_strip": [
+                473,
+                473,
+                459,
+                459
+              ],
+              "original": [
+                1763,
+                1744,
+                1569,
+                1146
+              ],
+              "prior": [
+                1763,
+                1744,
+                1569,
+                1146
+              ],
+              "strip": [
+                1763,
+                1744,
+                1569,
+                1146
+              ]
+            }
+          },
+          "40": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                600,
+                600,
+                588,
+                588
+              ],
+              "early_strip": [
+                600,
+                600,
+                588,
+                588
+              ],
+              "late_prior": [
+                600,
+                600,
+                588,
+                588
+              ],
+              "late_strip": [
+                600,
+                600,
+                588,
+                588
+              ],
+              "original": [
+                2289,
+                2270,
+                2052,
+                1498
+              ],
+              "prior": [
+                2289,
+                2270,
+                2052,
+                1498
+              ],
+              "strip": [
+                2289,
+                2270,
+                2052,
+                1498
+              ]
+            }
+          },
+          "80": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                600,
+                600,
+                600,
+                600
+              ],
+              "early_strip": [
+                600,
+                600,
+                600,
+                600
+              ],
+              "late_prior": [
+                600,
+                600,
+                600,
+                600
+              ],
+              "late_strip": [
+                600,
+                600,
+                600,
+                600
+              ],
+              "original": [
+                2541,
+                2522,
+                2304,
+                1661
+              ],
+              "prior": [
+                2541,
+                2522,
+                2304,
+                1661
+              ],
+              "strip": [
+                2541,
+                2522,
+                2304,
+                1661
+              ]
+            }
+          }
+        }
+      },
+      "no_ink": {
+        "n": 5826,
+        "thresholds": {
+          "20": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                648,
+                648,
+                648,
+                648
+              ],
+              "early_strip": [
+                648,
+                648,
+                648,
+                648
+              ],
+              "late_prior": [
+                648,
+                648,
+                648,
+                648
+              ],
+              "late_strip": [
+                648,
+                648,
+                648,
+                648
+              ],
+              "original": [
+                3225,
+                3225,
+                3222,
+                2877
+              ],
+              "prior": [
+                3225,
+                3225,
+                3222,
+                2877
+              ],
+              "strip": [
+                3225,
+                3225,
+                3222,
+                2877
+              ]
+            }
+          },
+          "40": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                898,
+                898,
+                898,
+                898
+              ],
+              "early_strip": [
+                898,
+                898,
+                898,
+                898
+              ],
+              "late_prior": [
+                898,
+                898,
+                898,
+                898
+              ],
+              "late_strip": [
+                898,
+                898,
+                898,
+                898
+              ],
+              "original": [
+                4828,
+                4828,
+                4828,
+                4016
+              ],
+              "prior": [
+                4828,
+                4828,
+                4828,
+                4016
+              ],
+              "strip": [
+                4828,
+                4828,
+                4828,
+                4016
+              ]
+            }
+          },
+          "80": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                1051,
+                1051,
+                1051,
+                898
+              ],
+              "early_strip": [
+                1051,
+                1051,
+                1051,
+                898
+              ],
+              "late_prior": [
+                1051,
+                1051,
+                1051,
+                898
+              ],
+              "late_strip": [
+                1051,
+                1051,
+                1051,
+                898
+              ],
+              "original": [
+                5825,
+                5825,
+                5825,
+                4893
+              ],
+              "prior": [
+                5825,
+                5825,
+                5825,
+                4893
+              ],
+              "strip": [
+                5825,
+                5825,
+                5825,
+                4893
+              ]
+            }
+          }
+        }
+      }
+    },
+    "context_radius": [
+      0,
+      2,
+      4,
+      8
+    ],
+    "ink_views40_radius4": {
+      "gains_including_repeats": 0,
+      "losses_including_repeats": 0,
+      "with_gain": 0,
+      "with_loss": 0
+    }
+  },
+  "1667_bench": {
+    "charts": 20,
+    "classes": {
+      "air": {
+        "n": 8860,
+        "thresholds": {
+          "20": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                2045,
+                2045,
+                2045,
+                2032
+              ],
+              "early_strip": [
+                2045,
+                2045,
+                2045,
+                2032
+              ],
+              "late_prior": [
+                2045,
+                2045,
+                2045,
+                2032
+              ],
+              "late_strip": [
+                2045,
+                2045,
+                2045,
+                2032
+              ],
+              "original": [
+                2045,
+                2045,
+                2045,
+                2045
+              ],
+              "prior": [
+                2045,
+                2045,
+                2045,
+                2045
+              ],
+              "strip": [
+                2045,
+                2045,
+                2045,
+                2045
+              ]
+            }
+          },
+          "40": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                3911,
+                3911,
+                3911,
+                3892
+              ],
+              "early_strip": [
+                3911,
+                3911,
+                3911,
+                3892
+              ],
+              "late_prior": [
+                3911,
+                3911,
+                3911,
+                3892
+              ],
+              "late_strip": [
+                3911,
+                3911,
+                3911,
+                3892
+              ],
+              "original": [
+                3911,
+                3911,
+                3911,
+                3911
+              ],
+              "prior": [
+                3911,
+                3911,
+                3911,
+                3911
+              ],
+              "strip": [
+                3911,
+                3911,
+                3911,
+                3911
+              ]
+            }
+          },
+          "80": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                7049,
+                7049,
+                7049,
+                7049
+              ],
+              "early_strip": [
+                7049,
+                7049,
+                7049,
+                7049
+              ],
+              "late_prior": [
+                7049,
+                7049,
+                7049,
+                7049
+              ],
+              "late_strip": [
+                7049,
+                7049,
+                7049,
+                7049
+              ],
+              "original": [
+                7049,
+                7049,
+                7049,
+                7049
+              ],
+              "prior": [
+                7049,
+                7049,
+                7049,
+                7049
+              ],
+              "strip": [
+                7049,
+                7049,
+                7049,
+                7049
+              ]
+            }
+          }
+        }
+      },
+      "ink": {
+        "n": 432450,
+        "thresholds": {
+          "20": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  24,
+                  24,
+                  24,
+                  35
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  49,
+                  76,
+                  147,
+                  46
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  25,
+                  76,
+                  147,
+                  35
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  24,
+                  24,
+                  24
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  24,
+                  24,
+                  24
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                301547,
+                301263,
+                300969,
+                300329
+              ],
+              "early_strip": [
+                301571,
+                301287,
+                300993,
+                300364
+              ],
+              "late_prior": [
+                301596,
+                301339,
+                301116,
+                300375
+              ],
+              "late_strip": [
+                301596,
+                301363,
+                301140,
+                300399
+              ],
+              "original": [
+                302389,
+                302098,
+                301867,
+                301385
+              ],
+              "prior": [
+                302365,
+                302034,
+                301742,
+                301131
+              ],
+              "strip": [
+                302365,
+                302058,
+                301766,
+                301155
+              ]
+            }
+          },
+          "40": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  20,
+                  20,
+                  20,
+                  27
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  20,
+                  14,
+                  5,
+                  27
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  14,
+                  5,
+                  20
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  20,
+                  20,
+                  20
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  20,
+                  20,
+                  20
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                409977,
+                409898,
+                409891,
+                409740
+              ],
+              "early_strip": [
+                409997,
+                409918,
+                409911,
+                409767
+              ],
+              "late_prior": [
+                409997,
+                409912,
+                409896,
+                409767
+              ],
+              "late_strip": [
+                409997,
+                409932,
+                409916,
+                409787
+              ],
+              "original": [
+                410155,
+                410051,
+                409946,
+                409944
+              ],
+              "prior": [
+                410155,
+                410031,
+                409912,
+                409905
+              ],
+              "strip": [
+                410155,
+                410051,
+                409932,
+                409925
+              ]
+            }
+          },
+          "80": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                432189,
+                432189,
+                432189,
+                432189
+              ],
+              "early_strip": [
+                432189,
+                432189,
+                432189,
+                432189
+              ],
+              "late_prior": [
+                432189,
+                432189,
+                432189,
+                432189
+              ],
+              "late_strip": [
+                432189,
+                432189,
+                432189,
+                432189
+              ],
+              "original": [
+                432189,
+                432189,
+                432189,
+                432189
+              ],
+              "prior": [
+                432189,
+                432189,
+                432189,
+                432189
+              ],
+              "strip": [
+                432189,
+                432189,
+                432189,
+                432189
+              ]
+            }
+          }
+        }
+      },
+      "no_ink": {
+        "n": 587619,
+        "thresholds": {
+          "20": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  11,
+                  0,
+                  7,
+                  20
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  46,
+                  18,
+                  41,
+                  75
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  35,
+                  18,
+                  34,
+                  55
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  82
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                404750,
+                404286,
+                403957,
+                403074
+              ],
+              "early_strip": [
+                404761,
+                404286,
+                403964,
+                403094
+              ],
+              "late_prior": [
+                404796,
+                404304,
+                403998,
+                403149
+              ],
+              "late_strip": [
+                404796,
+                404304,
+                403998,
+                403149
+              ],
+              "original": [
+                405985,
+                405643,
+                405074,
+                404154
+              ],
+              "prior": [
+                405985,
+                405608,
+                405021,
+                404038
+              ],
+              "strip": [
+                405985,
+                405608,
+                405021,
+                403956
+              ]
+            }
+          },
+          "40": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  73,
+                  65,
+                  4,
+                  14
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  73,
+                  65,
+                  4,
+                  14
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  72
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                547682,
+                547416,
+                547305,
+                546730
+              ],
+              "early_strip": [
+                547682,
+                547416,
+                547305,
+                546730
+              ],
+              "late_prior": [
+                547755,
+                547481,
+                547309,
+                546744
+              ],
+              "late_strip": [
+                547755,
+                547481,
+                547309,
+                546744
+              ],
+              "original": [
+                548203,
+                548021,
+                547926,
+                547554
+              ],
+              "prior": [
+                548203,
+                547962,
+                547804,
+                547352
+              ],
+              "strip": [
+                548203,
+                547962,
+                547804,
+                547280
+              ]
+            }
+          },
+          "80": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                586242,
+                586242,
+                586242,
+                585808
+              ],
+              "early_strip": [
+                586242,
+                586242,
+                586242,
+                585808
+              ],
+              "late_prior": [
+                586242,
+                586242,
+                586242,
+                585808
+              ],
+              "late_strip": [
+                586242,
+                586242,
+                586242,
+                585808
+              ],
+              "original": [
+                586269,
+                586242,
+                586242,
+                586242
+              ],
+              "prior": [
+                586269,
+                586242,
+                586242,
+                586242
+              ],
+              "strip": [
+                586269,
+                586242,
+                586242,
+                586242
+              ]
+            }
+          }
+        }
+      },
+      "verso": {
+        "n": 8393,
+        "thresholds": {
+          "20": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  8,
+                  5
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  8,
+                  5
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                823,
+                823,
+                815,
+                810
+              ],
+              "early_strip": [
+                823,
+                823,
+                815,
+                810
+              ],
+              "late_prior": [
+                823,
+                823,
+                823,
+                815
+              ],
+              "late_strip": [
+                823,
+                823,
+                823,
+                815
+              ],
+              "original": [
+                823,
+                823,
+                823,
+                823
+              ],
+              "prior": [
+                823,
+                823,
+                823,
+                815
+              ],
+              "strip": [
+                823,
+                823,
+                823,
+                815
+              ]
+            }
+          },
+          "40": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  18
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  18
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                2576,
+                2576,
+                2576,
+                2558
+              ],
+              "early_strip": [
+                2576,
+                2576,
+                2576,
+                2558
+              ],
+              "late_prior": [
+                2576,
+                2576,
+                2576,
+                2576
+              ],
+              "late_strip": [
+                2576,
+                2576,
+                2576,
+                2576
+              ],
+              "original": [
+                2576,
+                2576,
+                2576,
+                2576
+              ],
+              "prior": [
+                2576,
+                2576,
+                2576,
+                2576
+              ],
+              "strip": [
+                2576,
+                2576,
+                2576,
+                2576
+              ]
+            }
+          },
+          "80": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                6433,
+                6433,
+                6433,
+                6433
+              ],
+              "early_strip": [
+                6433,
+                6433,
+                6433,
+                6433
+              ],
+              "late_prior": [
+                6433,
+                6433,
+                6433,
+                6433
+              ],
+              "late_strip": [
+                6433,
+                6433,
+                6433,
+                6433
+              ],
+              "original": [
+                6433,
+                6433,
+                6433,
+                6433
+              ],
+              "prior": [
+                6433,
+                6433,
+                6433,
+                6433
+              ],
+              "strip": [
+                6433,
+                6433,
+                6433,
+                6433
+              ]
+            }
+          }
+        }
+      },
+      "verso_fibre": {
+        "n": 18240,
+        "thresholds": {
+          "20": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  8,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  8,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                4200,
+                4200,
+                4192,
+                4188
+              ],
+              "early_strip": [
+                4200,
+                4200,
+                4192,
+                4188
+              ],
+              "late_prior": [
+                4200,
+                4200,
+                4200,
+                4188
+              ],
+              "late_strip": [
+                4200,
+                4200,
+                4200,
+                4188
+              ],
+              "original": [
+                4200,
+                4200,
+                4200,
+                4200
+              ],
+              "prior": [
+                4200,
+                4200,
+                4200,
+                4188
+              ],
+              "strip": [
+                4200,
+                4200,
+                4200,
+                4188
+              ]
+            }
+          },
+          "40": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  1,
+                  1,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  1,
+                  1,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                7247,
+                7246,
+                7246,
+                7246
+              ],
+              "early_strip": [
+                7247,
+                7246,
+                7246,
+                7246
+              ],
+              "late_prior": [
+                7247,
+                7247,
+                7247,
+                7246
+              ],
+              "late_strip": [
+                7247,
+                7247,
+                7247,
+                7246
+              ],
+              "original": [
+                7247,
+                7247,
+                7247,
+                7247
+              ],
+              "prior": [
+                7247,
+                7247,
+                7247,
+                7246
+              ],
+              "strip": [
+                7247,
+                7247,
+                7247,
+                7246
+              ]
+            }
+          },
+          "80": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  26
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  26
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                12686,
+                12686,
+                12686,
+                12660
+              ],
+              "early_strip": [
+                12686,
+                12686,
+                12686,
+                12660
+              ],
+              "late_prior": [
+                12686,
+                12686,
+                12686,
+                12686
+              ],
+              "late_strip": [
+                12686,
+                12686,
+                12686,
+                12686
+              ],
+              "original": [
+                12686,
+                12686,
+                12686,
+                12686
+              ],
+              "prior": [
+                12686,
+                12686,
+                12686,
+                12686
+              ],
+              "strip": [
+                12686,
+                12686,
+                12686,
+                12686
+              ]
+            }
+          }
+        }
+      }
+    },
+    "context_radius": [
+      0,
+      2,
+      4,
+      8
+    ],
+    "ink_views40_radius4": {
+      "gains_including_repeats": 156,
+      "losses_including_repeats": 0,
+      "with_gain": 1,
+      "with_loss": 0
+    }
+  },
+  "paris4_bench": {
+    "charts": 55,
+    "classes": {
+      "ink": {
+        "n": 8638,
+        "thresholds": {
+          "20": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                5357,
+                5351,
+                5274,
+                5274
+              ],
+              "early_strip": [
+                5357,
+                5351,
+                5274,
+                5274
+              ],
+              "late_prior": [
+                5357,
+                5351,
+                5274,
+                5274
+              ],
+              "late_strip": [
+                5357,
+                5351,
+                5274,
+                5274
+              ],
+              "original": [
+                5357,
+                5357,
+                5357,
+                5274
+              ],
+              "prior": [
+                5357,
+                5357,
+                5357,
+                5274
+              ],
+              "strip": [
+                5357,
+                5357,
+                5357,
+                5274
+              ]
+            }
+          },
+          "40": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                7501,
+                7501,
+                7496,
+                7496
+              ],
+              "early_strip": [
+                7501,
+                7501,
+                7496,
+                7496
+              ],
+              "late_prior": [
+                7501,
+                7501,
+                7496,
+                7496
+              ],
+              "late_strip": [
+                7501,
+                7501,
+                7496,
+                7496
+              ],
+              "original": [
+                7522,
+                7522,
+                7522,
+                7517
+              ],
+              "prior": [
+                7522,
+                7522,
+                7522,
+                7517
+              ],
+              "strip": [
+                7522,
+                7522,
+                7522,
+                7517
+              ]
+            }
+          },
+          "80": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                8534,
+                8534,
+                8534,
+                8534
+              ],
+              "early_strip": [
+                8534,
+                8534,
+                8534,
+                8534
+              ],
+              "late_prior": [
+                8534,
+                8534,
+                8534,
+                8534
+              ],
+              "late_strip": [
+                8534,
+                8534,
+                8534,
+                8534
+              ],
+              "original": [
+                8555,
+                8555,
+                8555,
+                8555
+              ],
+              "prior": [
+                8555,
+                8555,
+                8555,
+                8555
+              ],
+              "strip": [
+                8555,
+                8555,
+                8555,
+                8555
+              ]
+            }
+          }
+        }
+      },
+      "no_ink": {
+        "n": 34422,
+        "thresholds": {
+          "20": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  17,
+                  20
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  17,
+                  20
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                20161,
+                20134,
+                20112,
+                19988
+              ],
+              "early_strip": [
+                20161,
+                20134,
+                20112,
+                19988
+              ],
+              "late_prior": [
+                20161,
+                20134,
+                20129,
+                20008
+              ],
+              "late_strip": [
+                20161,
+                20134,
+                20129,
+                20008
+              ],
+              "original": [
+                20239,
+                20239,
+                20239,
+                20237
+              ],
+              "prior": [
+                20239,
+                20239,
+                20239,
+                20183
+              ],
+              "strip": [
+                20239,
+                20239,
+                20239,
+                20183
+              ]
+            }
+          },
+          "40": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  9
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  9
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                29931,
+                29900,
+                29896,
+                29806
+              ],
+              "early_strip": [
+                29931,
+                29900,
+                29896,
+                29806
+              ],
+              "late_prior": [
+                29931,
+                29900,
+                29896,
+                29815
+              ],
+              "late_strip": [
+                29931,
+                29900,
+                29896,
+                29815
+              ],
+              "original": [
+                30040,
+                30040,
+                30040,
+                30040
+              ],
+              "prior": [
+                30040,
+                30040,
+                30040,
+                30028
+              ],
+              "strip": [
+                30040,
+                30040,
+                30040,
+                30028
+              ]
+            }
+          },
+          "80": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  13
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  13
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                34066,
+                34036,
+                34035,
+                33992
+              ],
+              "early_strip": [
+                34066,
+                34036,
+                34035,
+                33992
+              ],
+              "late_prior": [
+                34066,
+                34036,
+                34035,
+                34005
+              ],
+              "late_strip": [
+                34066,
+                34036,
+                34035,
+                34005
+              ],
+              "original": [
+                34183,
+                34183,
+                34183,
+                34183
+              ],
+              "prior": [
+                34183,
+                34183,
+                34183,
+                34171
+              ],
+              "strip": [
+                34183,
+                34183,
+                34183,
+                34171
+              ]
+            }
+          }
+        }
+      }
+    },
+    "context_radius": [
+      0,
+      2,
+      4,
+      8
+    ],
+    "ink_views40_radius4": {
+      "gains_including_repeats": 0,
+      "losses_including_repeats": 0,
+      "with_gain": 0,
+      "with_loss": 0
+    }
+  },
+  "paris4_extra": {
+    "charts": 26,
+    "classes": {
+      "ink": {
+        "n": 8638,
+        "thresholds": {
+          "20": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                2036,
+                2036,
+                2036,
+                2036
+              ],
+              "early_strip": [
+                2036,
+                2036,
+                2036,
+                2036
+              ],
+              "late_prior": [
+                2036,
+                2036,
+                2036,
+                2036
+              ],
+              "late_strip": [
+                2036,
+                2036,
+                2036,
+                2036
+              ],
+              "original": [
+                2036,
+                2036,
+                2036,
+                2036
+              ],
+              "prior": [
+                2036,
+                2036,
+                2036,
+                2036
+              ],
+              "strip": [
+                2036,
+                2036,
+                2036,
+                2036
+              ]
+            }
+          },
+          "40": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  3
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  3
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                3920,
+                3920,
+                3920,
+                3917
+              ],
+              "early_strip": [
+                3920,
+                3920,
+                3920,
+                3920
+              ],
+              "late_prior": [
+                3920,
+                3920,
+                3920,
+                3920
+              ],
+              "late_strip": [
+                3920,
+                3920,
+                3920,
+                3920
+              ],
+              "original": [
+                3920,
+                3920,
+                3920,
+                3920
+              ],
+              "prior": [
+                3920,
+                3920,
+                3920,
+                3920
+              ],
+              "strip": [
+                3920,
+                3920,
+                3920,
+                3920
+              ]
+            }
+          },
+          "80": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  2,
+                  48
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  2,
+                  8
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  40
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  40
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                5459,
+                5459,
+                5457,
+                5411
+              ],
+              "early_strip": [
+                5459,
+                5459,
+                5459,
+                5459
+              ],
+              "late_prior": [
+                5459,
+                5459,
+                5459,
+                5419
+              ],
+              "late_strip": [
+                5459,
+                5459,
+                5459,
+                5459
+              ],
+              "original": [
+                5480,
+                5480,
+                5480,
+                5480
+              ],
+              "prior": [
+                5480,
+                5480,
+                5480,
+                5440
+              ],
+              "strip": [
+                5480,
+                5480,
+                5480,
+                5480
+              ]
+            }
+          }
+        }
+      },
+      "no_ink": {
+        "n": 34422,
+        "thresholds": {
+          "20": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  1,
+                  92
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  15,
+                  7,
+                  1,
+                  85
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  15,
+                  7,
+                  0,
+                  44
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  51
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  51
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                13896,
+                13871,
+                13858,
+                13700
+              ],
+              "early_strip": [
+                13896,
+                13871,
+                13859,
+                13792
+              ],
+              "late_prior": [
+                13911,
+                13878,
+                13859,
+                13785
+              ],
+              "late_strip": [
+                13911,
+                13878,
+                13859,
+                13836
+              ],
+              "original": [
+                13996,
+                13996,
+                13996,
+                13978
+              ],
+              "prior": [
+                13996,
+                13981,
+                13974,
+                13905
+              ],
+              "strip": [
+                13996,
+                13981,
+                13974,
+                13956
+              ]
+            }
+          },
+          "40": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  0,
+                  10,
+                  112
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  16,
+                  10,
+                  10,
+                  118
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  16,
+                  10,
+                  0,
+                  74
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  71
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  3
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  0,
+                  71
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  3
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                22827,
+                22794,
+                22772,
+                22558
+              ],
+              "early_strip": [
+                22827,
+                22794,
+                22782,
+                22670
+              ],
+              "late_prior": [
+                22843,
+                22804,
+                22782,
+                22676
+              ],
+              "late_strip": [
+                22843,
+                22804,
+                22782,
+                22744
+              ],
+              "original": [
+                22950,
+                22950,
+                22950,
+                22924
+              ],
+              "prior": [
+                22950,
+                22934,
+                22924,
+                22823
+              ],
+              "strip": [
+                22950,
+                22934,
+                22924,
+                22891
+              ]
+            }
+          },
+          "80": {
+            "pairs": {
+              "early_strip_vs_early_prior": {
+                "gained": [
+                  0,
+                  10,
+                  18,
+                  167
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_prior_vs_early_prior": {
+                "gained": [
+                  5,
+                  20,
+                  11,
+                  147
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_early_strip": {
+                "gained": [
+                  5,
+                  10,
+                  3,
+                  77
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "late_strip_vs_late_prior": {
+                "gained": [
+                  0,
+                  0,
+                  10,
+                  100
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  3
+                ]
+              },
+              "strip_vs_prior": {
+                "gained": [
+                  0,
+                  0,
+                  10,
+                  100
+                ],
+                "lost": [
+                  0,
+                  0,
+                  0,
+                  3
+                ]
+              }
+            },
+            "totals": {
+              "early_prior": [
+                28678,
+                28635,
+                28612,
+                28318
+              ],
+              "early_strip": [
+                28678,
+                28645,
+                28630,
+                28485
+              ],
+              "late_prior": [
+                28683,
+                28655,
+                28623,
+                28465
+              ],
+              "late_strip": [
+                28683,
+                28655,
+                28633,
+                28562
+              ],
+              "original": [
+                28808,
+                28808,
+                28808,
+                28778
+              ],
+              "prior": [
+                28808,
+                28803,
+                28783,
+                28651
+              ],
+              "strip": [
+                28808,
+                28803,
+                28793,
+                28748
+              ]
+            }
+          }
+        }
+      }
+    },
+    "context_radius": [
+      0,
+      2,
+      4,
+      8
+    ],
+    "ink_views40_radius4": {
+      "gains_including_repeats": 0,
+      "losses_including_repeats": 0,
+      "with_gain": 0,
+      "with_loss": 0
+    }
+  }
+}

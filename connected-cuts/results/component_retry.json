@@ -1,0 +1,93 @@
+{
+  "bench_4": {
+    "excluded_historical": [
+      0.8817263232303725,
+      0.8999227612430866
+    ],
+    "excluded_union": [
+      0.8814191514692342,
+      0.8995113866570716
+    ],
+    "extra_rescues": 0,
+    "final_pass": 271,
+    "fixed_upper_historical_count": 271,
+    "fixed_upper_union_count": 271,
+    "gains": [],
+    "n": 273,
+    "strict_before": 271,
+    "tested": 2,
+    "unchanged_and_rechecked": true
+  },
+  "bench_8": {
+    "excluded_historical": [
+      0.8814136228998766,
+      0.8999227612430866
+    ],
+    "excluded_union": [
+      0.8810962263255793,
+      0.8995113866570716
+    ],
+    "extra_rescues": 0,
+    "final_pass": 271,
+    "fixed_upper_historical_count": 271,
+    "fixed_upper_union_count": 271,
+    "gains": [],
+    "n": 273,
+    "strict_before": 271,
+    "tested": 2,
+    "unchanged_and_rechecked": true
+  },
+  "extra_4": {
+    "excluded_historical": [
+      0.7974665216915148,
+      0.8006499777111434,
+      0.8236345276951595
+    ],
+    "excluded_union": [
+      0.7974665216915148,
+      0.8006499777111434,
+      0.8236345276951595
+    ],
+    "extra_rescues": 2,
+    "final_pass": 39,
+    "fixed_upper_historical_count": 39,
+    "fixed_upper_union_count": 39,
+    "gains": [
+      {
+        "after": 0.9166296817620018,
+        "delta_coverage_pp": 0.0026968547726435865,
+        "delta_quads": -33,
+        "prior": 0.5961501395452721
+      },
+      {
+        "after": 0.9441783645981673,
+        "delta_coverage_pp": -0.0016850689331104896,
+        "delta_quads": -22,
+        "prior": 0.4110113228513643
+      }
+    ],
+    "n": 42,
+    "strict_before": 37,
+    "tested": 5,
+    "unchanged_and_rechecked": true
+  },
+  "extra_8": {
+    "excluded_historical": [
+      0.6927780561357785,
+      0.8140457266994326
+    ],
+    "excluded_union": [
+      0.6927780561357785,
+      0.8140457266994326
+    ],
+    "extra_rescues": 0,
+    "final_pass": 40,
+    "fixed_upper_historical_count": 40,
+    "fixed_upper_union_count": 40,
+    "gains": [],
+    "n": 42,
+    "strict_before": 40,
+    "tested": 2,
+    "unchanged_and_rechecked": true
+  }
+}

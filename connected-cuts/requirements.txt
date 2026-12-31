@@ -1,0 +1,9 @@
+# Python >=3.11. Recent compatible builds have also been tested under 3.12 and 3.13.
+numpy>=1.26
+scipy>=1.13
+numba>=0.59.1
+scikit-image>=0.23
+tifffile>=2023.4.12
+pillow>=10
+requests>=2.31
+imagecodecs>=2023.3.16

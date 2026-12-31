@@ -1,0 +1,121 @@
+{
+  "all_positions": 82022025,
+  "command_wall_seconds": 178.75,
+  "first_count": {
+    "above": [
+      {
+        "coplanar": 29,
+        "grazing": 23147,
+        "transverse": 181396
+      },
+      {
+        "coplanar": 24,
+        "grazing": 23198,
+        "transverse": 193318
+      }
+    ],
+    "both": [
+      {
+        "coplanar": 58,
+        "grazing": 45595,
+        "transverse": 502745
+      },
+      {
+        "coplanar": 48,
+        "grazing": 47271,
+        "transverse": 562489
+      }
+    ],
+    "checks": 138396978,
+    "long": 3348,
+    "pairs": 347269,
+    "positive": 53135578,
+    "quads": 70654393
+  },
+  "maximum_resident_kib": 2957368,
+  "output": {
+    "above": [
+      {
+        "coplanar": 4,
+        "grazing": 850,
+        "transverse": 0
+      },
+      {
+        "coplanar": 3,
+        "grazing": 1064,
+        "transverse": 0
+      }
+    ],
+    "both": [
+      {
+        "coplanar": 8,
+        "grazing": 1424,
+        "transverse": 0
+      },
+      {
+        "coplanar": 6,
+        "grazing": 1762,
+        "transverse": 0
+      }
+    ],
+    "checks": 134433728,
+    "long": 2827,
+    "pairs": 0,
+    "positive": 53102074,
+    "quads": 70577258
+  },
+  "positive_output": {
+    "above": [
+      {
+        "coplanar": 4,
+        "grazing": 850,
+        "transverse": 0
+      },
+      {
+        "coplanar": 3,
+        "grazing": 1064,
+        "transverse": 0
+      }
+    ],
+    "both": [
+      {
+        "coplanar": 4,
+        "grazing": 850,
+        "transverse": 0
+      },
+      {
+        "coplanar": 3,
+        "grazing": 1064,
+        "transverse": 0
+      }
+    ],
+    "checks": 104085452,
+    "long": 1140,
+    "pairs": 0,
+    "positive": 53102076,
+    "quads": 53102076
+  },
+  "positive_profile": {
+    "core_pass": true,
+    "min_core": 0.9993278964219455,
+    "quads": 53102076,
+    "removed_vertices": 10698,
+    "retained": 0.9993826824690706
+  },
+  "program_stage_seconds": {
+    "input": 56.53221086299891,
+    "output_check": 48.6443432319993,
+    "plan_export_reload": 54.25829989700105,
+    "total": 159.43485399199926
+  },
+  "subjects": 1,
+  "test": {
+    "core_pass": true,
+    "min_core": 0.9992416887155098,
+    "quads": 70577258,
+    "removed_vertices": 25051,
+    "retained": 0.9992949187682701
+  },
+  "threads": 4,
+  "vertices_after": 70735621
+}

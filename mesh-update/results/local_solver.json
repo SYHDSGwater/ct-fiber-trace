@@ -1,0 +1,19 @@
+{
+  "configurations_with_loss_or_gain": 0,
+  "exact_repair_identifiers": 13,
+  "locked": {
+    "additional_changes": 95,
+    "maximum": 0.7871509664068109,
+    "vertices": 197
+  },
+  "maximum": 0.9979816348258082,
+  "minimum": 0.14036707271380786,
+  "n": 13,
+  "output_crossings": 0,
+  "same_record": 13,
+  "same_sha256": 13,
+  "schedules": {
+    "1": 12,
+    "2": 1
+  }
+}

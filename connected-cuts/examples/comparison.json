@@ -1,0 +1,76 @@
+{
+  "greedy": {
+    "method": "greedy",
+    "quads": 17780,
+    "unresolved_pairs": 0,
+    "retained": 0.9986528036521024,
+    "removed_vertices": 8,
+    "components": 3,
+    "largest_retained": 0.7063111961583651,
+    "min_core": 0.49885057471264366,
+    "core_failed": 1,
+    "core_pass": false,
+    "core_components": 2,
+    "strip": {
+      "vertices": 5707,
+      "quads": 5544,
+      "eligible": 5544,
+      "fallback": false,
+      "area": 22176.0,
+      "fraction": 0.24896188509143807
+    },
+    "sha256": "bb59c9d756d8bddcdafa11ffe14bac3d6e190de653547278dc5bf398945b99b6"
+  },
+  "route": {
+    "quads": 17778,
+    "unresolved_pairs": 0,
+    "retained": 0.9982264967576558,
+    "removed_vertices": 8,
+    "components": 2,
+    "largest_retained": 0.9982264967576513,
+    "min_core": 0.9981609195402299,
+    "core_failed": 0,
+    "core_pass": true,
+    "core_components": 2,
+    "edge_largest": 0.998226496757656,
+    "edge_min_core": 0.9981609195402299,
+    "interior_largest": 0.9401466637841465,
+    "method": "route-2-short-1",
+    "strip": {
+      "vertices": 5710,
+      "quads": 5548,
+      "eligible": 5548,
+      "fallback": false,
+      "area": 22192.0,
+      "fraction": 0.24914151127115772
+    },
+    "profile": "route solver",
+    "sha256": "9ded8375dcc424bc3b4827e602c0f1e9e2866fe84da4dd7537bbcfedb83bf32e"
+  },
+  "protected": {
+    "quads": 17778,
+    "unresolved_pairs": 0,
+    "retained": 0.997974125906579,
+    "removed_vertices": 9,
+    "components": 2,
+    "largest_retained": 0.9979741259065744,
+    "min_core": 0.9970588267398818,
+    "core_failed": 0,
+    "core_pass": true,
+    "core_components": 2,
+    "edge_largest": 0.9979741259065791,
+    "edge_min_core": 0.9970588267398818,
+    "interior_largest": 0.9396419220819924,
+    "method": "area",
+    "strip": {
+      "vertices": 11437,
+      "quads": 11112,
+      "eligible": 11112,
+      "fallback": false,
+      "area": 44448.0,
+      "fraction": 0.49900152726119407
+    },
+    "profile": "route solver",
+    "sha256": "9816eebbd2ef240938f4376f349758539684acdcced54e3435395a78dae85d39"
+  }
+}

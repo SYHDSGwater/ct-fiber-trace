@@ -1,0 +1,152 @@
+{
+  "bench": {
+    "accepted": 1273,
+    "all_crossings": 0,
+    "charts_with_approval": 156,
+    "declined": 566,
+    "density_1": {
+      "in_both_bounds_but_bad_geometry": 24,
+      "mapped": 1822,
+      "median_bound": 1.808994,
+      "median_linear": 1.808994,
+      "passed": 379,
+      "planar_and_vertex_ok": 403,
+      "planar_over_one": 1419,
+      "tried": 1838,
+      "under_one": 403
+    },
+    "density_2": {
+      "checked_control": 1822,
+      "control_passed": 0,
+      "in_both_bounds_but_bad_geometry": 109,
+      "mapped": 1822,
+      "median_bound": 0.9488335,
+      "median_linear": 1.644334,
+      "passed": 860,
+      "planar_and_vertex_ok": 0,
+      "planar_over_one": 1360,
+      "tried": 1822,
+      "under_one": 969
+    },
+    "density_4": {
+      "checked_control": 1822,
+      "control_passed": 0,
+      "in_both_bounds_but_bad_geometry": 233,
+      "mapped": 1822,
+      "median_bound": 0.50701,
+      "median_linear": 1.6163495,
+      "passed": 1219,
+      "planar_and_vertex_ok": 0,
+      "planar_over_one": 1346,
+      "tried": 1822,
+      "under_one": 1452
+    },
+    "distinct_outputs": 1273,
+    "every_window_failed": 4,
+    "first_scale": {
+      "1": 379,
+      "2": 483,
+      "4": 365
+    },
+    "highest_ratio": 1.249423870058506,
+    "initial": 1227,
+    "inputs": 178,
+    "linear_including_baseline": 379,
+    "loosening_scale_to_150": 1407,
+    "max_millionths": 999145,
+    "missing": 5829,
+    "new_after_retry": 46,
+    "opportunities": 52645,
+    "optimized_after_iteration_limit": 23,
+    "reasons": {
+      "accepted": 1273,
+      "missing source endpoint": 1,
+      "no admissible scale": 549,
+      "no continuous map": 16
+    },
+    "repeated_cells": 698463,
+    "repeated_header_checks": 1273,
+    "represented": 160,
+    "retry_at": {
+      "2": 22,
+      "4": 24
+    },
+    "unique_contributors": 1839,
+    "windows": 1839
+  },
+  "extra": {
+    "accepted": 162,
+    "all_crossings": 0,
+    "charts_with_approval": 32,
+    "declined": 222,
+    "density_1": {
+      "in_both_bounds_but_bad_geometry": 1,
+      "mapped": 380,
+      "median_bound": 3.6943875,
+      "median_linear": 3.6943875,
+      "passed": 15,
+      "planar_and_vertex_ok": 16,
+      "planar_over_one": 364,
+      "tried": 383,
+      "under_one": 16
+    },
+    "density_2": {
+      "checked_control": 380,
+      "control_passed": 0,
+      "in_both_bounds_but_bad_geometry": 4,
+      "mapped": 380,
+      "median_bound": 1.9589325,
+      "median_linear": 3.166653,
+      "passed": 60,
+      "planar_and_vertex_ok": 0,
+      "planar_over_one": 358,
+      "tried": 380,
+      "under_one": 64
+    },
+    "density_4": {
+      "checked_control": 380,
+      "control_passed": 0,
+      "in_both_bounds_but_bad_geometry": 21,
+      "mapped": 380,
+      "median_bound": 1.0194685,
+      "median_linear": 3.0077985,
+      "passed": 158,
+      "planar_and_vertex_ok": 0,
+      "planar_over_one": 354,
+      "tried": 380,
+      "under_one": 179
+    },
+    "distinct_outputs": 162,
+    "every_window_failed": 0,
+    "first_scale": {
+      "1": 15,
+      "2": 45,
+      "4": 99
+    },
+    "highest_ratio": 1.244332257099399,
+    "initial": 159,
+    "inputs": 32,
+    "linear_including_baseline": 15,
+    "loosening_scale_to_150": 174,
+    "max_millionths": 994663,
+    "missing": 1102,
+    "new_after_retry": 3,
+    "opportunities": 22207,
+    "optimized_after_iteration_limit": 1,
+    "reasons": {
+      "accepted": 162,
+      "missing source endpoint": 1,
+      "no admissible scale": 218,
+      "no continuous map": 3
+    },
+    "repeated_cells": 147987,
+    "repeated_header_checks": 162,
+    "represented": 32,
+    "retry_at": {
+      "2": 0,
+      "4": 3
+    },
+    "unique_contributors": 384,
+    "windows": 384
+  }
+}

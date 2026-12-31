@@ -1,0 +1,116 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'">
+<title>One crossing, two arms · Connected Cuts</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f3ed;color:#102f32;font:15px/1.45 system-ui,sans-serif}
+main,.wrap{width:min(94%,1320px);margin:auto}.row,.group{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{background:#102f32;color:#d6ebe5}.wrap{min-height:53px;font-size:13px;padding:7px 0}header b{color:#fff;font-size:17px}
+header span:last-child{color:#ffda92}h1{font:clamp(30px,3.4vw,48px)/1.05 Georgia,serif;letter-spacing:-.035em;margin:21px 0 7px}
+h2,h3,p{margin:0}h2{font:clamp(21px,2vw,30px) Georgia,serif;margin:0}h3{font-size:16px}p{color:#425f5d}
+#warning{border-left:4px solid #cc772e;background:#fcecd7;padding:11px 16px;margin-top:14px;color:#623b18}
+.bar{margin:14px 0 8px}.group{gap:4px;color:#335952}button{background:#fff;color:#143e3c;border:1px solid #90aaa2;border-radius:5px;cursor:pointer;font:inherit;font-size:14px;padding:6px 12px;min-height:35px}
+button:hover{background:#e3ece6}button[aria-pressed=true]{background:#006954;color:#fff;border-color:#006954}
+button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #276ac3;outline-offset:3px}
+.cardset{display:grid;gap:12px;grid-template-columns:repeat(3,minmax(0,1fr))}.ctset{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+.card{background:#fff;border:1px solid #d4d8d1;border-radius:10px;overflow:hidden}
+.name{padding:10px 15px}.name b{font-variant-numeric:tabular-nums;font-size:18px;letter-spacing:-.01em}
+canvas{display:block;width:100%;background:#0a1f24}
+.cardset canvas{max-height:215px;object-fit:contain}
+.ctset canvas{width:min(100%,460px);margin:auto}.ctset .image{background:#0a1f24}
+.sm{font-size:13px;color:#47615f}.below{padding:9px 15px}
+.foot{margin:9px 0 18px}.swatch{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:5px}
+#selection,.digits{font-family:Consolas,monospace;font-size:14px}#selection{padding:8px 10px;background:#e1ebe5;margin:8px 0;border-radius:4px}
+#outcome{margin-top:8px}details{margin:15px 0 35px;border-top:1px solid #c4d5cf;padding:14px 0}summary{font-weight:620;cursor:pointer}details p{margin-top:10px;max-width:90ch}
+label{cursor:pointer}input{accent-color:#006954}#when{overflow-wrap:anywhere}
+@media(max-width:740px){.wrap,.row{gap:5px}.wrap span:nth-child(2){order:3;width:100%}body{font-size:14px}.cardset,.ctset{gap:5px}.name{padding:6px 7px}.name b{font-size:15px}.cardset h3,.ctset h3{font-size:13px}.sm,.digits,#selection{font-size:12px}.below{padding:6px}.group{gap:3px}button{font-size:12px;padding:6px 8px}.bar{gap:10px}.foot{font-size:12px}}
+@media(max-width:420px){.cardset h3{min-height:38px}.cardset .name{display:block}.ctset h3{min-height:30px}.cardset .below{font-size:11px}main{width:96%}}
+</style></head><body>
+<header><div class="wrap row"><b>Connected Cuts / 05</b><span id="scan"></span><span>Local CT · Keep private</span></div></header>
+<main>
+<h1>What a quarter voxel can change</h1>
+<p>Original component 2 on PHerc0814. Each map shows the largest surviving piece in green. The percentages use the original area of this component.</p>
+<div class="row bar"><div class="group"><b>Original penetration &nbsp;</b><button data-choice="0">Least deep</button><button data-choice="1">Median</button><button data-choice="2">Deepest</button></div><span class="sm" id="rank"></span></div>
+<section class="cardset">
+<article class="card"><div class="name row"><h3>Published cut</h3><b id="p0"></b></div><canvas id="c0" aria-label="Published excision in component 2"></canvas><div class="sm below" id="n0"></div></article>
+<article class="card"><div class="name row"><h3>Fixed positions</h3><b id="p1"></b></div><canvas id="c1" aria-label="Connected Cuts at unchanged coordinates"></canvas><div class="sm below" id="n1"></div></article>
+<article class="card"><div class="name row"><h3>Quarter voxel</h3><b id="p2"></b></div><canvas id="c2" aria-label="Connected Cuts with local motion"></canvas><div class="sm below" id="n2"></div></article>
+</section>
+<div class="foot row sm"><span><i class="swatch" style="background:#4ad9ba"></i>Main piece &nbsp; <i class="swatch" style="background:#9baa9d"></i>Other pieces &nbsp; <i class="swatch" style="background:#bf6d48"></i>Omitted</span><span>Two marks indicate the same crossing in the two arms of the chart.</span></div>
+<div class="row bar"><h2>Both arms in the same XY slice</h2><div class="group"><b>Width &nbsp;</b><button data-span="224">224 voxels</button><button data-span="32">32</button><button data-span="8">8</button></div>
+<label><input type="checkbox" id="paths" checked> Contours</label><label><input type="checkbox" id="pixel" checked> CT samples</label></div>
+<div id="selection"></div>
+<section class="ctset">
+<article class="card"><div class="name row"><h3>Before any change</h3><span class="sm">Two intersecting arms</span></div><div class="image"><canvas id="s0" width="800" height="800" aria-label="Input intersections over the original scan"></canvas></div></article>
+<article class="card"><div class="name row"><h3>After offset and cut</h3><span class="sm">Same CT intensity samples</span></div><div class="image"><canvas id="s1" width="800" height="800" aria-label="After the bounded movement"></canvas></div></article>
+</section>
+<div class="row sm" id="outcome"><span>Amber and cyan trace the two arms. Zoom only enlarges existing samples.</span><span id="witness"></span></div>
+<p id="warning"></p>
+<details><summary>How the comparison was made</summary>
+<p id="geometry"></p>
+<p>The selected sites are sorted by the initial numerical penetration depth of the deepest face pairing across both diagonals. Each marker comes from the midpoint of a segment where the original triangles intersected. We use its barycentric coordinates to follow that point onto the two surviving triangles. The distance between these two positions bounds the minimum distance between the triangles from above. It is not a measurement of sheet thickness.</p>
+<p>Each XY panel shows the same trilinear samples at the original intersection height. Zoom uses nearest-neighbor magnification. The curves are true plane intersections of the corresponding diagonal triangulation in a local neighborhood, drawn in chart order. A single center slice can miss a displaced point. The displayed numbers refer to three dimensions.</p>
+<p>One full scan voxel is 9.362 µm. Seeing two lines on the magnified grid does not establish two different physical sheets. No ink conclusion follows from this view.</p>
+<p id="when" class="digits"></p></details></main>
+<script>
+"use strict";
+const d=__REVIEW__;
+let choice=1,span=32;
+const el=id=>document.getElementById(id), colors=['#ffbf47','#43fbff'];
+const fmt=n=>Number(n).toFixed(2);
+const load=src=>{let img=new Image();img.src=src;return img.decode().then(()=>img)};
+function mapPanel(cell,i,site){
+ const canvas=el('c'+i), m=5;
+ canvas.width=d.span[0]*m;canvas.height=d.span[1]*m;
+ const c=canvas.getContext('2d');
+ c.imageSmoothingEnabled=false;c.drawImage(cell.pixels,0,0,canvas.width,canvas.height);
+ site.uv.forEach(([x,y],index)=>{
+   c.beginPath();c.arc(m*x,m*y,12,0,Math.PI*2);c.lineWidth=7;c.strokeStyle='#091e23';c.stroke();c.lineWidth=4;c.strokeStyle=colors[index];c.stroke();
+ });
+ el('p'+i).textContent=fmt(100*cell.focus)+'%';
+ el('n'+i).textContent=cell.quads.toLocaleString('en-US')+' kept quads · weakest of six '+fmt(100*cell.minimum)+'%';
+}
+function slice(site,index){
+ const c=el('s'+index).getContext('2d'), w=800/span;
+ const corner=(d.size-span)*.5;
+ c.imageSmoothingEnabled=false;
+ c.fillStyle='#0a1f24';c.fillRect(0,0,800,800);
+ if(el('pixel').checked)c.drawImage(site.pic,corner,corner,span,span,0,0,800,800);
+ if(span<=32){
+  c.beginPath();
+  for(let t=1;t<span;t++){c.moveTo(t*w,0);c.lineTo(t*w,800);c.moveTo(0,t*w);c.lineTo(800,t*w)}
+  c.lineWidth=.72;c.strokeStyle='#b3d9e7a0';c.stroke();
+ }
+ if(el('paths').checked)site.curves[index].forEach((lines,j)=>{
+  c.beginPath();for(const [[x,y],[u,v]]of lines){c.moveTo(x*w+400,y*w+400);c.lineTo(u*w+400,v*w+400)}
+  c.lineWidth=6;c.strokeStyle='#071517b3';c.stroke();c.lineWidth=3.4;c.strokeStyle=colors[j];c.stroke();
+ });
+ const len=span===224?40:span===32?5:1;
+ c.fillStyle='#0a1c21eb';c.fillRect(18,732,w*len+162,48);
+ c.fillStyle='#fff';c.fillRect(31,754,w*len,4);c.font='bold 22px system-ui';
+ c.fillText(len+' voxel'+(len===1?'':'s'),w*len+49,765);
+}
+function show(){
+ let t=d.sites[choice];
+ for(const [key,value]of [['span',span],['choice',choice]])for(const b of document.querySelectorAll('[data-'+key+']')){
+    b.setAttribute('aria-pressed',+b.dataset[key]===value);
+ }
+ el('rank').textContent='Original pair '+d.ranks[choice]+' of '+d.both_kept+' with both sides kept';
+ el('selection').textContent='XY at z '+t.height.toFixed(3)+'   ·   Original penetration '+t.depth.toFixed(4)+' voxel   ·   Triangulation '+t.diag;
+ el('witness').textContent='Tracked points now '+t.distance.toFixed(4)+' voxel apart';
+ d.panels.forEach((p,i)=>mapPanel(p,i,t));
+ slice(t,0);slice(t,1);
+}
+async function start(){
+ el('scan').textContent=d.scan+' · '+d.volume+' · '+d.pitch+' µm';
+ el('warning').textContent='Geometric separation is subvoxel. Of '+d.input_pairs+' originally intersecting quad pairs in this component, '+d.both_kept+' retain both sides. Every pair still has corresponding points within '+(Math.ceil(d.maximum_bound*10000)/10000).toFixed(4)+' voxel. This scan does not confirm two distinct sheets here.';
+ el('geometry').textContent=d.moved+' retained vertices moved on the whole export. The largest displacement was '+d.maximum_move.toFixed(5)+' voxel. Label 2 is the component that limits the fixed-coordinate result. A different component sets the minimum after the move.';
+ el('when').textContent=d.id;
+ await Promise.all([...d.panels.map(async p=>{p.pixels=await load(p.image)}),...d.sites.map(async t=>{t.pic=await load(t.ct)})]);
+ for(const b of document.querySelectorAll('[data-choice]'))b.onclick=()=>{choice=+b.dataset.choice;show()};
+ for(const b of document.querySelectorAll('[data-span]'))b.onclick=()=>{span=+b.dataset.span;show()};
+ el('paths').onchange=el('pixel').onchange=show;
+ show();
+}
+start().catch(e=>{el('selection').textContent='Image decode failed. '+String(e)});
+</script></body></html>

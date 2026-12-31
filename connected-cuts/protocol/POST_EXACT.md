@@ -1,0 +1,9 @@
+# What can another cut recover on the same raster?
+
+Dec 30 UTC. The [extended post-check](POST_GUARD.md) left 17 core misses among the 430 arm records. Twelve have an area packing obstruction. Four other records have no feasible local edit reported by the mixed-integer solver. A fifth got proposals for two cores but a third subproblem was reported infeasible after connectivity constraints. Solver output alone does not constitute a proof.
+
+Use each actual resampled grid, its eight-neighbor core membership, original coordinates and eligible cells. No motion, added sites, reindexing or changes to the 60-voxel rule are allowed. Recompute the extended contact union and check every prior obstruction at the same denominator. For each unresolved record try to prove a strict upper bound below 90% on one of its failed cores. Include the historical graph separately wherever possible. Report any undecided cases. Results apply to these saved coordinates only.
+
+Branch on a measured internal conflict. A legal deletion set must hit a corner of one of its quads. Child states remove the local cells incident to that vertex. Subsets of the same remaining support can be pruned when a superset is already searched. Prune any state whose largest possible connected piece falls short using outward integer area bounds. If a conflict-free local solution is found it is not automatically a feasible edit of the whole surface. Recheck the result with independent proof replay. No additional assumptions on the location or number of missing vertices are allowed. Reusing an identical engine call cannot create an independent observation.
+
+These bounds concern a particular processing stage. The pre-flattening results use different components and coordinates. Neither bound limits a different flattening, a changed sampling grid or a method that can move points.

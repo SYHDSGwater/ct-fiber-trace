@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Connected Cuts · Local comparison</title>
+<style>
+*{box-sizing:border-box}html{font-family:Inter,"Segoe UI",Arial,sans-serif;font-synthesis:none;color:#10282d;background:#f4f3ee;font-size:15px;line-height:1.45;--teal:#026b59;--line:#cbd6d1;--ink:#092027;--muted:#425d60}
+body,h1,h2,h3,p,figure{margin:0}
+.wrap{width:min(1320px,93%);margin:auto}
+header{background:var(--ink);color:white}
+header .wrap,.row,.tools,.cluster,.cap,.basis,.title,.tabs{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header .wrap{padding:12px 0;font-size:.85rem}
+.brand{display:flex;align-items:center;gap:10px;font-size:1rem;font-weight:650}
+header svg{width:29px;stroke:#60e3c3;fill:none;stroke-width:2.2}
+#scan{font-variant-numeric:tabular-nums;color:#cce8e1}
+.privacy{display:flex;align-items:center;gap:6px;color:#cee3e0}
+.privacy:before{content:"";width:7px;height:7px;border-radius:100%;background:#ffc07e}
+.title{margin:23px 0 16px;align-items:flex-end;flex-wrap:wrap}
+h1{font:normal clamp(29px,3vw,41px)/1.16 Georgia,serif;letter-spacing:-1px}
+h2{font-size:16px;line-height:1.2;font-weight:640}
+small,#surface,.code,.units{font:12px/1.45 ui-monospace,Consolas,monospace}
+#surface{margin-top:4px;overflow-wrap:anywhere;color:var(--muted)}
+button{font:inherit;line-height:1.25;font-size:.9rem;border:1px solid #afc4be;padding:8px 13px;border-radius:6px;background:white;color:var(--ink);cursor:pointer;min-height:34px}
+button:hover{background:#e6efe9;border-color:#397c70}
+button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:white}
+button:focus-visible,summary:focus-visible{outline:3px solid #c2772e;outline-offset:2px}
+#sites{display:flex;gap:6px;flex-wrap:wrap}
+.metrics,.panels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.metrics article{background:#e6ebe6;padding:10px 14px;border-left:3px solid #819b91;line-height:1.3;font-size:.85rem;color:#3d5b59}
+article .caption{color:var(--ink);font-weight:560}
+article .numbers{font-size:clamp(17px,1.48vw,21px);letter-spacing:-.36px;margin-top:4px;color:var(--ink);font-variant-numeric:tabular-nums}
+article .numbers b{font-weight:640}
+article .delta{font-size:.82rem;font-weight:600;font-variant-numeric:tabular-nums}
+[data-dir="up"]{color:#006856}
+[data-dir="down"]{color:#963714}
+.tools{margin:19px 0 12px;flex-wrap:wrap}
+.tabs,.cluster{flex-wrap:wrap;justify-content:flex-start;gap:6px}
+.cluster button{padding:6px 12px}
+.tools label,.tools .meta{font-size:.86rem;color:var(--muted);margin-right:6px}
+.panels>section{background:white;border:1px solid var(--line);border-radius:9px;overflow:hidden}
+.cap{padding:12px 13px 10px;align-items:flex-start}
+.cap p{color:var(--muted);font-size:.82rem;margin-top:4px;min-height:19px}
+.tag{border-radius:4px;padding:4px 7px;background:#ffe3d8;color:#953915;font-size:.77rem;font-weight:600;white-space:nowrap}
+.tag[data-shown=true]{background:#d8f4e9;color:#045748}
+.frame{background:#091b22;position:relative;display:flex;justify-content:center;align-items:center;overflow:hidden}
+.frame+.frame{border-top:2px solid #f4f3ee}
+.frame canvas{display:block;width:80%;height:auto}
+.frame.xy canvas{width:60%}
+.frame span{position:absolute;top:7px;left:8px;font-size:11px;font-weight:600;color:#fff;background:#092027d6;padding:2px 5px;border-radius:3px}
+.basis{font-size:.83rem;padding:8px 13px;color:#365357}
+.basis b{color:var(--ink);font-variant-numeric:tabular-nums}
+.explain{display:flex;gap:12px;align-items:center;margin:12px 0;color:#314d50;font-size:.87rem}
+.explain b{color:var(--ink);font-weight:620}
+#where{margin-left:auto;text-align:right}
+.map{background:#092027;color:#e7f2ee;border-radius:8px;overflow:hidden}
+.map canvas{display:block;width:100%;height:min(20vw,190px);max-height:230px}
+.key{border-top:1px solid #28454d;padding:8px 13px;display:flex;gap:13px;align-items:center;font-size:12px;flex-wrap:wrap}
+.key span{display:flex;gap:6px;align-items:center}
+.key i{width:9px;height:9px;display:inline-block;border-radius:2px}
+.key #dims{margin-left:auto;color:#bed8d7}
+.note{font-size:.86rem;margin:14px 0;color:#355355}
+details{font-size:.9rem;border-block:1px solid #cfdbd5;padding:13px 0;margin-bottom:28px}
+details p{margin-top:9px;max-width:1050px}
+summary{cursor:pointer;font-weight:630}
+#failure{font-weight:600;font-size:16px;color:#af4021;margin-top:12px}
+@media(max-width:1020px){
+ .row{flex-wrap:wrap}.metrics,.panels{gap:8px}.cap{flex-wrap:wrap;padding:9px}.cap p{min-height:0}
+ .metrics article{padding:9px 10px}.explain{flex-wrap:wrap}.frame canvas{width:100%}.frame.xy canvas{width:74%}.basis{padding-inline:9px}.frame span{font-size:10px}
+}
+@media(max-width:760px){
+ .wrap{width:94%}.panels,.metrics{grid-template-columns:1fr}.cap p{margin-top:2px}.title{align-items:flex-start;margin-top:16px}
+ .metrics article{display:flex;gap:2px 6px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+ .metrics .row{display:flex;width:100%;margin:0;gap:6px}.metrics .numbers{font-size:17px}
+ header .wrap{flex-wrap:wrap;gap:6px}.title>div:first-child{width:100%}button{padding:9px;font-size:13px;min-height:38px}
+ .tools{margin-top:12px}#where{text-align:left;margin-left:0}.map canvas{height:145px}
+ .key #dims{margin-left:0}.key{gap:8px 11px}.explain{gap:4px}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="brand"><svg viewBox="0 0 30 24" aria-hidden="true"><path d="M1 5Q7 1 15 5T29 5M1 10Q7 6 15 10T29 10M1 15Q7 11 15 15T29 15M1 20Q7 16 15 20T29 20"/></svg>Connected Cuts</div>
+<div id="scan"></div><div class="privacy">Local CT · Keep private</div>
+</div></header>
+<main class="wrap">
+<div class="title"><div><h1>Which parts survive the cut?</h1><div id="surface"></div></div>
+<nav id="sites" aria-label="Inspection location"></nav></div>
+<section class="metrics" aria-label="Windcheck reference compared with proposed cut" id="metrics"></section>
+<div class="tools">
+ <div class="tabs" role="group" aria-label="Processing stage">
+ <label>Compare</label><button id="direct">Cuts only</button><button id="erode">After strip cleanup</button>
+ </div>
+ <div class="cluster"><label>XY offset</label>
+ <button data-depth="0">−3</button><button data-depth="1">0</button><button data-depth="2">+3</button>
+ <button id="domain">Show whole grid</button><button id="curves">Hide curves</button><button id="target">Hide marker</button></div>
+</div>
+<div id="failure" role="alert"></div>
+<div class="panels" id="displays"></div>
+<div class="explain"><span id="description" aria-live="polite"></span><span id="where" class="code"></span></div>
+<figure class="map">
+ <canvas id="overview" aria-label="Full grid with added and removed quads"></canvas>
+ <figcaption class="key">
+ <span><i style="background:#90a6a9"></i>Kept by both</span>
+ <span><i style="background:#40f6bc"></i>Newly kept</span>
+ <span><i style="background:#ff805a"></i>Newly omitted</span>
+ <span><i style="background:#4f6169"></i>Omitted by both</span>
+ <span id="dims"></span></figcaption>
+</figure>
+<p class="note" id="readout"></p>
+<details><summary>How to interpret this comparison</summary>
+<p>Each column samples identical input coordinates. Colored XY curves show the displayed surface window by default. Choose “Show whole grid” to include other grid regions occupying the same XY window. The left column always shows the original surface. A dark field in the surface panel is a missing quad. The raw XY background stays visible even where a cut removed the surface. A curve shows where any surviving triangle intersects that plane. Other layers can cross the marker.</p>
+<p>Overall coverage uses the input area before cleanup. The weakest core metric uses each parent’s own area. The first value is the Windcheck v0.3.2 published cut. The second is the proposed result. The weakest core piece uses the largest surviving 8-connected fragment of each parent divided by that parent’s input area. Core parents cover the first 99.9% of input area. A 90% threshold applies to each of those parents.</p>
+<p>Each complete export is treated as one strip for a sensitivity test of Villa’s pre-flattening cleanup. Erode the valid vertex mask three times, then keep the largest 4-connected set by vertex count. The full-scroll lasagna route skips this operation. Nothing here measures flattening performance, ink or readable text.</p>
+<p id="spatial"></p><p id="method"></p><p id="window"></p>
+<p>The surface image spans up to 15 × 11 quads. Its physical scale varies. The axial scale bar uses the scan pitch. All surviving vertices retain their original coordinates. Cutting does not establish physical sheet identity. Verify each decision against the original scan.</p>
+</details>
+</main>
+<script type="application/json" id="record">__REVIEW_JSON__</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id),set=(id,t)=>$(id).textContent=t;
+const D=JSON.parse($("record").textContent),M=D.metrics,base=M.reference,pro=M.proposed;
+const percent=(x,d=3)=>(x*100).toFixed(d)+"%",point=(x,d=3)=>(x>=0?"+":"")+(x*100).toFixed(d)+" pp";
+const palette=["#ffffff","#ffb558","#4efbd3"];
+let active=0,phase=D.gallery[0].phase,depth=1,curves=true,mark=true,whole=false;
+set("surface",D.id);set("scan",D.scan+" · "+D.pitch+" µm");
+set("dims",D.shape.join(" × ")+" quads · whole export");
+for(const [title,field,places] of [["Weakest core piece","min_core",2],["Retained before cleanup","retained",3],["Retained after strip cleanup","strip_share",3]]){
+ const item=document.createElement("article"),a=base[field],b=pro[field];
+ item.innerHTML='<div class="row"><span class="caption">'+title+'</span><span class="delta" data-dir="'+(b>=a?"up":"down")+'">'+point(b-a,places)+'</span></div><div class="numbers">'+percent(a,places)+' → <b>'+percent(b,places)+'</b></div>';
+ $("metrics").append(item);
+}
+const panels=[];
+for(const [i,title] of ["Input grid","Windcheck reference","Connected Cuts"].entries()){
+ const el=document.createElement("section");
+ el.innerHTML='<div class="cap"><div><h2>'+title+'</h2><p></p></div><span class="tag"></span></div><div class="frame"><canvas aria-label="CT sampled on surface"></canvas><span>Surface</span></div><div class="frame xy"><canvas aria-label="XY plane in the scan"></canvas><span>XY</span></div><div class="basis"><span>Area retained</span><b></b></div>';
+ $("displays").append(el);
+ const [flat,axial]=el.querySelectorAll("canvas");
+ panels.push({flat,axial,tag:el.querySelector(".tag"),name:el.querySelector("p"),value:el.querySelector("b")});
+}
+const decode=src=>new Promise((r,j)=>{const img=new Image();img.onload=()=>r(img);img.onerror=j;img.src=src});
+function paint(c,img,w,h,r){
+ c.width=w*r;c.height=h*r;
+ const a=c.getContext("2d");a.scale(r,r);a.drawImage(img,0,0,w,h);return a;
+}
+function outline(a,shade,shape){
+ a.beginPath();shape();a.strokeStyle="rgba(5,19,24,.86)";a.lineWidth=2.2;a.stroke();
+ a.strokeStyle=shade;a.lineWidth=1.13;a.stroke();
+}
+function mapAt(img,spot){
+ const c=$("overview"),w=c.clientWidth,h=c.clientHeight,r=2;
+ if(w<1||h<1)return;
+ const cw=img.width,ch=img.height,s=Math.min((w-12)/cw,(h-12)/ch);
+ const ox=(w-cw*s)/2,oy=(h-ch*s)/2;
+ c.width=w*r;c.height=h*r;
+ const a=c.getContext("2d");a.scale(r,r);
+ a.drawImage(img,ox,oy,cw*s,ch*s);
+ const x=ox+(spot[1]+.5)*s,y=oy+(spot[0]+.5)*s;
+ a.beginPath();a.arc(x,y,10,0,2*Math.PI);a.strokeStyle="#071d26";a.lineWidth=4.5;a.stroke();
+ a.lineWidth=2.2;a.strokeStyle="white";a.stroke();
+}
+async function init(){
+ const maps=await Promise.all(D.maps.map(decode));
+ for(const v of D.gallery){
+   v.flats=await Promise.all(v.texture.frames.map(decode));
+   v.axials=await Promise.all(v.slices.map(x=>decode(x.image)));
+ }
+ function render(){
+   const eg=D.gallery[active],xy=eg.spot,section=eg.slices[depth],sel=phase?[0,3,4]:[0,1,2];
+   for(const [i,b]of Array.from($("sites").children).entries())b.setAttribute("aria-pressed",i===active);
+   $("direct").setAttribute("aria-pressed",!phase);
+   $("erode").setAttribute("aria-pressed",!!phase);
+   document.querySelectorAll("[data-depth]").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.depth===depth));
+   set("domain",whole?"Show patch only":"Show whole grid");
+   set("curves",curves?"Hide curves":"Show curves");
+   set("target",mark?"Hide marker":"Show marker");
+   const status=eg.present;
+   const visible=sel.map(j=>status[j]);
+   const sentence=visible[1]===visible[2]?(visible[2]?"Both cuts keep this quad.":"Both cuts omit this quad."):(visible[2]?"Only Connected Cuts keeps this quad.":"Only the reference keeps this quad.");
+   set("description",sentence+" "+(curves?(whole?"XY curves include the entire grid.":"XY curves use the displayed patch only."):"XY curves are hidden."));
+   set("where","row "+xy[0]+" · col "+xy[1]+" · z "+section.level.toFixed(2)+" vx");
+   const names=["Original surface",phase?"Published cut, then cleaned":"Published excision",phase?"Proposed cut, then cleaned":"Proposed excision"];
+   for(const [k,b] of panels.entries()){
+      const j=sel[k],shown=visible[k];
+      b.tag.dataset.shown=shown;
+      b.tag.textContent=shown?"Quad kept":"Quad omitted";
+      b.name.textContent=names[k];
+      b.value.textContent=k===0?"100%":percent((k===1?base:pro)[phase?"strip_share":"retained"],4);
+      const [h,w]=eg.texture.shape,a=paint(b.flat,eg.flats[j],w,h,2),shade=shown?palette[k]:"#ff8d62";
+      const [x,y]=eg.texture.center;
+      if(mark)outline(a,shade,()=>a.rect(x-10,y-10,20,20));
+      const n=D.size,c=paint(b.axial,eg.axials[depth],n,n,4);
+      if(curves)outline(c,palette[k],()=>{for(const pair of (whole?section.lines:section.local)[j]){c.moveTo(...pair[0]);c.lineTo(...pair[1])}});
+      if(mark)outline(c,shade,()=>c.arc(n/2,n/2,6,0,Math.PI*2));
+      c.fillStyle="rgba(4,24,29,.85)";c.fillRect(3,n-17,65,14);
+      c.fillStyle="white";c.fillRect(7,n-11,200/D.pitch,1.35);
+      c.font="7px Arial";c.fillText("200 µm",36,n-8);
+   }
+   mapAt(maps[phase],xy);
+   const delta=M.exchanges[phase],toCm2=z=>(z*D.pitch*D.pitch/1e8).toFixed(3);
+   const change=phase?"after cleanup":"before cleanup";
+   const f=phase?"strip_inside":"in_bounds_area";
+   const inc=(pro[f]-base[f])*D.pitch*D.pitch/1e8;
+   set("readout","Across this complete export "+change+", the proposed cut keeps "+toCm2(delta[0])+" cm² left out by the reference and omits "+toCm2(delta[1])+" cm² that the reference keeps. Counting only quads with all four corners inside the sampling bounds, the net change is "+(inc>=0?"+":"")+inc.toFixed(3)+" cm². These are geometric areas. Overlaps may count twice.");
+   const proximity=D.distance?.[phase?"strip":"direct"];
+   if(proximity){
+     const idx=proximity.thresholds_um.indexOf(40);
+     set("spatial","With a 40 µm separation test, estimated directional area difference = "+proximity.net_beyond_cm2[idx].toFixed(3)+" cm². We sample "+proximity.samples_per_triangle+" points uniformly on every changed triangle for each diagonal. Count only points farther than 40 µm from all in-bounds triangles of the other result on the same diagonal. Subtract the opposite direction. The simultaneous 95% integration bound over four distances is ±"+proximity.integration_error95_cm2.toFixed(3)+" cm², conditional on independent sampling. It does not bound errors in sheet geometry or show new papyrus.");
+   }
+   set("method","Location rule — "+eg.method+". The location was chosen using geometry alone. Post-cleanup examples require room for the axial window. Bright green and orange in the overview indicate differences between the two methods at the chosen stage.");
+   set("window","The linear display range for all panels at this location is "+eg.limit[0]+" to "+eg.limit[1]+" in source units, using the 0.5th and 99.5th percentiles of the three axial images together. Sampling is trilinear. Offsets are in voxels. A marker on an offset slice is the projected position.");
+ }
+ D.gallery.forEach((eg,i)=>{
+   const b=document.createElement("button");b.textContent=eg.title;
+   b.onclick=()=>{active=i;phase=eg.phase;render()};$("sites").append(b);
+ });
+ $("direct").onclick=()=>{phase=0;render()};
+ $("erode").onclick=()=>{phase=1;render()};
+ document.querySelectorAll("[data-depth]").forEach(b=>b.onclick=()=>{depth=+b.dataset.depth;render()});
+ $("domain").onclick=()=>{whole=!whole;curves=true;render()};
+ $("curves").onclick=()=>{curves=!curves;render()};
+ $("target").onclick=()=>{mark=!mark;render()};
+ window.addEventListener("resize",()=>mapAt(maps[phase],D.gallery[active].spot));
+ render();
+}
+init().catch(()=>set("failure","The local review could not be read. Regenerate it from the original inputs."));
+</script>
+</body>
+</html>

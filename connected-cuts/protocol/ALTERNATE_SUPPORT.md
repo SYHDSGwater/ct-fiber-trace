@@ -1,0 +1,9 @@
+# Could another chart already support this step?
+
+The marked-line tool optimizes support at fixed original addresses. That is useful to a reviewer preserving an annotation. It may confer little additional physical coverage if a duplicate chart already represents the same part of the sheet. This follow-up is defined after observing both [marked-line results](TRACE_LOCKS.md) and inspecting a real before/after image of the longest restored step sequence in the additional set.
+
+Use all 31 and 25 range charts in their separate groups. At each of 20, 40 and 80 µm consider the union of steps that become supported by the marked cut in the full-input operation, after allowing at most one count per step across all charts within a group. Exclude every step whose original assigned addresses were already supported after the unmarked cut anywhere in that group. Test the two orders separately. A lost original step must be reported as well.
+
+For each of these gained steps, recompute proximity under each triangulation to **all retained quads in the prior comparison** at the corresponding stage. Do not restrict to the original assignment. Use the same mapped coordinates and the actual measured masks. We deliberately err in favor of previous coverage. Count a step as already near a chart if both endpoints are near retained faces in that chart, with both global splits. Ignore distance on the grid, ordering and winding identity for this generous count. Also ask the still more generous question whether each endpoint independently has a nearby assignment on any export. As an intermediate diagnostic test whether the nearest reassigned pair in any prior chart meets the original adjacency test.
+
+Report the length left after each test. We are estimating the overlap of a selected set of anchors with other representations, not re-evaluating every step or proving new physical coverage. Keep the trace identifier and geometry inside the local environment.

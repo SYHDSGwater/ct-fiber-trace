@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>Marked fiber · Local review</title>
+<style>
+:root{color-scheme:dark;--fg:#ecf7f6;--dim:#a8c0c1;--water:#65e5c8;--prior:#fdb283;--sand:#ffe48e;--edge:#345057;--well:#092127}
+*{box-sizing:border-box}body{background:#07181e;color:var(--fg);font:15px/1.5 'Segoe UI',Arial,sans-serif;margin:0}main{width:min(1270px,96vw);margin:0 auto;padding:26px 10px 40px}
+.top,header,.bar,.controls,.title,.sectiontitle,.facts{display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+.top{font:600 12px/1.6 'Segoe UI',Arial;letter-spacing:1.5px;color:var(--water);padding-bottom:13px;border-bottom:1px solid var(--edge)}
+h1{font-size:clamp(25px,3vw,40px);line-height:1.1;margin:18px 0 6px;letter-spacing:-.035em}
+h2{font-size:18px;line-height:1.25;margin:0}.small,small,.hint,#segment{font-size:13px;color:var(--dim)}
+p{margin:8px 0}#segment{font-family:ui-monospace,Consolas,monospace;overflow-wrap:anywhere}
+.hero{font-weight:700;color:var(--sand);font-size:33px;letter-spacing:-.03em;display:block}.facts{padding:14px 0 18px}.fact{border-left:2px solid var(--edge);padding-left:14px;min-width:140px}.fact b{font-size:21px;display:block;line-height:1.25;font-variant-numeric:tabular-nums}
+.bar{background:#103139;padding:12px 16px 16px;border-radius:10px 10px 0 0;align-items:flex-end}
+.controls{gap:6px;justify-content:flex-start}label{cursor:pointer}button,select{padding:8px 12px;border:1px solid #557178;background:#092028;color:var(--fg);border-radius:8px;font:inherit;cursor:pointer;min-height:40px}
+button:hover,button:focus-visible{border-color:var(--sand)}button:disabled{opacity:.35;cursor:default}input[type=range]{accent-color:var(--water);width:100%;cursor:pointer}input[type=checkbox]{accent-color:var(--water)}
+button[aria-pressed=true]{background:#d2f4e9;color:#11282c;border-color:#d2f4e9}.position{flex:auto;min-width:200px}.position .controls input{width:132px;flex:1}
+.headlab{display:block;font-size:12px;color:var(--dim);margin-bottom:5px;letter-spacing:.04em}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
+article,.panel{background:var(--well);border:1px solid #273f47;border-radius:10px;padding:13px;min-width:0;overflow:hidden}
+.title{margin-bottom:11px}.title h2{color:var(--prior)}article:nth-child(2) h2{color:var(--water)}
+canvas{width:100%;height:auto;background:#041216;display:block}
+.window{position:relative}.window .txt{position:absolute;left:8px;top:8px;border-radius:5px;background:#051c22cf;color:#fff;font-size:12px;padding:3px 8px;pointer-events:none}
+.xy{width:min(100%,430px);margin:13px auto 0}.hint{margin-top:8px}.area{font-variant-numeric:tabular-nums}
+.panel{padding:15px;margin:13px 0}
+#plot{height:118px;cursor:crosshair;background:none}
+#guide{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+strong{color:var(--sand)}.warn{border-left:2px solid var(--sand);padding:4px 12px;color:var(--dim)}
+details{margin-top:16px;color:var(--dim)}summary{font-weight:600;cursor:pointer;color:var(--fg)}
+#trouble{color:var(--prior);font-size:18px}
+@media(max-width:720px){main{padding:16px 4px}.compare,#guide{grid-template-columns:1fr}.compare{gap:10px}.fact{flex:1;min-width:140px}.fact b{font-size:18px}.bar{padding:12px;gap:10px}.position{flex-basis:100%}.title{gap:4px}article{padding:10px}.small{font-size:12px}}
+</style>
+</head>
+<body><main>
+<div class="top"><span>CONNECTED CUTS &nbsp; / &nbsp; LOCAL REVIEW</span><span>PHercParis4 &nbsp; · &nbsp; 2.4 µm</span></div>
+<header><div><h1 id="headline">Inspect a marked fiber</h1><div id="segment"></div></div>
+<div><span class="hero" id="length"></span><span class="small" id="caption"></span></div></header>
+<p id="brief"></p>
+<div class="facts"><div class="fact"><small>Trace positions</small><b id="positions"></b></div><div class="fact"><small>Maximum distance</small><b id="max"></b></div><div class="fact"><small>Selected threshold</small><b id="limit"></b></div><div class="fact"><small>Net on this grid</small><b id="net"></b></div></div>
+<div id="trouble" role="alert"></div>
+<div class="bar">
+ <div class="position"><label for="station" class="headlab" id="stlabel">Inspection point</label>
+ <div class="controls"><button type="button" id="back" aria-label="Previous inspection point">←</button><input type="range" min="0" max="6" step="1" id="station"><button type="button" id="next" aria-label="Next inspection point">→</button></div></div>
+ <div><span class="headlab">Surface depth in native voxels</span><div class="controls"><button data-depth="0">−5</button><button data-depth="1">0</button><button data-depth="2">+5</button></div></div>
+ <div><span class="headlab">Display</span><div class="controls"><label><input id="marks" type="checkbox" checked> Trace</label><label><input id="curves" type="checkbox" checked> Contours</label>
+ <button id="original" aria-pressed="false">Original left</button><button id="reset">Reset</button></div></div>
+</div>
+<div class="compare">
+<article>
+ <div class="title"><h2 id="leftName">Prior cut</h2><div class="area small" id="a0"></div></div>
+ <div class="window"><canvas id="v0" aria-label="Surface before protection"></canvas><div class="txt">Surface</div></div>
+ <div class="window xy"><canvas id="x0" aria-label="XY section before protection"></canvas><div class="txt">XY</div></div>
+</article>
+<article>
+ <div class="title"><h2>Candidate cut</h2><div class="area small" id="a1"></div></div>
+ <div class="window"><canvas id="v1" aria-label="Surface after protection"></canvas><div class="txt">Surface</div></div>
+ <div class="window xy"><canvas id="x1" aria-label="XY section after protection"></canvas><div class="txt">XY</div></div>
+</article></div>
+<div class="panel">
+ <div class="sectiontitle"><h2>Distance along the selected run</h2><span class="small" id="current" aria-live="polite"></span></div>
+ <canvas id="plot" aria-label="Distance in micrometers to the pre-cut chart under the two diagonal choices. Click to select the nearest station."></canvas>
+ <div class="hint">Click the profile to move to a nearby inspection point. The upper dashed line shows the chosen threshold. Distance uses the uncut grid.</div>
+</div>
+<div id="guide">
+<div><h2>How to read the comparison</h2>
+<p>In the chart panels, the gold trace is projected onto the original faces. Dashes continue through missing regions. The two methods share the CT samples wherever both keep the same face.</p>
+<p>The XY ring is centered at the actual three-dimensional trace position, at its own height. A colored contour is where the retained local grid crosses that plane. The dot on the upper panel marks the nearest face position. It may be offset in height.</p></div>
+<div><h2>What the numbers mean</h2>
+<p id="criteria"></p><p class="warn">The requested marks influenced the cut. This measures support for a known path. It does not prove winding identity, uniform distance to a sheet, or legibility. Inspect neighboring slices and check other changes.</p></div>
+</div>
+<details><summary>Review settings and provenance</summary><p id="source"></p><p>CT samples and traced curves are from the Vesuvius Challenge. Keep this page private. The accompanying source.json records the tile hashes.</p></details>
+</main>
+<script>
+const D=__TRACE__;
+const $=id=>document.getElementById(id), text=(k,x)=>$(k).textContent=x;
+const mic=x=>x.toFixed(2)+" µm", mill=x=>(x*.001).toFixed(3)+" mm";
+const colors=["#ffaf74","#47eec3"],gold="#ffe28c", ink="#041316";
+let idx=Math.floor(D.slices.length/2), depth=1, orig=false, layer, axial;
+const stations=D.slices.length, W=D.size[0]*D.ppq,H=D.size[1]*D.ppq,N=D.xy_size;
+function image(src){return new Promise((yes,no)=>{const im=new Image();im.onload=()=>yes(im);im.onerror=()=>no(new Error("The local CT view could not load."));im.src=src})}
+function line(g,p,w,col){g.beginPath();g.moveTo(p[0],p[1]);g.lineTo(p[2],p[3]);g.strokeStyle=col;g.lineWidth=w;g.stroke()}
+function ring(g,x,y,r){for(const [w,c]of [[5,ink],[2.4,gold]]){g.beginPath();g.arc(x,y,r,0,Math.PI*2);g.lineWidth=w;g.strokeStyle=c;g.stroke()}}
+function chart(g,bit,station){
+ g.canvas.width=W;g.canvas.height=H;
+ g.drawImage(layer[depth],0,0);g.fillStyle=ink;
+ let count=0;
+ for(let i=0;i<D.size[1];i++)for(let j=0;j<D.size[0];j++){
+    if(D.uv_support[i][j]&bit)count++;
+    else g.fillRect(j*D.ppq,i*D.ppq,D.ppq,D.ppq);
+ }
+ if($("marks").checked){
+  for(let i=1;i<D.chart.length;i++){
+   const p=D.chart[i-1],q=D.chart[i];
+   if(Math.hypot(p[0]-q[0],p[1]-q[1])>2*D.ppq)continue;
+   const flag=D.uv_support[Math.min(D.size[1]-1,Math.floor((p[1]+q[1])*.5/D.ppq))][Math.min(D.size[0]-1,Math.floor((p[0]+q[0])*.5/D.ppq))];
+   const solid=(flag&bit)!==0;
+   if(!solid && Math.floor(i/2)%2===0)continue;
+   line(g,[...p,...q],6,ink);line(g,[...p,...q],solid?3.6:2.3,gold);
+  }
+  ring(g,...D.chart[station.k],12);
+ }
+ return count;
+}
+function axialPanel(g,station,bit,j){
+ g.canvas.width=N;g.canvas.height=N;g.drawImage(axial[idx],0,0);
+ if($("curves").checked){
+    for(const seg of station.lines){
+      if(!(seg[0]&bit))continue;
+      line(g,seg.slice(1),3.9,ink);line(g,seg.slice(1),1.9,colors[j]);
+    }
+ }
+ if($("marks").checked)ring(g,N/2,N/2,7.5);
+ g.fillStyle="#07161bd8";g.fillRect(9,N-35,148,25);line(g,[17,N-22,17+125/D.pitch,N-22],2.8,"white");
+ g.fillStyle="white";g.font="bold 13px Arial";g.fillText("125 µm",80,N-17);
+}
+function profile(station){
+ let canvas=$("plot"),w=Math.round(canvas.clientWidth),h=118,q=window.devicePixelRatio||1;
+ canvas.width=Math.floor(w*q);canvas.height=Math.floor(h*q);
+ let g=canvas.getContext("2d");g.scale(q,q);
+ const px=v=>36+(w-50)*v/D.length,py=d=>92-d/D.request_radius*72;
+ g.fillStyle="#b0cbcc";g.font="12px Arial";g.textBaseline="middle";
+ for(let d of[0,D.request_radius]){
+  if(d)g.setLineDash([5,5]);line(g,[36,py(d),w-14,py(d)],1,"#52797a");g.setLineDash([]);
+  g.fillText(d,6,py(d));
+ }
+ g.textAlign="left";g.fillText("0",36,108);g.textAlign="right";g.fillText(mill(D.length),w-14,108);
+ for(let k=0;k<2;k++){g.strokeStyle=colors[k];g.lineWidth=k===0?2.8:1.6;g.beginPath();
+    for(let i=0;i<D.positions;i++){let p=[px(D.lengths[i]),py(D.distances[i][k])];if(!i)g.moveTo(...p);else g.lineTo(...p)}
+    g.stroke();}
+ for(const s of D.slices){let x=px(D.lengths[s.k]);line(g,[x,14,x,92],s===station?2.:1.,s===station?gold:"#b6d8ca54")}
+}
+function paint(){
+ const s=D.slices[idx];
+ $("station").value=idx;
+ $("back").disabled=idx===0;$("next").disabled=idx===stations-1;
+ $("original").setAttribute("aria-pressed",String(orig));
+ document.querySelectorAll("[data-depth]").forEach(b=>b.setAttribute("aria-pressed",String(+b.dataset.depth===depth)));
+ text("leftName",orig?"Uncut chart":"Prior cut");
+ text("stlabel","Inspection point "+(idx+1)+" of "+stations+"    ·    XY at z "+s.z.toFixed(1));
+ for(let j=0;j<=1;j++){
+  const bit=j===1?4:orig?1:2;
+  const n=chart($("v"+j).getContext("2d"),bit,s);
+  text("a"+j,n+" of "+(D.size[0]*D.size[1])+" local quads");
+  axialPanel($("x"+j).getContext("2d"),s,bit,j);
+ }
+ text("current",mill(D.lengths[s.k])+" along line   ·   distances "+D.distances[s.k].map(mic).join(" / ")+"   ·   Δz "+mic(s.offset[2]*D.pitch));
+ profile(s);
+}
+async function start(){
+ const direction=D.kind==="added"?"Regained":"Lost";
+ text("headline",direction+" support for a marked fiber");
+ text("segment",D.segment+"  /  "+(D.phase==="early"?"cut before cleanup":"cut after original cleanup"));
+ text("length",mill(D.length));text("caption","Longest "+D.kind+" run in this comparison");
+ text("brief","The same high-resolution scan is shown on both sides. Move through the marked line to inspect the nearest surface and the local XY section.");
+ text("positions",D.positions);text("max",mic(D.maximum_distance));text("limit",mic(D.request_radius));text("net",((D.added-D.lost)>0?"+":"")+mill(D.added-D.lost));
+ text("criteria","Each step uses the nearest original quad under both diagonal choices at both endpoints. The step has to remain locally connected in chart coordinates. In this grid, "+D.prior_count.toLocaleString("en-US")+" of "+D.total_count.toLocaleString("en-US")+" eligible requests were present before the edit, and "+D.after_count.toLocaleString("en-US")+" after it.");
+ text("source","Volume "+D.stamp+" in the full-resolution frame. Source grid mapped by the inverse of the published registration. Trace index "+D.trace_id+" in filename order ("+["collection frame inferred","explicit coordinate tag","frame inferred from dimensions"][D.source_tag]+"). "+D.tiles+" CT chunks. Grayscale limits "+D.linear.map(v=>v.toFixed(1)).join("–")+". The chart projection uses the NW–SE diagonal. Both splits enter the numerical check. The contour only includes faces in this chart crop.");
+ [layer,axial]=await Promise.all([Promise.all(D.levels.map(x=>image(x.ct))),Promise.all(D.slices.map(x=>image(x.ct)))]);
+ $("station").max=stations-1;$("station").oninput=e=>{idx=+e.target.value;paint()};
+ $("back").onclick=()=>{idx=Math.max(0,idx-1);paint()};$("next").onclick=()=>{idx=Math.min(stations-1,idx+1);paint()};
+ for(let b of document.querySelectorAll("[data-depth]"))b.onclick=()=>{depth=+b.dataset.depth;paint()};
+ $("original").onclick=()=>{orig=!orig;paint()};
+ $("marks").onchange=$("curves").onchange=paint;
+ $("plot").onclick=e=>{
+    const box=e.currentTarget.getBoundingClientRect(),x=(e.clientX-box.left-36)/(box.width-50)*D.length;
+    const errs=D.slices.map(s=>Math.abs(D.lengths[s.k]-x));idx=errs.indexOf(Math.min(...errs));paint()
+ };
+ $("reset").onclick=()=>{orig=false;depth=1;idx=Math.floor(stations/2);$("curves").checked=$("marks").checked=true;paint()};
+ window.addEventListener("resize",()=>profile(D.slices[idx]));paint();
+}
+start().catch(e=>text("trouble",e.message));
+</script></body></html>

@@ -1,0 +1,11 @@
+# How much of a margin is also close to another chart?
+
+Dec 30 UTC. We have seen the [individual-raster margin](MARGIN.md) and know that the apparent 9 × 9 gains on one PHerc1667 chart all have support on other exports of the same scroll. We have not compared the physical samples of the added cells to a **union of prior charts**.
+
+Use all early Strip pairs where an authoritative CT frame is available. Group by the same source scan timestamp, shape and voxel pitch. Include the corresponding benchmark and additional charts in the same comparison when they share a frame. Keep counts and totals for the two cohorts separate. Include charts with no changes as sources of prior support. Exclude 11 records without a known scan frame. Within a known frame require every cell corner to be inside the interpolation domain. Two additions from one export on PHercParis4 miss this test. Include neither in the physical estimate.
+
+Use the same 64 uniform samples on each of the four triangles per added cell as in the whole-raster trial. Average areas across splits. First verify the matched-split per-chart measurement against the earlier computation. For the main comparison, count a sample only when its distance to every eligible old face in that scan under **either** diagonal is greater than 40 µm. Also check 10, 20 and 80 µm. Compare to all eligible **extended post-checked Strip rasters** in the group. This is a test of the added area relative to the actual processed collection. The original inputs, reference arm, unflattened material, outside datasets and other scan frames are outside this test.
+
+As a conservative sensitivity analysis, also exclude locations within each distance of an addition on any *other* chart, eliminating both sides of such a match. Do not treat neighboring additions in the same chart as separate views. Check the subset of accepted one-voxel cells as a separate analysis, retaining exactly the same sample locations and the same larger exclusion set. No tuning with this statistic.
+
+These are geometric area integrals. Overlap among samples on the same chart, duplicated material in different frames, neighboring wraps and registration errors all limit interpretation. There is no physical novelty, ink detection or reading test. The integration error calculation assumes independent uniform draws and treats the measurements as fixed.
